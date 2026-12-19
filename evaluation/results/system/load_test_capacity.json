@@ -1,0 +1,91 @@
+{
+  "static_and_health": {
+    "name": "static files + health, 40 at once",
+    "requests": 400,
+    "seconds": 6.7,
+    "per_second": 59.7,
+    "status": {
+      "200": 400
+    },
+    "p50_ms": 53,
+    "p95_ms": 2121,
+    "p99_ms": 2188,
+    "max_ms": 2290,
+    "errors": 0
+  },
+  "emergency_check": {
+    "name": "emergency check, 40 at once",
+    "requests": 600,
+    "seconds": 4.98,
+    "per_second": 120.4,
+    "status": {
+      "200": 600
+    },
+    "p50_ms": 220,
+    "p95_ms": 925,
+    "p99_ms": 1377,
+    "max_ms": 2079,
+    "errors": 0
+  },
+  "emergency_chat": {
+    "name": "emergency chat, 30 at once",
+    "requests": 300,
+    "seconds": 1.86,
+    "per_second": 161.5,
+    "status": {
+      "200": 300
+    },
+    "p50_ms": 180,
+    "p95_ms": 219,
+    "p99_ms": 270,
+    "max_ms": 313,
+    "errors": 0,
+    "not_an_emergency_reply": 0
+  },
+  "model_saturation_questions": {
+    "name": "14 health questions at once",
+    "requests": 14,
+    "seconds": 48.68,
+    "per_second": 0.3,
+    "status": {
+      "200": 14
+    },
+    "p50_ms": 44720,
+    "p95_ms": 46780,
+    "p99_ms": 48295,
+    "max_ms": 48674,
+    "errors": 0,
+    "reply_kinds": {
+      "answer": 8,
+      "unavailable": 6
+    }
+  },
+  "emergency_during_saturation": {
+    "name": "40 emergency chats during that",
+    "requests": 40,
+    "seconds": 0.25,
+    "per_second": 158.0,
+    "status": {
+      "200": 40
+    },
+    "p50_ms": 58,
+    "p95_ms": 81,
+    "p99_ms": 98,
+    "max_ms": 99,
+    "errors": 0
+  },
+  "sign_up": {
+    "name": "24 sign-ups, 8 at once",
+    "requests": 24,
+    "seconds": 1.37,
+    "per_second": 17.5,
+    "status": {
+      "201": 24
+    },
+    "p50_ms": 382,
+    "p95_ms": 654,
+    "p99_ms": 711,
+    "max_ms": 725,
+    "errors": 0
+  }
+}

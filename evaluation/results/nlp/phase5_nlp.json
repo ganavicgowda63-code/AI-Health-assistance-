@@ -1,0 +1,4996 @@
+{
+ "generated": "2026-11-19 20:27:15",
+ "lemmatizer": "wordnet",
+ "unit_tests": {
+  "command": "python -m pytest backend/tests/test_nlp_pipeline.py",
+  "returncode": 0,
+  "totals": {
+   "total": 167,
+   "passed": 167,
+   "failed": 0
+  },
+  "groups": {
+   "test_symptom_extraction_examples": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0
+   },
+   "test_a_symptom_keeps_the_users_own_words_and_offsets": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_a_pattern_match_says_it_is_a_pattern_and_keeps_the_words": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_different_symptoms_are_never_merged": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_a_multiword_symptom_is_one_match_not_its_parts": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_spelling_variants_plurals_and_derived_forms": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_nothing_is_invented_for_text_with_no_symptom": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_every_returned_symptom_is_a_phase_2_vocabulary_name": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_conditions_are_reported_separately_and_never_as_symptoms": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_vocabulary_comes_from_phase_2_and_excludes_what_is_not_a_symptom": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_every_vocabulary_entry_comes_back_as_itself_affirmed_and_negated": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_synonyms_inside_the_augmented_texts_are_not_used_as_aliases": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_reading_the_vocabulary_does_not_modify_the_dataset_files": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_unmatched_and_vague_phrases_are_reported_not_forced": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_hedged_statements_are_flagged_uncertain_and_kept": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_negation_cases": {
+    "total": 16,
+    "passed": 16,
+    "failed": 0
+   },
+   "test_negation_is_reported_with_the_cue_and_the_users_words": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_a_negation_does_not_reach_across_but_a_sentence_or_a_new_clause": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_a_bare_and_after_a_negation_is_ambiguous_and_not_treated_as_denied": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_double_negation_is_ambiguous": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_things_that_look_like_negations_but_are_not": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0
+   },
+   "test_cannot_and_unable_are_not_negations_because_the_inability_is_the_symptom": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_not_bad_does_not_negate_the_symptom_that_follows": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_negation_of_unmatched_phrases_and_conditions": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_negation_detector_works_on_plain_spans": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_duration_and_severity_examples": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_duration_forms": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0
+   },
+   "test_a_few_days_is_approximate_and_has_no_value_and_nothing_is_inferred": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_severity_is_reported_as_written_and_a_denied_severity_is_not_reported": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_severity_is_attached_only_to_the_symptom_right_after_it": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_age_only_when_explicitly_stated": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_age_of_another_person_is_not_attributed_to_the_user": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_body_parts_from_text_and_from_symptom_names_but_not_other_senses_of_the_word": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_location_references_only_when_explicit": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_sensitive_data_that_is_not_needed_is_never_extracted": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_subject_of_distinguishes_self_other_and_unspecified": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_intent_cases": {
+    "total": 21,
+    "passed": 21,
+    "failed": 0
+   },
+   "test_a_request_outranks_a_description_and_the_secondary_intents_are_listed": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_a_symptom_inside_a_question_is_flagged_as_asked_about": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_negated_symptoms_are_still_a_symptom_report": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_unrelated_or_unclear_text_is_unknown_and_asks_for_clarification": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0
+   },
+   "test_a_weak_cue_is_ambiguous_and_is_not_forced_into_an_intent": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0
+   },
+   "test_a_question_about_emergencies_is_not_a_request_for_emergency_help": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_intent_is_always_one_of_the_supported_intents": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_original_text_is_preserved_exactly_and_separately_from_normalised_text": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_normalisation_lower_cases_spaces_punctuation_and_expands_contractions": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_tokens_keep_character_offsets_into_the_original": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_lemmatisation_of_symptom_words": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_fallback_lemmatiser_is_consistent_when_wordnet_is_not_installed": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_stop_words_are_flagged_selectively_and_negations_are_never_dropped": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_invalid_input_never_raises_and_is_reported": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_odd_text_does_not_crash_and_is_processed_or_reported": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_pipeline_is_fast_enough_to_run_in_front_of_a_chat": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_every_result_has_the_documented_shape_and_is_json_serialisable": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0
+   },
+   "test_the_example_output_of_the_task": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_confidence_is_never_invented": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_tokens_can_be_included_on_request": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_emergency_engine_is_given_the_original_message_unchanged": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_running_the_nlp_pipeline_cannot_change_what_the_emergency_engine_returns": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0
+   },
+   "test_nlp_negation_does_not_override_the_emergency_engine": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_nlp_intent_cannot_suppress_an_emergency": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_an_nlp_symptom_is_not_an_emergency_rule_and_the_nlp_package_has_no_emergency_logic": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_nlp_package_imports_nothing_from_the_emergency_engine_ml_llm_retrieval_hospital_or_web_code": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0
+   },
+   "test_no_emergency_ml_or_chat_module_imports_the_new_nlp_package": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_phase_4_model_files_are_unchanged_and_still_verify": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_nlp_endpoint_returns_the_structure_and_the_emergency_check": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_route_gives_the_emergency_engine_the_exact_original_text": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_emergency_check_runs_before_the_nlp_pipeline": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_emergency_result_is_returned_even_when_the_nlp_pipeline_fails": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_when_the_emergency_engine_fails_the_route_says_so_with_503_and_never_looks_checked": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_an_explicit_request_for_help_adds_the_verified_emergency_numbers_but_changes_nothing_else": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_validation_errors_use_the_apps_format_and_empty_text_is_a_normal_unsuccessful_result": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_an_emergency_is_never_rate_limited_but_other_messages_are": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_route_does_not_touch_the_assistant_and_never_logs_the_message": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_existing_routes_still_work_alongside": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   },
+   "test_the_nlp_vocabulary_can_be_warmed_without_the_assistant": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+   }
+  }
+ },
+ "labelled": {
+  "rows": [
+   {
+    "text": "I have a headache.",
+    "tags": [
+     "task",
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have fever and cough.",
+    "tags": [
+     "task",
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My stomach has been hurting.",
+    "tags": [
+     "task",
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I am experiencing back pain.",
+    "tags": [
+     "task",
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I do not have a headache.",
+    "tags": [
+     "task",
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have fever but no cough.",
+    "tags": [
+     "task",
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I never experienced chest pain.",
+    "tags": [
+     "task",
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have severe headaches since yesterday.",
+    "tags": [
+     "task",
+     "duration",
+     "severity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have had a mild fever for two days.",
+    "tags": [
+     "task",
+     "duration",
+     "severity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have been coughing for one week.",
+    "tags": [
+     "task",
+     "duration"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "What is blood pressure?",
+    "tags": [
+     "task",
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "I am experiencing a headache.",
+    "tags": [
+     "task",
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "Find hospitals near me.",
+    "tags": [
+     "task",
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "I need an appointment.",
+    "tags": [
+     "task",
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "appointment_request",
+    "pass": true
+   },
+   {
+    "text": "Hello, how are you?",
+    "tags": [
+     "task",
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "general_conversation",
+    "pass": true
+   },
+   {
+    "text": "",
+    "tags": [
+     "task",
+     "invalid"
+    ],
+    "dims": {
+     "error": true
+    },
+    "diffs": {},
+    "pass": true,
+    "intent_got": null
+   },
+   {
+    "text": "   ",
+    "tags": [
+     "task",
+     "invalid"
+    ],
+    "dims": {
+     "error": true
+    },
+    "diffs": {},
+    "pass": true,
+    "intent_got": null
+   },
+   {
+    "text": "I have a headache and fever.",
+    "tags": [
+     "spec",
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have severe stomach pain for two days.",
+    "tags": [
+     "spec",
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I am 25 years old and have a headache.",
+    "tags": [
+     "spec",
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I never experienced fever.",
+    "tags": [
+     "spec",
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I am without chest pain.",
+    "tags": [
+     "spec",
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a sore throat and a runny nose.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I feel nauseous and dizzy.",
+    "tags": [
+     "symptom",
+     "derived"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have been vomitting and have diarhea.",
+    "tags": [
+     "symptom",
+     "spelling"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have joint pain and fatigue.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "There is pain in my chest.",
+    "tags": [
+     "symptom",
+     "pattern"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My legs are swollen.",
+    "tags": [
+     "symptom",
+     "pattern"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My knee is sore.",
+    "tags": [
+     "symptom",
+     "pattern"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "She has a toothache.",
+    "tags": [
+     "symptom",
+     "third_person"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My father has chills and a high fever.",
+    "tags": [
+     "symptom",
+     "third_person"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a rash and itching.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have headaches, nausea and vomiting.",
+    "tags": [
+     "symptom",
+     "list"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "Constipation and bloating since last week.",
+    "tags": [
+     "symptom",
+     "fragment"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I keep sneezing.",
+    "tags": [
+     "symptom",
+     "gap"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a wheeze and my chest is tight.",
+    "tags": [
+     "symptom",
+     "gap"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My eyes are red and watery.",
+    "tags": [
+     "symptom",
+     "gap"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have back pain and neck pain.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My stomach and back hurt.",
+    "tags": [
+     "symptom",
+     "pattern"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have trouble sleeping.",
+    "tags": [
+     "symptom",
+     "unsupported"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My toe hurts.",
+    "tags": [
+     "symptom",
+     "unsupported"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I feel weak.",
+    "tags": [
+     "symptom",
+     "unsupported"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I am short of breath.",
+    "tags": [
+     "symptom",
+     "gap"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have shortness of breath.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have anxiety and insomnia.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "Maybe I have a fever.",
+    "tags": [
+     "symptom",
+     "uncertain"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I think I have a sore throat.",
+    "tags": [
+     "symptom",
+     "uncertain"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have blurry vision and dizziness.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My little brother has a stomach ache.",
+    "tags": [
+     "symptom",
+     "third_person"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I do not have a cough.",
+    "tags": [
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I don't have a fever or a cough.",
+    "tags": [
+     "negation",
+     "list"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "No headache, fever or chills.",
+    "tags": [
+     "negation",
+     "list"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have no fever, cough and headache.",
+    "tags": [
+     "negation",
+     "list"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have no fever and cough.",
+    "tags": [
+     "negation",
+     "ambiguous"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a cough but no fever.",
+    "tags": [
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a headache without nausea.",
+    "tags": [
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I do not have a fever and I have a cough.",
+    "tags": [
+     "negation",
+     "clause"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "Neither fever nor cough.",
+    "tags": [
+     "negation",
+     "list"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "He doesn't have a fever but she has a cough.",
+    "tags": [
+     "negation",
+     "third_person"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I haven't had vomiting or diarrhea.",
+    "tags": [
+     "negation",
+     "list"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "There is no pain in my chest.",
+    "tags": [
+     "negation",
+     "pattern"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I don't know why I have a headache.",
+    "tags": [
+     "negation",
+     "not_negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I am not sure if I have a fever.",
+    "tags": [
+     "negation",
+     "uncertain"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "No, I have a headache.",
+    "tags": [
+     "negation",
+     "not_negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a headache. No fever.",
+    "tags": [
+     "negation",
+     "sentence"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I can't stop coughing.",
+    "tags": [
+     "negation",
+     "not_negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have not had a headache or any vomiting.",
+    "tags": [
+     "negation",
+     "list"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My mother has no chest pain.",
+    "tags": [
+     "negation",
+     "third_person"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have fever and I do not have cough.",
+    "tags": [
+     "negation",
+     "clause"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I am not without fever.",
+    "tags": [
+     "negation",
+     "ambiguous"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a mild headache for three days.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have had a cough for a few days.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have had a fever since last night.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a terrible headache for the past week.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My back has hurt for 2 weeks.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I had a headache two days ago.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have unbearable back pain.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "It is not bad, just a slight cough.",
+    "tags": [
+     "entity",
+     "not_negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My 5 year old son has a fever.",
+    "tags": [
+     "entity",
+     "third_person",
+     "age_other"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I am 40 and have chest pain.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a fever. I am 8 months old.",
+    "tags": [
+     "entity",
+     "age_months"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a headache and I'm 30 years old.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a cough.",
+    "tags": [
+     "entity",
+     "no_age"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My phone number is 9876543210.",
+    "tags": [
+     "entity",
+     "sensitive"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "Find a pharmacy in Mysore.",
+    "tags": [
+     "entity",
+     "location"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "Where is the nearest clinic?",
+    "tags": [
+     "intent",
+     "location"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "I have a toothache and my 6 year old daughter has a cough.",
+    "tags": [
+     "entity",
+     "third_person"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "What causes a fever?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "Tell me about diabetes.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "What are the symptoms of malaria?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "How is pneumonia treated?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "Is a headache serious?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "Explain how digestion works.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "What is the normal range for blood sugar?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "Where can I find a pharmacy?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "I am looking for a hospital in Mysore.",
+    "tags": [
+     "intent",
+     "location"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "Are there any clinics nearby?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "Show me the closest emergency room.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "I want to book an appointment with a doctor.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "appointment_request",
+    "pass": true
+   },
+   {
+    "text": "Can I schedule a consultation for tomorrow?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "appointment_request",
+    "pass": true
+   },
+   {
+    "text": "I would like to see a cardiologist.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "appointment_request",
+    "pass": true
+   },
+   {
+    "text": "Call an ambulance.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "emergency_help",
+    "pass": true
+   },
+   {
+    "text": "I need emergency help now.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "emergency_help",
+    "pass": true
+   },
+   {
+    "text": "This is an emergency.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "emergency_help",
+    "pass": true
+   },
+   {
+    "text": "Hi there!",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "general_conversation",
+    "pass": true
+   },
+   {
+    "text": "Thank you, bye.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "general_conversation",
+    "pass": true
+   },
+   {
+    "text": "Who are you?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "general_conversation",
+    "pass": true
+   },
+   {
+    "text": "Good morning, I have a fever.",
+    "tags": [
+     "intent",
+     "mixed"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a cough, can you find a hospital near me?",
+    "tags": [
+     "intent",
+     "mixed"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "I have a fever. What should I do?",
+    "tags": [
+     "intent",
+     "mixed"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "What is the capital of France?",
+    "tags": [
+     "intent",
+     "unrelated"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "How do I reset my password?",
+    "tags": [
+     "intent",
+     "unrelated"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "What is an emergency?",
+    "tags": [
+     "intent",
+     "not_request"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "help",
+    "tags": [
+     "intent",
+     "ambiguous"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "I need a doctor.",
+    "tags": [
+     "intent",
+     "ambiguous"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "doctor",
+    "tags": [
+     "intent",
+     "ambiguous"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "I feel unwell.",
+    "tags": [
+     "vague"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "Something is wrong.",
+    "tags": [
+     "vague"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have some unusual symptoms.",
+    "tags": [
+     "vague"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I'm not feeling well.",
+    "tags": [
+     "vague"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I think I have diabetes.",
+    "tags": [
+     "condition"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "I have diabetes and a headache.",
+    "tags": [
+     "condition"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I do not have malaria.",
+    "tags": [
+     "condition",
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "blah blah xyz",
+    "tags": [
+     "unrelated"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "asdfgh qwerty",
+    "tags": [
+     "unrelated"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "The weather is lovely today.",
+    "tags": [
+     "unrelated"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "12345",
+    "tags": [
+     "unrelated"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "unknown",
+    "pass": true
+   },
+   {
+    "text": "!!!",
+    "tags": [
+     "invalid"
+    ],
+    "dims": {
+     "error": true
+    },
+    "diffs": {},
+    "pass": true,
+    "intent_got": null
+   },
+   {
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...(5001 chars)",
+    "tags": [
+     "invalid"
+    ],
+    "dims": {
+     "error": true
+    },
+    "diffs": {},
+    "pass": true,
+    "intent_got": null
+   },
+   {
+    "text": "My zxqv hurts and glorp.",
+    "tags": [
+     "unsupported"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   }
+  ],
+  "n": 130,
+  "passed": 130,
+  "dims": {
+   "intent": [
+    126,
+    126
+   ],
+   "symptoms": [
+    126,
+    126
+   ],
+   "conditions": [
+    126,
+    126
+   ],
+   "unmatched": [
+    126,
+    126
+   ],
+   "severity": [
+    126,
+    126
+   ],
+   "duration": [
+    126,
+    126
+   ],
+   "body_parts": [
+    126,
+    126
+   ],
+   "age": [
+    126,
+    126
+   ],
+   "clarification": [
+    126,
+    126
+   ],
+   "error": [
+    4,
+    4
+   ]
+  },
+  "tags": {
+   "task": [
+    17,
+    17
+   ],
+   "symptom": [
+    32,
+    32
+   ],
+   "negation": [
+    27,
+    27
+   ],
+   "duration": [
+    3,
+    3
+   ],
+   "severity": [
+    2,
+    2
+   ],
+   "intent": [
+    35,
+    35
+   ],
+   "invalid": [
+    4,
+    4
+   ],
+   "spec": [
+    5,
+    5
+   ],
+   "entity": [
+    18,
+    18
+   ],
+   "derived": [
+    1,
+    1
+   ],
+   "spelling": [
+    1,
+    1
+   ],
+   "pattern": [
+    5,
+    5
+   ],
+   "third_person": [
+    7,
+    7
+   ],
+   "list": [
+    7,
+    7
+   ],
+   "fragment": [
+    1,
+    1
+   ],
+   "gap": [
+    4,
+    4
+   ],
+   "unsupported": [
+    4,
+    4
+   ],
+   "uncertain": [
+    3,
+    3
+   ],
+   "ambiguous": [
+    5,
+    5
+   ],
+   "clause": [
+    2,
+    2
+   ],
+   "not_negation": [
+    4,
+    4
+   ],
+   "sentence": [
+    1,
+    1
+   ],
+   "age_other": [
+    1,
+    1
+   ],
+   "age_months": [
+    1,
+    1
+   ],
+   "no_age": [
+    1,
+    1
+   ],
+   "sensitive": [
+    1,
+    1
+   ],
+   "location": [
+    3,
+    3
+   ],
+   "mixed": [
+    3,
+    3
+   ],
+   "unrelated": [
+    6,
+    6
+   ],
+   "not_request": [
+    1,
+    1
+   ],
+   "vague": [
+    4,
+    4
+   ],
+   "condition": [
+    3,
+    3
+   ]
+  },
+  "intent_confusion": {
+   "symptom_report->symptom_report": 86,
+   "medical_question->medical_question": 8,
+   "hospital_search->hospital_search": 8,
+   "appointment_request->appointment_request": 4,
+   "general_conversation->general_conversation": 4,
+   "unknown->unknown": 13,
+   "emergency_help->emergency_help": 3
+  }
+ },
+ "heldout": {
+  "rows": [
+   {
+    "text": "I've had a pounding headache and a high fever since last night.",
+    "tags": [
+     "symptom",
+     "duration"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My daughter has a sore throat and a cough.",
+    "tags": [
+     "symptom",
+     "third_person"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "No vomiting or diarrhoea, just nausea.",
+    "tags": [
+     "negation",
+     "gap"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": false,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": false
+    },
+    "diffs": {
+     "symptoms": {
+      "expected": {
+       "vomiting": "negated",
+       "diarrhoea": "negated",
+       "nausea": "present"
+      },
+      "got": {
+       "vomiting": "negated",
+       "diarrhoea": "negated",
+       "nausea": "ambiguous"
+      }
+     },
+     "clarification": {
+      "expected": false,
+      "got": true
+     }
+    },
+    "intent_got": "symptom_report",
+    "pass": false
+   },
+   {
+    "text": "I feel dizzy when I stand up.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": false,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {
+     "symptoms": {
+      "expected": {
+       "dizziness": "present"
+      },
+      "got": {
+       "feeling dizzy": "present"
+      }
+     }
+    },
+    "intent_got": "symptom_report",
+    "pass": false
+   },
+   {
+    "text": "He has had a cough for about two weeks.",
+    "tags": [
+     "duration",
+     "gap"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have been having chest pain and shortness of breath for 3 days.",
+    "tags": [
+     "symptom",
+     "duration"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "There's no fever, but my head hurts.",
+    "tags": [
+     "negation",
+     "pattern"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have never had back pain.",
+    "tags": [
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My knees hurt and my ankles are swollen.",
+    "tags": [
+     "symptom",
+     "pattern"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I am a 30 year old woman with a migraine.",
+    "tags": [
+     "entity",
+     "age"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "Do I have a fever?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "Can you tell me what causes migraines?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "I would like to schedule a check up.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "appointment_request",
+    "pass": true
+   },
+   {
+    "text": "Is there a hospital close to my home?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "Send an ambulance to my address.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "emergency_help",
+    "pass": true
+   },
+   {
+    "text": "Good evening!",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "general_conversation",
+    "pass": true
+   },
+   {
+    "text": "Thanks for your help.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "general_conversation",
+    "pass": true
+   },
+   {
+    "text": "Can you recommend a good pharmacy in Bangalore?",
+    "tags": [
+     "intent",
+     "location"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "What are the side effects of ibuprofen?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "Why is my urine dark?",
+    "tags": [
+     "intent",
+     "gap"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": false,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {
+     "symptoms": {
+      "expected": {
+       "dark urine": "present"
+      },
+      "got": {}
+     }
+    },
+    "intent_got": "medical_question",
+    "pass": false
+   },
+   {
+    "text": "I have dark urine and yellowish skin.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": false,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {
+     "body_parts": {
+      "expected": [],
+      "got": [
+       "skin"
+      ]
+     }
+    },
+    "intent_got": "symptom_report",
+    "pass": false
+   },
+   {
+    "text": "My toddler has a rash and a fever.",
+    "tags": [
+     "symptom",
+     "third_person"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have itching all over.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I feel a burning sensation when I pee.",
+    "tags": [
+     "symptom",
+     "unsupported"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "What is the best exercise for lower back pain?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "I am worried about my heart.",
+    "tags": [
+     "intent",
+     "ambiguous"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": false,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {
+     "body_parts": {
+      "expected": [],
+      "got": [
+       "heart"
+      ]
+     }
+    },
+    "intent_got": "unknown",
+    "pass": false
+   },
+   {
+    "text": "I get headaches after eating.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have a fever and I feel like vomiting.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "It hurts when I breathe.",
+    "tags": [
+     "symptom",
+     "unsupported"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My wife has a sprain.",
+    "tags": [
+     "symptom",
+     "third_person"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I have been feeling very tired and weak.",
+    "tags": [
+     "symptom",
+     "unsupported"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "Please book me an appointment with a dentist.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "appointment_request",
+    "pass": true
+   },
+   {
+    "text": "My vision is blurry.",
+    "tags": [
+     "symptom",
+     "gap"
+    ],
+    "dims": {
+     "intent": false,
+     "symptoms": false,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": false
+    },
+    "diffs": {
+     "intent": {
+      "expected": "symptom_report",
+      "got": "unknown"
+     },
+     "symptoms": {
+      "expected": {
+       "blurry vision": "present"
+      },
+      "got": {}
+     },
+     "clarification": {
+      "expected": false,
+      "got": true
+     }
+    },
+    "intent_got": "unknown",
+    "pass": false
+   },
+   {
+    "text": "Are there any 24 hour clinics near me?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "hospital_search",
+    "pass": true
+   },
+   {
+    "text": "I need medical help immediately.",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "emergency_help",
+    "pass": true
+   },
+   {
+    "text": "What is the difference between a cold and the flu?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "Is it safe to take paracetamol with food?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "medical_question",
+    "pass": true
+   },
+   {
+    "text": "I have a headache, no nausea, no vomiting.",
+    "tags": [
+     "negation",
+     "list"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I woke up with a sore throat and no voice.",
+    "tags": [
+     "symptom"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "My son is 8 years old and has a cough.",
+    "tags": [
+     "entity",
+     "age_other"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "I am 70 years old with joint pain.",
+    "tags": [
+     "entity"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "Do you know how to treat a burn?",
+    "tags": [
+     "intent"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": false,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": false
+    },
+    "diffs": {
+     "unmatched": {
+      "expected": [],
+      "got": [
+       "burn"
+      ]
+     },
+     "clarification": {
+      "expected": false,
+      "got": true
+     }
+    },
+    "intent_got": "medical_question",
+    "pass": false
+   },
+   {
+    "text": "I'm having trouble breathing.",
+    "tags": [
+     "symptom",
+     "unsupported"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   },
+   {
+    "text": "No chest pain.",
+    "tags": [
+     "negation"
+    ],
+    "dims": {
+     "intent": true,
+     "symptoms": true,
+     "conditions": true,
+     "unmatched": true,
+     "severity": true,
+     "duration": true,
+     "body_parts": true,
+     "age": true,
+     "clarification": true
+    },
+    "diffs": {},
+    "intent_got": "symptom_report",
+    "pass": true
+   }
+  ],
+  "n": 44,
+  "passed": 37,
+  "dims": {
+   "intent": [
+    43,
+    44
+   ],
+   "symptoms": [
+    40,
+    44
+   ],
+   "conditions": [
+    44,
+    44
+   ],
+   "unmatched": [
+    43,
+    44
+   ],
+   "severity": [
+    44,
+    44
+   ],
+   "duration": [
+    44,
+    44
+   ],
+   "body_parts": [
+    42,
+    44
+   ],
+   "age": [
+    44,
+    44
+   ],
+   "clarification": [
+    41,
+    44
+   ]
+  },
+  "tags": {
+   "symptom": [
+    14,
+    17
+   ],
+   "duration": [
+    3,
+    3
+   ],
+   "third_person": [
+    3,
+    3
+   ],
+   "negation": [
+    4,
+    5
+   ],
+   "gap": [
+    1,
+    4
+   ],
+   "pattern": [
+    2,
+    2
+   ],
+   "entity": [
+    3,
+    3
+   ],
+   "age": [
+    1,
+    1
+   ],
+   "intent": [
+    15,
+    18
+   ],
+   "location": [
+    1,
+    1
+   ],
+   "unsupported": [
+    4,
+    4
+   ],
+   "ambiguous": [
+    0,
+    1
+   ],
+   "list": [
+    1,
+    1
+   ],
+   "age_other": [
+    1,
+    1
+   ]
+  },
+  "intent_confusion": {
+   "symptom_report->symptom_report": 25,
+   "medical_question->medical_question": 8,
+   "appointment_request->appointment_request": 2,
+   "hospital_search->hospital_search": 3,
+   "emergency_help->emergency_help": 2,
+   "general_conversation->general_conversation": 2,
+   "unknown->unknown": 1,
+   "symptom_report->unknown": 1
+  }
+ },
+ "corpora": {
+  "medquad": {
+   "n": 14979,
+   "intents": {
+    "medical_question": 12946,
+    "unknown": 2033
+   },
+   "seconds": 14.2,
+   "ms_per_message": 0.95,
+   "by_question_type": {
+    "information": {
+     "n": 3822,
+     "medical_question": 1832
+    },
+    "symptoms": {
+     "n": 2683,
+     "medical_question": 2683
+    },
+    "exams and tests": {
+     "n": 611,
+     "medical_question": 611
+    },
+    "outlook": {
+     "n": 354,
+     "medical_question": 354
+    },
+    "susceptibility": {
+     "n": 245,
+     "medical_question": 245
+    },
+    "stages": {
+     "n": 76,
+     "medical_question": 76
+    },
+    "treatment": {
+     "n": 2213,
+     "medical_question": 2213
+    },
+    "research": {
+     "n": 369,
+     "medical_question": 369
+    },
+    "genetic changes": {
+     "n": 1087,
+     "medical_question": 1087
+    },
+    "prevention": {
+     "n": 183,
+     "medical_question": 181
+    },
+    "causes": {
+     "n": 657,
+     "medical_question": 657
+    },
+    "inheritance": {
+     "n": 1382,
+     "medical_question": 1382
+    },
+    "frequency": {
+     "n": 1120,
+     "medical_question": 1120
+    },
+    "considerations": {
+     "n": 133,
+     "medical_question": 94
+    },
+    "complications": {
+     "n": 43,
+     "medical_question": 42
+    },
+    "support groups": {
+     "n": 1,
+     "medical_question": 0
+    }
+   },
+   "examples_not_medical_question": [
+    [
+     "What is (are) Hairy Cell Leukemia?",
+     "unknown"
+    ],
+    [
+     "What is (are) Adult Soft Tissue Sarcoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Gastrointestinal Stromal Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Kaposi Sarcoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Soft Tissue Sarcoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Vascular Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Adult Hodgkin Lymphoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Adult Non-Hodgkin Lymphoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Primary CNS Lymphoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Hodgkin Lymphoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Non-Hodgkin Lymphoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Adult Central Nervous System Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Astrocytomas?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Central Nervous System Atypical Teratoid/Rhabdoid Tumor?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Central Nervous System Embryonal Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Central Nervous System Germ Cell Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Craniopharyngioma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Ependymoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Ewing Sarcoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Gastrointestinal Carcinoid Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Polycythemia Vera?",
+     "unknown"
+    ],
+    [
+     "What is (are) Primary Myelofibrosis?",
+     "unknown"
+    ],
+    [
+     "What is (are) Essential Thrombocythemia?",
+     "unknown"
+    ],
+    [
+     "What is (are) Myelodysplastic/ Myeloproliferative Neoplasms?",
+     "unknown"
+    ],
+    [
+     "What is (are) Juvenile Myelomonocytic Leukemia?",
+     "unknown"
+    ],
+    [
+     "What is (are) Myelodysplastic/ Myeloproliferative Neoplasm, Unclassifiable?",
+     "unknown"
+    ],
+    [
+     "What is (are) Uterine Sarcoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Childhood Extracranial Germ Cell Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Extragonadal Germ Cell Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Intraocular (Uveal) Melanoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Retinoblastoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Ovarian Germ Cell Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Ovarian Low Malignant Potential Tumors?",
+     "unknown"
+    ],
+    [
+     "What is (are) Langerhans Cell Histiocytosis?",
+     "unknown"
+    ],
+    [
+     "What is (are) Pancreatic Neuroendocrine Tumors (Islet Cell Tumors)?",
+     "unknown"
+    ],
+    [
+     "What is (are) Melanoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Merkel Cell Carcinoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Plasma Cell Neoplasms (Including Multiple Myeloma)?",
+     "unknown"
+    ],
+    [
+     "What is (are) Neuroblastoma?",
+     "unknown"
+    ],
+    [
+     "What is (are) Pituitary Tumors?",
+     "unknown"
+    ]
+   ]
+  },
+  "patient_texts": {
+   "sets": {
+    "gretelai_symptom_to_diagnosis": {
+     "intents": {
+      "symptom_report": 1035,
+      "unknown": 25
+     },
+     "stats": {
+      "texts": 1060,
+      "with_symptom": 942,
+      "symptoms_total": 2399,
+      "with_negated": 1,
+      "with_ambiguous": 1,
+      "with_uncertain": 7,
+      "with_unmatched": 770,
+      "with_condition": 22,
+      "clarification": 795,
+      "with_duration": 121,
+      "with_severity": 155,
+      "with_body_part": 885,
+      "with_age": 0
+     }
+    },
+    "symptom2disease": {
+     "intents": {
+      "symptom_report": 1094,
+      "unknown": 53,
+      "medical_question": 6
+     },
+     "stats": {
+      "texts": 1153,
+      "with_symptom": 996,
+      "symptoms_total": 2665,
+      "with_negated": 8,
+      "with_ambiguous": 3,
+      "with_uncertain": 13,
+      "with_unmatched": 743,
+      "with_condition": 7,
+      "clarification": 798,
+      "with_duration": 51,
+      "with_severity": 307,
+      "with_body_part": 930,
+      "with_age": 0
+     }
+    },
+    "medical_conversations (patient turns)": {
+     "intents": {
+      "symptom_report": 791,
+      "unknown": 52,
+      "medical_question": 49,
+      "appointment_request": 59,
+      "general_conversation": 9
+     },
+     "stats": {
+      "texts": 960,
+      "with_symptom": 692,
+      "symptoms_total": 1403,
+      "with_negated": 38,
+      "with_ambiguous": 5,
+      "with_uncertain": 10,
+      "with_unmatched": 562,
+      "with_condition": 151,
+      "clarification": 618,
+      "with_duration": 289,
+      "with_severity": 74,
+      "with_body_part": 565,
+      "with_age": 0
+     }
+    }
+   },
+   "symptom_report_share": 0.9202647336905138,
+   "top_symptoms": [
+    [
+     "itching",
+     557
+    ],
+    [
+     "cough",
+     546
+    ],
+    [
+     "headache",
+     446
+    ],
+    [
+     "fever",
+     419
+    ],
+    [
+     "rash",
+     386
+    ],
+    [
+     "nausea",
+     240
+    ],
+    [
+     "chest pain",
+     221
+    ],
+    [
+     "chills",
+     213
+    ],
+    [
+     "swelling",
+     212
+    ],
+    [
+     "high fever",
+     207
+    ],
+    [
+     "vomiting",
+     182
+    ],
+    [
+     "sweating",
+     173
+    ],
+    [
+     "muscle pain",
+     160
+    ],
+    [
+     "dizziness",
+     154
+    ],
+    [
+     "stomach pain",
+     148
+    ],
+    [
+     "neck pain",
+     140
+    ],
+    [
+     "back pain",
+     103
+    ],
+    [
+     "joint pain",
+     95
+    ],
+    [
+     "fatigue",
+     89
+    ],
+    [
+     "phlegm",
+     85
+    ],
+    [
+     "indigestion",
+     81
+    ],
+    [
+     "diarrhoea",
+     75
+    ],
+    [
+     "blister",
+     74
+    ],
+    [
+     "swelling joints",
+     65
+    ],
+    [
+     "bleeding",
+     63
+    ]
+   ],
+   "top_unmatched_phrases": [
+    [
+     "weak",
+     139
+    ],
+    [
+     "pain",
+     79
+    ],
+    [
+     "tired",
+     76
+    ],
+    [
+     "really tired",
+     73
+    ],
+    [
+     "exhausted",
+     71
+    ],
+    [
+     "painful",
+     70
+    ],
+    [
+     "trouble breathing",
+     70
+    ],
+    [
+     "feeling really sick",
+     63
+    ],
+    [
+     "burning sensation",
+     44
+    ],
+    [
+     "feverish",
+     44
+    ],
+    [
+     "weakness in",
+     43
+    ],
+    [
+     "hurts",
+     42
+    ],
+    [
+     "really weak",
+     38
+    ],
+    [
+     "sores",
+     37
+    ],
+    [
+     "heartburn",
+     37
+    ],
+    [
+     "sneezing",
+     37
+    ],
+    [
+     "really painful",
+     32
+    ],
+    [
+     "very tired",
+     30
+    ],
+    [
+     "discomfort",
+     29
+    ],
+    [
+     "feel sick",
+     28
+    ],
+    [
+     "very weak",
+     27
+    ],
+    [
+     "trouble concentrating",
+     26
+    ],
+    [
+     "pain in",
+     24
+    ],
+    [
+     "throwing up",
+     22
+    ],
+    [
+     "stiffness",
+     22
+    ],
+    [
+     "sores on",
+     21
+    ],
+    [
+     "bloated",
+     21
+    ],
+    [
+     "burning",
+     20
+    ],
+    [
+     "stiff",
+     20
+    ],
+    [
+     "really stiff",
+     20
+    ],
+    [
+     "hard to breathe",
+     19
+    ],
+    [
+     "difficulty breathing",
+     19
+    ],
+    [
+     "been really uncomfortable",
+     18
+    ],
+    [
+     "bloating",
+     17
+    ],
+    [
+     "tired all",
+     17
+    ],
+    [
+     "trouble swallowing",
+     17
+    ],
+    [
+     "always tired",
+     16
+    ],
+    [
+     "lot of discomforts",
+     16
+    ],
+    [
+     "feel really sick",
+     16
+    ],
+    [
+     "stiffness in",
+     16
+    ]
+   ],
+   "examples_with_no_symptom": [
+    "I've been having a lot of trouble urinating. I feel like I have to go all the time, and when I do, it hurts. My urine is also cloudy and has a strong ",
+    "I've been feeling really thirsty and hungry lately. I also get really tired sometimes.",
+    "I've been feeling very thirsty lately, and I've been getting hungry more often. I've also been feeling very tired.",
+    "I have a pain in my lower abdomen and I feel like I have to pee all the time. When I do pee, it burns and I feel like I'm not getting everything out. ",
+    "I have pain in my abdomen, and often get feverish. I have sudden and strong urges to pee. The pain is almost constant, and often increases at night ti",
+    "I have sores on my face that are healing very slowly and are getting infected. The sores are large and painful to the touch. I can't seem to get rid o",
+    "I'm having trouble concentrating and my emotions are all over the place. My mind feels cloudy and foggy at times, making it hard to do even simple tas",
+    "I've been experiencing stiffness and weakness in my neck muscles recently. My joints have grown, and it's hard for me to walk without getting stiff. W",
+    "I have some strange veins on my legs that I'm not sure about. I'm a bit overweight and I'm worried about them.",
+    "I have trouble breathing, especially when I'm outside. I start to feel hot and sweaty. I also get urinary tract infections and yeast infections a lot.",
+    "I've been having trouble seeing things clearly and they look distorted.",
+    "I've been having trouble healing from my wound. My hands and feet have been tingling and going numb. I've also been feeling very weak."
+   ],
+   "n": 3173
+  },
+  "augmented_label_recall": {
+   "sample": 5000,
+   "text_contains_label_wording": 1965,
+   "label_symptom_found": 1965,
+   "other_wording_texts": 3035,
+   "other_wording_with_any_symptom": 1221,
+   "misses": []
+  }
+ },
+ "vocabulary": {
+  "entries": 485,
+  "affirmed_failures": [],
+  "negated_failures": [],
+  "summary": {
+   "symptom_entries": 208,
+   "from_catalog": 122,
+   "from_symptom_labels": 105,
+   "in_both_sources": 19,
+   "condition_entries": 277,
+   "excluded_catalog_names": {
+    "extra_marital_contacts": "a risk factor rather than a symptom (Phase 2 review note)",
+    "family_history": "history item, not something a person reports as a current symptom",
+    "history_of_alcohol_consumption": "history item, not a current symptom",
+    "receiving_blood_transfusion": "history item, not a current symptom",
+    "receiving_unsterile_injections": "history item, not a current symptom",
+    "coma": "a clinical state, not something a person types about themselves",
+    "toxic_look_typhos": "unusual label flagged by Phase 2 for manual review",
+    "dischromic_patches": "label flagged by Phase 2 as possibly misspelt ('dyschromic patches'); meaning unclear",
+    "scurring": "label flagged by Phase 2 as possibly misspelt ('scarring'); meaning unclear"
+   },
+   "lemma_forms_indexed": 705,
+   "longest_form_words": 6,
+   "symptoms_whose_name_looks_like_a_condition": [
+    "acne",
+    "acute liver failure",
+    "anxiety attack",
+    "asthma symptoms",
+    "back injury",
+    "bladder infection",
+    "blood pressure issues",
+    "bone fracture",
+    "breathing problems",
+    "burn injury",
+    "cold symptoms",
+    "concussion",
+    "eye infection",
+    "flu symptoms",
+    "food poisoning",
+    "heat exhaustion",
+    "hemorrhoids",
+    "infected wound",
+    "injury from sports",
+    "memory problems",
+    "nail problems",
+    "open wound",
+    "panic attack",
+    "sinus infection",
+    "skin issue",
+    "sprain",
+    "sunburn",
+    "urinary problems"
+   ],
+   "problems": []
+  }
+ },
+ "robustness": {
+  "inputs": 510,
+  "exceptions": 0,
+  "reported_as_unprocessable": 6,
+  "seconds": 3.04
+ },
+ "first_run": {
+  "passed": 122,
+  "n": 130,
+  "mq": 11849,
+  "mq_n": 14979,
+  "pt": 0.918373778758273
+ },
+ "changes": [
+  "Label corrections (the pipeline was right; my labels were wrong): body part 'chest' in 'I have a wheeze and my chest is tight', body part 'toe' in 'My toe hurts', and '12345' (digits are content, so it is processed and comes out unknown, not an error).",
+  "Multiword complaint cues ('short of breath', 'throwing up', 'burning sensation' ...) are now reported as unmatched phrases (they never become symptoms).",
+  "The hedge window was widened from 5 to 7 tokens so that 'I am not sure if I have a fever' is flagged uncertain.",
+  "'not bad', 'not severe', 'not serious', 'not too' no longer negate the symptom that follows ('It is not bad, just a slight cough').",
+  "Severity words inside a question ('Is a headache serious?') are not reported, and a severity inside a negated phrase ('I do not have severe pain') is dropped from entities.severity (kept in entity_details).",
+  "Generic health-question frames the first MedQuAD run showed to be missing were added: outlook for, prognosis, stages of, at risk for, survival rate, clinical trials, how many people are affected, complications of, support groups for.",
+  "New pattern: body part + adjective maps to an existing entry ('my eyes are red' -> 'red eyes', 'my skin is dry' -> 'dry skin').",
+  "Intent is judged per clause, so 'I have a cough, can you find a hospital near me?' is a statement plus a request.",
+  "Age of another person ('my 5 year old son') is kept in entity_details.age and no longer in entities.age; 'a 40 year old man' stays unspecified.",
+  "Evaluation check fixed: a more specific vocabulary entry (skin rash for the label rash) now counts as finding the label's symptom."
+ ]
+}

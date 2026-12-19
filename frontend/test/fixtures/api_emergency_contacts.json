@@ -1,0 +1,60 @@
+{
+ "success": true,
+ "region": "India",
+ "last_checked": "2026-11-19",
+ "has_verified_contact": true,
+ "contacts": [
+  {
+   "number": "112",
+   "label": "National emergency number (police, fire, health and other helplines)",
+   "short_label": "national emergency number",
+   "scope": "national",
+   "tel_url": "tel:112",
+   "verification_status": "verified_official_source",
+   "verified_on": "2026-11-19",
+   "official_sources": [
+    {
+     "organisation": "Press Information Bureau, Ministry of Home Affairs, Government of India",
+     "title": "Pan-India Emergency Number '112' launched (19 Feb 2019)",
+     "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=188727&reg=3&lang=2"
+    },
+    {
+     "organisation": "Press Information Bureau, Ministry of Home Affairs, Government of India",
+     "title": "Emergency Response Support System (ERSS-Dial 112) is operational in 27 States/UTs (3 Dec 2019)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1594669&reg=3&lang=2"
+    }
+   ],
+   "caveat": "Coverage and the exact services behind 112 differ by state and have changed since these 2019 releases. Confirm current availability for your state before relying on it."
+  },
+  {
+   "number": "108",
+   "label": "Ambulance service (state-run in many states)",
+   "short_label": "ambulance, where the service runs in your state",
+   "scope": "state_dependent",
+   "tel_url": "tel:108",
+   "verification_status": "verified_official_source",
+   "verified_on": "2026-11-19",
+   "official_sources": [
+    {
+     "organisation": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+     "title": "Ambulance Under NRHM (parliamentary reply)",
+     "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176243&reg=48&lang=2"
+    },
+    {
+     "organisation": "Madhya Pradesh Police, Dial-112 portal (state government)",
+     "title": "About Dial 112",
+     "url": "https://dial112.mppolice.gov.in/about.php"
+    }
+   ],
+   "caveat": "108 is an ambulance number that exists in many states but not all, and the operator differs by state. If 108 does not connect where you are, use 112."
+  }
+ ],
+ "not_displayed_count": 0,
+ "fallback_text": "Call your local emergency number now.",
+ "warnings": [],
+ "numbers_work_everywhere": false,
+ "notes": [
+  "A number may not work in every location or from every phone, and which services answer it differs by state. Each number's own caveat is shown. If a number does not connect, try another listed number or your local emergency number.",
+  "Tapping a number only opens your phone's dialler. No call is placed until you press call yourself."
+ ]
+}

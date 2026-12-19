@@ -1,0 +1,188 @@
+{
+ "success": true,
+ "priority": "emergency_contacts_first",
+ "emergency_contacts": {
+  "region": "India",
+  "last_checked": "2026-11-19",
+  "has_verified_contact": true,
+  "contacts": [
+   {
+    "number": "112",
+    "label": "National emergency number (police, fire, health and other helplines)",
+    "short_label": "national emergency number",
+    "scope": "national",
+    "tel_url": "tel:112",
+    "verification_status": "verified_official_source",
+    "verified_on": "2026-11-19",
+    "official_sources": [
+     {
+      "organisation": "Press Information Bureau, Ministry of Home Affairs, Government of India",
+      "title": "Pan-India Emergency Number '112' launched (19 Feb 2019)",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=188727&reg=3&lang=2"
+     },
+     {
+      "organisation": "Press Information Bureau, Ministry of Home Affairs, Government of India",
+      "title": "Emergency Response Support System (ERSS-Dial 112) is operational in 27 States/UTs (3 Dec 2019)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1594669&reg=3&lang=2"
+     }
+    ],
+    "caveat": "Coverage and the exact services behind 112 differ by state and have changed since these 2019 releases. Confirm current availability for your state before relying on it."
+   },
+   {
+    "number": "108",
+    "label": "Ambulance service (state-run in many states)",
+    "short_label": "ambulance, where the service runs in your state",
+    "scope": "state_dependent",
+    "tel_url": "tel:108",
+    "verification_status": "verified_official_source",
+    "verified_on": "2026-11-19",
+    "official_sources": [
+     {
+      "organisation": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "title": "Ambulance Under NRHM (parliamentary reply)",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176243&reg=48&lang=2"
+     },
+     {
+      "organisation": "Madhya Pradesh Police, Dial-112 portal (state government)",
+      "title": "About Dial 112",
+      "url": "https://dial112.mppolice.gov.in/about.php"
+     }
+    ],
+    "caveat": "108 is an ambulance number that exists in many states but not all, and the operator differs by state. If 108 does not connect where you are, use 112."
+   }
+  ],
+  "not_displayed_count": 0,
+  "fallback_text": "Call your local emergency number now.",
+  "warnings": [],
+  "numbers_work_everywhere": false,
+  "notes": [
+   "A number may not work in every location or from every phone, and which services answer it differs by state. Each number's own caveat is shown. If a number does not connect, try another listed number or your local emergency number.",
+   "Tapping a number only opens your phone's dialler. No call is placed until you press call yourself."
+  ]
+ },
+ "instructions": [
+  "Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state). Do this first. Do not wait for this page, a hospital search or a reply.",
+  "Tell the operator where you are, what has happened and how many people need help.",
+  "If someone is with you, ask them to help you make the call and to stay with the person.",
+  "Follow the operator's instructions. This website cannot give treatment instructions, diagnose, or call, send or track an ambulance.",
+  "Looking for a hospital (below) is optional and comes after you have called."
+ ],
+ "hospitals": [
+  {
+   "hospital_id": "osm-way-38750705",
+   "name": "Vydehi Superspeciality Hospital",
+   "distance_km": 0.39,
+   "distance_type": "straight_line",
+   "direction": "S",
+   "hospital_type": "Private",
+   "address": "No.2 Vittal Mallya Road",
+   "city": "Bengaluru",
+   "district": "Bengaluru Urban",
+   "state": "Karnataka",
+   "pincode": "560001",
+   "phone": "+918022277979",
+   "call_url": "tel:+918022277979",
+   "directions_url": "https://www.google.com/maps/dir/?api=1&destination=12.968155,77.595042",
+   "latitude": 12.9681553,
+   "longitude": 77.5950421,
+   "emergency_services": {
+    "per_source": "unknown",
+    "label": "Emergency service: not recorded (unknown).",
+    "verification_status": "unverified",
+    "accepting_emergency_patients_confirmed": false
+   },
+   "verification_status": "unverified",
+   "source": "OpenStreetMap",
+   "source_url": "https://www.openstreetmap.org/way/38750705",
+   "quality_flags": [],
+   "possible_duplicates": []
+  },
+  {
+   "hospital_id": "osm-node-6944400815",
+   "name": "Bhavatprabhu Hospitals Pvt Limited",
+   "distance_km": 0.69,
+   "distance_type": "straight_line",
+   "direction": "SW",
+   "hospital_type": "Unknown",
+   "address": "No.2 , 8Th A Main,S.R.Nagar,Near Corporation Offices",
+   "city": null,
+   "district": "Bengaluru Urban",
+   "state": "Karnataka",
+   "pincode": "560027",
+   "phone": null,
+   "call_url": null,
+   "directions_url": "https://www.google.com/maps/dir/?api=1&destination=12.967061,77.590316",
+   "latitude": 12.9670615,
+   "longitude": 77.5903161,
+   "emergency_services": {
+    "per_source": "unknown",
+    "label": "Emergency service: not recorded (unknown).",
+    "verification_status": "unverified",
+    "accepting_emergency_patients_confirmed": false
+   },
+   "verification_status": "unverified",
+   "source": "OpenStreetMap",
+   "source_url": "https://www.openstreetmap.org/node/6944400815",
+   "quality_flags": [],
+   "possible_duplicates": []
+  },
+  {
+   "hospital_id": "osm-node-7576958120",
+   "name": "Dr. Rudrappa's Hospital",
+   "distance_km": 0.74,
+   "distance_type": "straight_line",
+   "direction": "S",
+   "hospital_type": "Unknown",
+   "address": "Sampangi Rama Nagara, Bengaluru",
+   "city": null,
+   "district": "Bengaluru Urban",
+   "state": "Karnataka",
+   "pincode": "560027",
+   "phone": null,
+   "call_url": null,
+   "directions_url": "https://www.google.com/maps/dir/?api=1&destination=12.965030,77.595495",
+   "latitude": 12.9650303,
+   "longitude": 77.5954946,
+   "emergency_services": {
+    "per_source": "unknown",
+    "label": "Emergency service: not recorded (unknown).",
+    "verification_status": "unverified",
+    "accepting_emergency_patients_confirmed": false
+   },
+   "verification_status": "unverified",
+   "source": "OpenStreetMap",
+   "source_url": "https://www.openstreetmap.org/node/7576958120",
+   "quality_flags": [],
+   "possible_duplicates": []
+  }
+ ],
+ "total_results": 797,
+ "returned": 3,
+ "search_radius_km": 10,
+ "location_source": "coordinates",
+ "location_approximate": false,
+ "ordering": "straight-line distance only; not a ranking of medical suitability or safety",
+ "emergency_listed_first": 0,
+ "not_confirmed": [
+  "that any hospital is accepting emergency patients",
+  "that any hospital has available beds",
+  "ICU capacity",
+  "ambulance availability",
+  "opening hours or staffing"
+ ],
+ "ambulance": {
+  "ambulance_dispatch_available": false,
+  "live_integrations": [],
+  "booking_supported": false,
+  "tracking_supported": false,
+  "message": "Live ambulance dispatch is not connected.",
+  "details": "/api/ambulance/status"
+ },
+ "appointment_booking_offered": false,
+ "notes": [
+  "In an emergency call your local emergency number first (112 in India) and do not wait for this list. Nothing here confirms that any hospital can accept an emergency patient, and no ambulance is called or promised from here.",
+  "Distances are straight-line (as the crow flies), not distances by road. The route and travel time can be much longer and depend on roads and traffic; use the directions link for the real route.",
+  "Hospitals are listed by straight-line distance from an unverified directory (OpenStreetMap volunteers and survey lists, collected in November 2026). The nearest hospital is not necessarily the safest or the most suitable one. None of the listed hospitals has confirmed to this service that it can accept an emergency patient; emergency information shown is exactly as recorded and is unverified."
+ ],
+ "disclaimer": "HealthAssist AI is an educational prototype. It is not a medical device, cannot diagnose, can miss emergencies, and cannot call, send or track an ambulance. If anyone may be in danger, call the emergency number yourself."
+}

@@ -1,0 +1,136 @@
+{
+  "bge-small-en-v1.5": {
+    "A_strict_qa_pair": {
+      "bm25": {
+        "hit@1": 0.301,
+        "hit@3": 0.575,
+        "hit@5": 0.729,
+        "hit@10": 0.863,
+        "mrr@10": 0.474
+      },
+      "dense": {
+        "hit@1": 0.622,
+        "hit@3": 0.844,
+        "hit@5": 0.909,
+        "hit@10": 0.953,
+        "mrr@10": 0.741
+      },
+      "hybrid": {
+        "hit@1": 0.453,
+        "hit@3": 0.752,
+        "hit@5": 0.861,
+        "hit@10": 0.936,
+        "mrr@10": 0.621
+      },
+      "hybrid+cond": {
+        "hit@1": 0.507,
+        "hit@3": 0.785,
+        "hit@5": 0.883,
+        "hit@10": 0.958,
+        "mrr@10": 0.663
+      },
+      "hybrid (rerank subset)": {
+        "hit@1": 0.412,
+        "hit@3": 0.688,
+        "hit@5": 0.838,
+        "hit@10": 0.938,
+        "mrr@10": 0.588
+      },
+      "hybrid+rerank (subset)": {
+        "hit@1": 0.6,
+        "hit@3": 0.825,
+        "hit@5": 0.9,
+        "hit@10": 0.963,
+        "mrr@10": 0.73
+      }
+    },
+    "A_lenient_same_condition": {
+      "bm25": {
+        "hit@1": 0.858,
+        "hit@3": 0.937,
+        "hit@5": 0.963,
+        "hit@10": 0.985,
+        "mrr@10": 0.902
+      },
+      "dense": {
+        "hit@1": 0.932,
+        "hit@3": 0.986,
+        "hit@5": 0.993,
+        "hit@10": 0.999,
+        "mrr@10": 0.96
+      },
+      "hybrid": {
+        "hit@1": 0.908,
+        "hit@3": 0.977,
+        "hit@5": 0.987,
+        "hit@10": 0.994,
+        "mrr@10": 0.943
+      },
+      "hybrid+cond": {
+        "hit@1": 0.988,
+        "hit@3": 0.99,
+        "hit@5": 0.993,
+        "hit@10": 0.997,
+        "mrr@10": 0.99
+      }
+    },
+    "B_patient_text_to_disease_pages": {
+      "bm25": {
+        "hit@1": 0.151,
+        "hit@3": 0.239,
+        "hit@5": 0.298,
+        "hit@10": 0.381,
+        "mrr@10": 0.214
+      },
+      "dense": {
+        "hit@1": 0.115,
+        "hit@3": 0.208,
+        "hit@5": 0.263,
+        "hit@10": 0.329,
+        "mrr@10": 0.177
+      },
+      "hybrid": {
+        "hit@1": 0.17,
+        "hit@3": 0.243,
+        "hit@5": 0.297,
+        "hit@10": 0.408,
+        "mrr@10": 0.228
+      },
+      "hybrid+cond": {
+        "hit@1": 0.117,
+        "hit@3": 0.178,
+        "hit@5": 0.235,
+        "hit@10": 0.323,
+        "mrr@10": 0.168
+      },
+      "hybrid (rerank subset)": {
+        "hit@1": 0.25,
+        "hit@3": 0.287,
+        "hit@5": 0.312,
+        "hit@10": 0.438,
+        "mrr@10": 0.289
+      },
+      "hybrid+rerank (subset)": {
+        "hit@1": 0.163,
+        "hit@3": 0.263,
+        "hit@5": 0.312,
+        "hit@10": 0.412,
+        "mrr@10": 0.239
+      }
+    },
+    "B_labels_without_any_reference_chunk": [],
+    "B_n_queries": 1060,
+    "C_abstention": {
+      "auroc": 0.998,
+      "n_answerable": 514,
+      "n_unanswerable": 56,
+      "answerable_conf_mean": 0.856,
+      "unanswerable_conf_mean": 0.601,
+      "best_balanced_threshold": 0.725,
+      "balanced_acc": 0.979,
+      "threshold_keeping_95pct_answerable": 0.776,
+      "unanswerable_rejected_at_that_threshold": 1.0,
+      "unanswerable_that_pass": []
+    }
+  }
+}

@@ -1,0 +1,15 @@
+warning_sign,merged_into_id,source,source_url,source_record_id,reason
+Has a rash that does not fade when you press it,ews-0029,NHS,https://www.nhs.uk/conditions/sepsis/,nhs-conditions-sepsis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+Has symptoms you're worried might be sepsis,ews-0035,NHS,https://www.nhs.uk/conditions/sepsis/,nhs-conditions-sepsis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+"Has a very high or very low temperature, feels hot or cold to the touch, or is shivery",ews-0039,NHS,https://www.nhs.uk/conditions/meningitis/,nhs-conditions-meningitis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+"Is confused, has slurred speech, or is not making sense",ews-0037,NHS,https://www.nhs.uk/conditions/meningitis/,nhs-conditions-meningitis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+Has a rash that does not fade when you press it,ews-0029,NHS,https://www.nhs.uk/conditions/meningitis/,nhs-conditions-meningitis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+"Has a very high temperature – 38C or more in babies under 3 months old, or 39C or more in babies 3 to 6 months old",ews-0030,NHS,https://www.nhs.uk/conditions/meningitis/,nhs-conditions-meningitis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+"Has a very low temperature – less than 36C, or feels cold to the touch or is shivery",ews-0031,NHS,https://www.nhs.uk/conditions/meningitis/,nhs-conditions-meningitis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+"Has a weak, high-pitched or continuous cry",ews-0032,NHS,https://www.nhs.uk/conditions/meningitis/,nhs-conditions-meningitis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+Has a rash that does not fade when you press it,ews-0029,NHS,https://www.nhs.uk/conditions/meningitis/,nhs-conditions-meningitis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+Has symptoms you're worried might be meningitis,ews-0043,NHS,https://www.nhs.uk/conditions/meningitis/,nhs-conditions-meningitis-1,exact duplicate wording; source kept in supporting_sources of the surviving entry
+"If you think that you or someone else is having a stroke, call 911 right away.",ews-0117,MedlinePlus,https://medlineplus.gov/stroke.html,medlineplus-stroke,exact duplicate wording; source kept in supporting_sources of the surviving entry
+- Time to call 911.,ews-0118,MedlinePlus,https://medlineplus.gov/ischemicstroke.html,medlineplus-ischemic-stroke,exact duplicate wording; source kept in supporting_sources of the surviving entry
+- Time to call 911.,ews-0118,MedlinePlus,https://medlineplus.gov/hemorrhagicstroke.html,medlineplus-hemorrhagic-stroke,exact duplicate wording; source kept in supporting_sources of the surviving entry
+Loss of consciousness,ews-0089,MedlinePlus,https://medlineplus.gov/shock.html,medlineplus-shock,exact duplicate wording; source kept in supporting_sources of the surviving entry

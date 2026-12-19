@@ -1,0 +1,84 @@
+{
+ "success": true,
+ "ambulance_dispatch_available": false,
+ "live_integrations": [],
+ "booking_supported": false,
+ "tracking_supported": false,
+ "message": "Live ambulance dispatch is not connected.",
+ "limits": "This service cannot call, send, book or track an ambulance, and it does not know whether any ambulance is available. Call the emergency number yourself. A hospital's emergency tag, its existence or its type says nothing about ambulance availability.",
+ "ambulance_numbers": [
+  {
+   "number": "108",
+   "tel_url": "tel:108",
+   "label": "Ambulance service (state-run in many states)",
+   "scope": "state_dependent",
+   "caveat": "108 is an ambulance number that exists in many states but not all, and the operator differs by state. If 108 does not connect where you are, use 112.",
+   "verified_on": "2026-11-19",
+   "official_sources": [
+    {
+     "organisation": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+     "title": "Ambulance Under NRHM (parliamentary reply)",
+     "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176243&reg=48&lang=2"
+    },
+    {
+     "organisation": "Madhya Pradesh Police, Dial-112 portal (state government)",
+     "title": "About Dial 112",
+     "url": "https://dial112.mppolice.gov.in/about.php"
+    }
+   ]
+  }
+ ],
+ "ambulance_number_note": "Taken from the verified emergency contact configuration. It is a number to call yourself, not a connected service, and it does not run in every state.",
+ "provider_directory": {
+  "present": true,
+  "readable": true,
+  "providers_total": 0,
+  "verified_and_current": 0,
+  "unverified": 0,
+  "expired": 0,
+  "message": "The provider directory is empty: no ambulance provider has been supplied by an entitled source."
+ },
+ "investigated_sources": [
+  {
+   "name": "112 India / ERSS (Emergency Response Support System, Ministry of Home Affairs; developed by C-DAC)",
+   "provides": "the national single emergency number and an official SOS app that sends a location with a call to 112",
+   "access": "an official app for users; for other systems the MHA's ERSS 2.0 guidelines describe standard secure APIs and a push model for data exchange between systems, through the state and central authorities",
+   "finding": "No public developer programme, terms or credentials for third-party ambulance dispatch were found. Access would need an arrangement with the state authority or the ERSS operator.",
+   "implemented": false,
+   "tested": false
+  },
+  {
+   "name": "State ambulance services (108 / 102 operators, which differ by state)",
+   "provides": "ambulance dispatch in the states where they run",
+   "access": "state governments and their operators",
+   "finding": "108 does not run in every state (the Phase 3 contact file records this with its official source). Integration of state ambulance centres with 112 is described as phased and uneven. No open API was found.",
+   "implemented": false,
+   "tested": false
+  },
+  {
+   "name": "Private ambulance providers and booking platforms",
+   "provides": "booking of private ambulances",
+   "access": "a commercial agreement and credentials from each provider",
+   "finding": "No agreement exists. Any such provider would be listed only after its own verified supply of its details.",
+   "implemented": false,
+   "tested": false
+  },
+  {
+   "name": "Hospital ambulance services",
+   "provides": "a hospital's own ambulance",
+   "access": "the hospital, by agreement",
+   "finding": "Not available. Hospital emergency or ambulance tags in the directory are unverified and are never used to infer an ambulance.",
+   "implemented": false,
+   "tested": false
+  },
+  {
+   "name": "Authorised manual directory import",
+   "provides": "a verified provider listing from an entitled source",
+   "access": "the supplier registers as a data source and brings a curated file",
+   "finding": "Built and tested with temporary fictional records; the shipped directory is empty.",
+   "implemented": true,
+   "tested": true
+  }
+ ],
+ "checked_on": "2026-11-20"
+}

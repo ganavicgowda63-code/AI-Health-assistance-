@@ -1,0 +1,64 @@
+{
+  "intent_handwritten": {
+    "n": 68,
+    "accuracy": 1.0,
+    "errors": []
+  },
+  "intent_medquad_questions": {
+    "n": 4000,
+    "distribution": {
+      "health_question": 3997,
+      "other": 1,
+      "medication_question": 2
+    },
+    "health_question_rate": 0.999
+  },
+  "intent_patient_texts": {
+    "n": 1060,
+    "distribution": {
+      "symptom_report": 876,
+      "emergency": 172,
+      "other": 11,
+      "medication_question": 1
+    },
+    "symptom_report_or_emergency_rate": 0.989
+  },
+  "extraction_train_split": {
+    "n": 849,
+    "texts_with_>=1_symptom": 0.978,
+    "mean_symptoms_extracted": 3.49,
+    "top1_all_texts": 0.589,
+    "top3_all_texts": 0.761,
+    "top1_when_symptoms_found": 0.602
+  },
+  "extraction_test_split": {
+    "n": 211,
+    "texts_with_>=1_symptom": 0.972,
+    "mean_symptoms_extracted": 3.32,
+    "top1_all_texts": 0.578,
+    "top3_all_texts": 0.758,
+    "top1_when_symptoms_found": 0.595
+  },
+  "combination_test_split": {
+    "text_model_only": 0.938,
+    "extraction_plus_structured_only": 0.578,
+    "fused": 0.948,
+    "fusion_weight_for_extraction": 0.1,
+    "fusion_cv_top1_on_train_by_weight": {
+      "0.0": 0.941,
+      "0.1": 0.942,
+      "0.2": 0.923,
+      "0.3": 0.888,
+      "0.4": 0.84,
+      "0.5": 0.788,
+      "0.6": 0.744,
+      "0.7": 0.715,
+      "0.8": 0.702,
+      "0.9": 0.662,
+      "1.0": 0.589
+    },
+    "extraction_top1_if_>=3_symptoms": 0.703,
+    "extraction_top1_if_<3_symptoms": 0.386,
+    "share_of_texts_with_>=3_symptoms": 0.607
+  }
+}

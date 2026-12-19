@@ -1,0 +1,156 @@
+{
+  "collected_at": "2026-11-19",
+  "openstreetmap": {
+    "per_state": {
+      "IN-AN": {
+        "status": "already collected",
+        "elements": 21
+      },
+      "IN-AP": {
+        "status": "already collected",
+        "elements": 4475
+      },
+      "IN-AR": {
+        "status": "already collected",
+        "elements": 36
+      },
+      "IN-AS": {
+        "status": "already collected",
+        "elements": 394
+      },
+      "IN-BR": {
+        "status": "already collected",
+        "elements": 800
+      },
+      "IN-CH": {
+        "status": "already collected",
+        "elements": 77
+      },
+      "IN-CG": {
+        "status": "already collected",
+        "elements": 605
+      },
+      "IN-DH": {
+        "status": "already collected",
+        "elements": 38
+      },
+      "IN-DL": {
+        "status": "already collected",
+        "elements": 658
+      },
+      "IN-GA": {
+        "status": "already collected",
+        "elements": 188
+      },
+      "IN-GJ": {
+        "status": "already collected",
+        "elements": 5205
+      },
+      "IN-HR": {
+        "status": "already collected",
+        "elements": 1425
+      },
+      "IN-HP": {
+        "status": "already collected",
+        "elements": 387
+      },
+      "IN-JK": {
+        "status": "already collected",
+        "elements": 304
+      },
+      "IN-JH": {
+        "status": "already collected",
+        "elements": 698
+      },
+      "IN-KA": {
+        "status": "already collected",
+        "elements": 3612
+      },
+      "IN-KL": {
+        "status": "already collected",
+        "elements": 5261
+      },
+      "IN-LA": {
+        "status": "already collected",
+        "elements": 19
+      },
+      "IN-LD": {
+        "status": "already collected",
+        "elements": 4
+      },
+      "IN-MP": {
+        "status": "already collected",
+        "elements": 2104
+      },
+      "IN-MH": {
+        "status": "already collected",
+        "elements": 8190
+      },
+      "IN-MN": {
+        "status": "already collected",
+        "elements": 67
+      },
+      "IN-ML": {
+        "status": "already collected",
+        "elements": 61
+      },
+      "IN-MZ": {
+        "status": "already collected",
+        "elements": 50
+      },
+      "IN-NL": {
+        "status": "already collected",
+        "elements": 62
+      },
+      "IN-OD": {
+        "status": "already collected",
+        "elements": 1023
+      },
+      "IN-PY": {
+        "status": "already collected",
+        "elements": 93
+      },
+      "IN-PB": {
+        "status": "already collected",
+        "elements": 3048
+      },
+      "IN-RJ": {
+        "status": "already collected",
+        "elements": 2813
+      },
+      "IN-SK": {
+        "status": "already collected",
+        "elements": 20
+      },
+      "IN-TN": {
+        "status": "already collected",
+        "elements": 5833
+      },
+      "IN-TG": {
+        "status": "already collected",
+        "elements": 2900
+      },
+      "IN-TR": {
+        "status": "already collected",
+        "elements": 48
+      },
+      "IN-UP": {
+        "status": "already collected",
+        "elements": 3584
+      },
+      "IN-UK": {
+        "status": "already collected",
+        "elements": 447
+      },
+      "IN-WB": {
+        "status": "already collected",
+        "elements": 1192
+      }
+    },
+    "merged": {
+      "rows": 55741,
+      "output": "dataset\\processed\\hospitals_osm_india.csv"
+    },
+    "state_codes_with_no_hospitals_or_failed": []
+  }
+}

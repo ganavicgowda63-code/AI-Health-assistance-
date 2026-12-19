@@ -1,0 +1,11 @@
+{
+  "collected_at": "2026-11-18",
+  "who_nhs": {
+    "attempted": 65,
+    "saved": 65,
+    "pages_with_a_stated_date": 65,
+    "failed": [],
+    "output": "dataset/medical_documents/who_nhs_pages.jsonl",
+    "nhs_licence_obligation": "attribution statement and refresh at least every 7 days if the content is republished"
+  }
+}

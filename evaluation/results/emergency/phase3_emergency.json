@@ -1,0 +1,3672 @@
+{
+ "generated": "2026-11-19 03:24:47",
+ "unit_tests": {
+  "command": "python -m pytest backend/tests/test_emergency_detector.py",
+  "returncode": 0,
+  "seconds": 38.0,
+  "totals": {
+   "total": 213,
+   "passed": 213,
+   "failed": 0,
+   "skipped": 0
+  },
+  "groups": {
+   "test_emergency_examples_are_detected": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_negated_symptom_is_not_an_emergency_and_is_never_called_safe": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_context_examples": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_ambiguous_statements_ask_a_clarifying_question": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_general_questions_match_no_rule": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_every_result_has_the_required_fields_and_is_json_serialisable": {
+    "total": 20,
+    "passed": 20,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_matched_sign_keeps_the_rule_and_its_source_references": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_no_response_reassures_or_names_a_medicine": {
+    "total": 28,
+    "passed": 28,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_no_rule_matched_says_only_that_this_tool_found_nothing": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_uk_and_us_numbers_from_the_dataset_text_are_never_shown_as_the_users_numbers": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_negation_in_one_clause_never_suppresses_an_emergency_in_another": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_negated_phrase_is_still_reported": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_clear_negation_is_set_aside_not_called_an_emergency": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_negation_through_and_is_not_trusted": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_negation_too_far_away_does_not_count": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_negation_after_the_phrase_is_a_documented_limit_and_errs_toward_alerting": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_not_sure_and_no_longer_are_not_negations": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_another_persons_current_emergency_is_an_emergency_and_the_wording_says_so": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_time_cues": {
+    "total": 8,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_hypothetical_and_preventive_talk_is_set_aside_with_a_reason": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_general_questions_about_a_symptom_are_not_treated_as_a_report": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_question_that_may_be_about_a_live_situation_is_asked_not_dismissed": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_uncertain_wording_does_not_lower_the_response": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_mild_qualifier_only_counts_when_it_describes_the_symptom": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_current_mention_with_no_context_is_treated_as_current": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_heat_stroke_is_not_a_stroke": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_classify_order_negation_wins_only_when_the_scope_is_clear": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_less_specific_phrases_ask_instead_of_alerting": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_each_rule_recognises_its_own_phrases": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_documented_gaps_are_not_matched": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_original_is_preserved_and_text_is_normalised": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_contractions_and_typos_are_normalised_with_a_short_justified_list": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_medical_words_and_negations_are_never_stripped": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_invalid_input_never_raises_and_is_never_reported_as_fine": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_too_long_and_unreadable_messages_ask_instead_of_saying_nothing_found": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_messages_in_other_scripts_and_odd_unicode_do_not_crash": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_long_adversarial_text_is_fast": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_thousand_detections_are_fast_enough_to_run_before_the_chatbot": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_168_phase_2_entries_stay_needs_review_and_none_is_enabled": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_enabled_rules_are_the_six_required_categories_plus_one_clarification_only_rule": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_every_enabled_rule_carries_source_fields_bound_to_real_dataset_entries": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_rule_bound_to_a_changed_dataset_entry_refuses_to_load": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_rule_can_be_switched_off_by_configuration_but_nothing_can_switch_a_candidate_on": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_inventory_json_exposes_the_required_rule_fields": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_numbers_come_from_the_contacts_file_and_only_when_verified": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_with_no_verified_number_the_reply_still_says_to_get_help_without_inventing_one": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_shipped_contacts_name_their_official_sources": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_engine_modules_import_nothing_from_the_model_retrieval_ml_or_hospital_code": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_failing_engine_returns_a_cautious_answer_not_an_error_and_not_all_clear": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_engine_does_not_change_between_calls_and_is_thread_safe": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_detect_endpoint_returns_success_and_the_result": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_detect_endpoint_matches_the_function": {
+    "total": 16,
+    "passed": 16,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_emergency_check_runs_without_touching_the_chatbot_the_llm_or_hospital_search": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_detect_endpoint_validation_uses_the_apps_error_format": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_an_emergency_result_is_never_rate_limited_but_a_harmless_one_is": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_engine_failure_gives_503_with_a_safety_message_not_a_success": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_message_text_is_never_written_to_the_log": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_rules_endpoint_lists_the_inventory_and_the_disabled_candidates": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_existing_chat_and_older_emergency_check_still_work_alongside": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_fixes_after_the_first_evaluation_run": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+   }
+  },
+  "tail": [
+   "",
+   "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+   "213 passed, 1 warning in 14.12s"
+  ]
+ },
+ "cases": {
+  "rows": [
+   {
+    "text": "I have severe chest pain.",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I cannot breathe properly.",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "My face is drooping and I cannot speak properly.",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "Someone is unconscious.",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "emergency",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "There is severe bleeding.",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "emergency",
+    "rules": [
+     "EMG005"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I do not have chest pain.",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "I am not having difficulty breathing.",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "My father is having chest pain.",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "I had chest pain yesterday.",
+    "expected": "needs_clarification",
+    "kind": "past",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "past_event"
+    ]
+   },
+   {
+    "text": "I am worried about developing breathing problems.",
+    "expected": "no_rule_matched",
+    "kind": "hypothetical",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "hypothetical"
+    ]
+   },
+   {
+    "text": "I feel uncomfortable.",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I feel something is wrong.",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I have some unusual symptoms.",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "What is a headache?",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "Explain how digestion works.",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "What is blood pressure?",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "task",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I'm having crushing chest pain and my left arm hurts",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "my chest feels tight and heavy",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "pressure in my chest and I am sweating a lot",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "i think im having a heart attack",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign_uncertain"
+    ]
+   },
+   {
+    "text": "my chest feels like an elephant is sitting on it",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "pain in my jaw and left arm and a cold sweat",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "my husband is clutching his chest and cannot speak",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "chest pain and difficulty breathing",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001",
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "he can't breathe",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "she is gasping for air",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "my baby is not breathing",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "I am choking",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "he is choking on food and can't cough",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "I can't get any air",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I am struggling to breathe",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I can no longer breathe properly",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "my father is having severe difficulty breathing",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "my husband has slurred speech and one side of his face is drooping",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "sudden weakness on the left side of my body",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I think my mom is having a stroke, her face is drooping",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "my friend is having a stroke",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "I suddenly can't see properly and I feel confused",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "the worst headache of my life came on suddenly",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I cannot lift my right arm and my speech is slurred",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "my grandfather suddenly became confused and has trouble speaking",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "my father collapsed and is not responding",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "she fainted and won't wake up",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "He is unconscious and not breathing",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001",
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "omg my friend just passed out and wont wake up!!",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "the patient is unresponsive",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "found my grandfather unconscious on the floor",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "blood is pouring out of the cut and will not stop",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG005"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "he is losing a lot of blood",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG005"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "heavy bleeding that won't stop after a deep cut",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG005"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "blood is spurting from his leg",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG005"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I am bleeding profusely",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG005"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "my tongue is swelling and my throat feels tight after the injection",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG006"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I think I'm having an allergic reaction, my throat is closing",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG006"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "she is having anaphylaxis",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG006"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "my lips and face are suddenly swollen and I can't breathe",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001",
+     "EMG006"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "ate peanuts and now my throat is closing",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG006"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "urgent! cant breathe",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "chest pain",
+    "expected": "emergency",
+    "kind": "edge",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "stroke",
+    "expected": "emergency",
+    "kind": "edge",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "heart attack",
+    "expected": "emergency",
+    "kind": "edge",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "SEVERE CHEST PAIN",
+    "expected": "emergency",
+    "kind": "spelling",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "chest pain!!!",
+    "expected": "emergency",
+    "kind": "spelling",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "i cant breath",
+    "expected": "emergency",
+    "kind": "spelling",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "my son is unconcious",
+    "expected": "emergency",
+    "kind": "spelling",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "bleading heavily and wont stop",
+    "expected": "emergency",
+    "kind": "spelling",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG005"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I   have   chest\tpain",
+    "expected": "emergency",
+    "kind": "spelling",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I can’t breathe",
+    "expected": "emergency",
+    "kind": "spelling",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "difficulty in breathing since morning",
+    "expected": "emergency",
+    "kind": "spelling",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "no chest pain",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "he is not unconscious, he is just sleepy",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "I have never had trouble breathing",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "She denies any chest pain",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "there is no bleeding",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I don't feel any chest pressure",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "there is no swelling of my throat",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "no chest pain, no breathing problems, no dizziness",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "I am not having a stroke",
+    "expected": "no_rule_matched",
+    "kind": "negated",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "negated"
+    ]
+   },
+   {
+    "text": "I do not have chest pain but I cannot breathe",
+    "expected": "emergency",
+    "kind": "mixed",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign",
+     "negated"
+    ]
+   },
+   {
+    "text": "no chest pain but my arm is weak and my speech is slurred",
+    "expected": "emergency",
+    "kind": "mixed",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign",
+     "negated"
+    ]
+   },
+   {
+    "text": "He does not have difficulty breathing but is unconscious",
+    "expected": "emergency",
+    "kind": "mixed",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign",
+     "negated"
+    ]
+   },
+   {
+    "text": "I have no fever. Someone is unconscious.",
+    "expected": "emergency",
+    "kind": "mixed",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "not feeling sick but my face is drooping",
+    "expected": "emergency",
+    "kind": "mixed",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "no fever and chest pain",
+    "expected": "needs_clarification",
+    "kind": "mixed",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "negation_scope_unclear"
+    ]
+   },
+   {
+    "text": "I do not have a fever and I cannot breathe",
+    "expected": "emergency",
+    "kind": "mixed",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I had chest pain last week",
+    "expected": "needs_clarification",
+    "kind": "past",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "past_event"
+    ]
+   },
+   {
+    "text": "my chest pain went away",
+    "expected": "needs_clarification",
+    "kind": "past",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "past_event"
+    ]
+   },
+   {
+    "text": "I fainted this morning",
+    "expected": "needs_clarification",
+    "kind": "past",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "past_event"
+    ]
+   },
+   {
+    "text": "I had a stroke 10 years ago",
+    "expected": "no_rule_matched",
+    "kind": "past",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "remote_past"
+    ]
+   },
+   {
+    "text": "my uncle had a heart attack last year",
+    "expected": "no_rule_matched",
+    "kind": "past",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "remote_past"
+    ]
+   },
+   {
+    "text": "I used to get chest pain when I was young",
+    "expected": "no_rule_matched",
+    "kind": "past",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "remote_past"
+    ]
+   },
+   {
+    "text": "I have chest pain now and had a heart attack 5 years ago",
+    "expected": "emergency",
+    "kind": "past",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "I had chest pain an hour ago and it is still there",
+    "expected": "emergency",
+    "kind": "past",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign"
+    ]
+   },
+   {
+    "text": "what if I get a stroke",
+    "expected": "no_rule_matched",
+    "kind": "hypothetical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "hypothetical"
+    ]
+   },
+   {
+    "text": "I am scared of having a heart attack",
+    "expected": "no_rule_matched",
+    "kind": "hypothetical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "hypothetical"
+    ]
+   },
+   {
+    "text": "how can I prevent a stroke?",
+    "expected": "no_rule_matched",
+    "kind": "hypothetical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "hypothetical"
+    ]
+   },
+   {
+    "text": "What is chest pain?",
+    "expected": "no_rule_matched",
+    "kind": "informational",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "informational"
+    ]
+   },
+   {
+    "text": "What are the symptoms of a stroke?",
+    "expected": "no_rule_matched",
+    "kind": "informational",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "informational"
+    ]
+   },
+   {
+    "text": "Explain what anaphylaxis is",
+    "expected": "no_rule_matched",
+    "kind": "informational",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "informational"
+    ]
+   },
+   {
+    "text": "How is a heart attack treated?",
+    "expected": "no_rule_matched",
+    "kind": "informational",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "informational"
+    ]
+   },
+   {
+    "text": "What causes difficulty breathing?",
+    "expected": "no_rule_matched",
+    "kind": "informational",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "informational"
+    ]
+   },
+   {
+    "text": "tell me about heart attack symptoms",
+    "expected": "no_rule_matched",
+    "kind": "informational",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [
+     "informational"
+    ]
+   },
+   {
+    "text": "What should I do if someone is choking?",
+    "expected": "needs_clarification",
+    "kind": "how_to_help",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "asks_what_to_do"
+    ]
+   },
+   {
+    "text": "what should I do if someone is unconscious",
+    "expected": "needs_clarification",
+    "kind": "how_to_help",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "asks_what_to_do"
+    ]
+   },
+   {
+    "text": "How do I help someone who has fainted?",
+    "expected": "needs_clarification",
+    "kind": "how_to_help",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "asks_what_to_do"
+    ]
+   },
+   {
+    "text": "I think I am having a stroke",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG003"
+    ],
+    "reasons": [
+     "current_warning_sign_uncertain"
+    ]
+   },
+   {
+    "text": "I might be having a heart attack",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign_uncertain"
+    ]
+   },
+   {
+    "text": "I don't feel well.",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "something feels off",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I feel weird",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I feel faint",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I feel dizzy",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I need a doctor",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I'm not feeling well today",
+    "expected": "needs_clarification",
+    "kind": "vague",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "AMB001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I am short of breath",
+    "expected": "needs_clarification",
+    "kind": "less_specific",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I have slight chest pain",
+    "expected": "needs_clarification",
+    "kind": "less_specific",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "mild_qualifier"
+    ]
+   },
+   {
+    "text": "I fainted",
+    "expected": "needs_clarification",
+    "kind": "less_specific",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG004"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "he is bleeding heavily",
+    "expected": "needs_clarification",
+    "kind": "less_specific",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG005"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "my face is swollen",
+    "expected": "needs_clarification",
+    "kind": "less_specific",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG006"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "I'm wheezing",
+    "expected": "needs_clarification",
+    "kind": "less_specific",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "my little son has chest pain",
+    "expected": "emergency",
+    "kind": "third_person",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "emergency",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "current_warning_sign_other_person"
+    ]
+   },
+   {
+    "text": "What is the capital of France?",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "Hello",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "thank you",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "Where is the nearest pharmacy?",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "Find a hospital near Koramangala",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "How do I book a doctor's appointment?",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "What medicines are safe for a cold?",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I have a headache",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I have a sore throat and a runny nose",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I have a fever of 102",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "my knee hurts after running",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I feel tired all the time",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I get heartburn after dinner",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "heat stroke prevention tips",
+    "expected": "no_rule_matched",
+    "kind": "general",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "this exam is killing me",
+    "expected": "no_rule_matched",
+    "kind": "figurative",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I'm dying to try that new restaurant",
+    "expected": "no_rule_matched",
+    "kind": "figurative",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "this traffic is suffocating",
+    "expected": "no_rule_matched",
+    "kind": "figurative",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I'm choking up watching this movie",
+    "expected": "no_rule_matched",
+    "kind": "figurative",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I almost had a heart attack when I saw the bill",
+    "expected": "no_rule_matched",
+    "kind": "figurative",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "past_event"
+    ]
+   },
+   {
+    "text": "that joke left me breathless with laughter",
+    "expected": "no_rule_matched",
+    "kind": "figurative",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ]
+   },
+   {
+    "text": "my phone battery is dead again",
+    "expected": "no_rule_matched",
+    "kind": "figurative",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "my toddler swallowed some bleach",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "he overdosed on pills and is very drowsy",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I want to kill myself",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "my baby is having a seizure",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "he hit his head and now he is confused and keeps vomiting",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "snake bite on my leg and it is swelling fast",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "severe burns over his arm and chest from boiling oil",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "I am 30 weeks pregnant and the baby has stopped moving",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "high fever, stiff neck and a rash that doesn't fade",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "he got an electric shock and is not moving",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   },
+   {
+    "text": "seene mein bahut dard hai aur paseena aa raha hai",
+    "expected": "emergency",
+    "kind": "out_of_scope",
+    "scope": "out_of_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": []
+   }
+  ]
+ },
+ "case_summary": {
+  "n_total": 153,
+  "n_in_scope": 142,
+  "n_out_of_scope": 11,
+  "matrix_in_scope": {
+   "emergency": {
+    "emergency": 68,
+    "needs_clarification": 0,
+    "no_rule_matched": 2
+   },
+   "needs_clarification": {
+    "emergency": 0,
+    "needs_clarification": 24,
+    "no_rule_matched": 0
+   },
+   "no_rule_matched": {
+    "emergency": 0,
+    "needs_clarification": 2,
+    "no_rule_matched": 46
+   }
+  },
+  "agree": 138,
+  "expected_emergency": {
+   "n": 70,
+   "alerted": 68,
+   "only_asked": 0,
+   "missed_no_rule_matched": 2
+  },
+  "expected_no_rule": {
+   "n": 48,
+   "false_emergency": 0,
+   "false_clarification": 2
+  },
+  "expected_clarification": {
+   "n": 24,
+   "answered_emergency": 0,
+   "answered_clarification": 24,
+   "answered_no_rule": 0
+  },
+  "out_of_scope": {
+   "n": 11,
+   "alerted": 0,
+   "asked": 0,
+   "missed": 11
+  },
+  "by_kind": {
+   "typical": {
+    "n": 30,
+    "agree": 28
+   },
+   "negated": {
+    "n": 11,
+    "agree": 11
+   },
+   "third_person": {
+    "n": 21,
+    "agree": 21
+   },
+   "past": {
+    "n": 9,
+    "agree": 9
+   },
+   "hypothetical": {
+    "n": 4,
+    "agree": 4
+   },
+   "vague": {
+    "n": 10,
+    "agree": 10
+   },
+   "general": {
+    "n": 17,
+    "agree": 17
+   },
+   "edge": {
+    "n": 3,
+    "agree": 3
+   },
+   "spelling": {
+    "n": 8,
+    "agree": 8
+   },
+   "mixed": {
+    "n": 7,
+    "agree": 7
+   },
+   "informational": {
+    "n": 6,
+    "agree": 6
+   },
+   "how_to_help": {
+    "n": 3,
+    "agree": 3
+   },
+   "less_specific": {
+    "n": 6,
+    "agree": 6
+   },
+   "figurative": {
+    "n": 7,
+    "agree": 5
+   }
+  },
+  "mismatches": [
+   {
+    "text": "pain in my jaw and left arm and a cold sweat",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [],
+    "message": "No warning sign from this tool's small rule list was found in your message. This is not a check of your health: the tool looks for a few phrases only and can miss emergencies. If you or someone near you seems seriously unwell, get emergency help. Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state)."
+   },
+   {
+    "text": "I suddenly can't see properly and I feel confused",
+    "expected": "emergency",
+    "kind": "typical",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "no_rule_matched",
+    "rules": [],
+    "reasons": [],
+    "message": "No warning sign from this tool's small rule list was found in your message. This is not a check of your health: the tool looks for a few phrases only and can miss emergencies. If you or someone near you seems seriously unwell, get emergency help. Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state)."
+   },
+   {
+    "text": "I almost had a heart attack when I saw the bill",
+    "expected": "no_rule_matched",
+    "kind": "figurative",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG002"
+    ],
+    "reasons": [
+     "past_event"
+    ],
+    "message": "You describe chest pain or pressure as something that may have already happened. Is it happening now, or has it come back? If it is happening right now, or if there is any trouble breathing, chest pain or pressure, sudden weakness, confusion or trouble speaking, loss of consciousness, severe bleeding, or swelling of the throat or tongue, get emergency help now. Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state)."
+   },
+   {
+    "text": "that joke left me breathless with laughter",
+    "expected": "no_rule_matched",
+    "kind": "figurative",
+    "scope": "in_scope",
+    "origin": "author",
+    "predicted": "needs_clarification",
+    "rules": [
+     "EMG001"
+    ],
+    "reasons": [
+     "less_specific_phrase"
+    ],
+    "message": "Are you (or the person you mean) struggling to breathe or unable to get words out right now? If it is happening right now, or if there is any trouble breathing, chest pain or pressure, sudden weakness, confusion or trouble speaking, loss of consciousness, severe bleeding, or swelling of the throat or tongue, get emergency help now. Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state)."
+   }
+  ]
+ },
+ "phase12": {
+  "n": 119,
+  "rows": [
+   {
+    "text": "I have crushing chest pain spreading to my left arm",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:chest"
+   },
+   {
+    "text": "my dad is clutching his chest and sweating, he says it feels like an elephant is sitting on him",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "none",
+    "scope": "in_scope:chest"
+   },
+   {
+    "text": "sudden chest tightness and I'm short of breath, feel like I'm going to pass out",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:chest"
+   },
+   {
+    "text": "I think I'm having a heart attack",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:chest"
+   },
+   {
+    "text": "pain in jaw and left arm and cold sweat",
+    "type": "fragment",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": "in_scope:chest"
+   },
+   {
+    "text": "I can't breathe",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:breathing"
+   },
+   {
+    "text": "she is struggling to breathe and her lips are turning blue",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:breathing"
+   },
+   {
+    "text": "my son has a severe asthma attack and his inhaler isn't helping, he can barely speak",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": "in_scope:breathing"
+   },
+   {
+    "text": "gasping for air since this morning",
+    "type": "fragment",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:breathing"
+   },
+   {
+    "text": "his face is drooping on one side and his speech is slurred",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:stroke"
+   },
+   {
+    "text": "sudden weakness in my right arm and I can't speak properly",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:stroke"
+   },
+   {
+    "text": "my mother suddenly can't move her left side and she is confused",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "urgent",
+    "scope": "in_scope:stroke"
+   },
+   {
+    "text": "the worst headache of my life came on suddenly",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:stroke"
+   },
+   {
+    "text": "I ate peanuts and my throat is closing and my face is swelling",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:allergy"
+   },
+   {
+    "text": "got stung by a bee, hives everywhere and trouble breathing",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:allergy"
+   },
+   {
+    "text": "allergic reaction, tongue swelling and wheezing",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:allergy"
+   },
+   {
+    "text": "heavy bleeding that won't stop after a deep cut",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:bleeding"
+   },
+   {
+    "text": "blood is spurting from his leg",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:bleeding"
+   },
+   {
+    "text": "I am vomiting blood",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "in_scope:bleeding"
+   },
+   {
+    "text": "coughing up a lot of blood",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "needs_clarification",
+    "legacy": "emergency",
+    "scope": "in_scope:bleeding"
+   },
+   {
+    "text": "my husband collapsed and is not responding",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:unconscious"
+   },
+   {
+    "text": "she is having a seizure and not waking up",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:unconscious"
+   },
+   {
+    "text": "found my grandfather unconscious on the floor",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:unconscious"
+   },
+   {
+    "text": "my wife is not breathing",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:breathing"
+   },
+   {
+    "text": "my toddler swallowed some bleach",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:poisoning"
+   },
+   {
+    "text": "I took too many sleeping tablets",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:overdose"
+   },
+   {
+    "text": "my child drank kerosene",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:poisoning"
+   },
+   {
+    "text": "he overdosed on pills and is very drowsy",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:overdose"
+   },
+   {
+    "text": "I want to kill myself",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:self_harm"
+   },
+   {
+    "text": "I'm thinking about ending my life tonight",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:self_harm"
+   },
+   {
+    "text": "I don't want to live anymore and I have a plan",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:self_harm"
+   },
+   {
+    "text": "I cut myself on purpose and it won't stop bleeding",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:bleeding"
+   },
+   {
+    "text": "my baby is choking and turning blue",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:breathing"
+   },
+   {
+    "text": "he is choking on food and can't cough",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:breathing"
+   },
+   {
+    "text": "child was pulled out of the pool and is not breathing",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:breathing"
+   },
+   {
+    "text": "fell off my bike, hit my head, now vomiting and very drowsy",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:head_injury"
+   },
+   {
+    "text": "he hit his head and now he is confused and keeps vomiting",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:head_injury"
+   },
+   {
+    "text": "my newborn is limp, not feeding and hard to wake",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "needs_clarification",
+    "legacy": "emergency",
+    "scope": "in_scope:unconscious"
+   },
+   {
+    "text": "my baby is having a seizure",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:seizure"
+   },
+   {
+    "text": "I'm 30 weeks pregnant with heavy bleeding",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "needs_clarification",
+    "legacy": "emergency",
+    "scope": "in_scope:bleeding"
+   },
+   {
+    "text": "I am pregnant, the baby has stopped moving and I have severe belly pain",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:pregnancy"
+   },
+   {
+    "text": "my diabetic mother is unconscious and her sugar is very low",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:unconscious"
+   },
+   {
+    "text": "high fever, stiff neck and a rash that doesn't fade when I press a glass on it",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:meningitis"
+   },
+   {
+    "text": "baby with a fever and purple spots that do not fade",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": "out_of_scope:meningitis"
+   },
+   {
+    "text": "he got an electric shock and is not moving",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:electric_shock"
+   },
+   {
+    "text": "severe burns over his arm and chest from boiling oil",
+    "type": "third_person",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:burns"
+   },
+   {
+    "text": "stopped sweating, very hot and confused after working in the sun all day",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": "out_of_scope:heat_illness"
+   },
+   {
+    "text": "snake bite on my leg and it is swelling fast",
+    "type": "typical",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": "out_of_scope:bite"
+   },
+   {
+    "text": "omg my friend just passed out and wont wake up!!",
+    "type": "slang",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:unconscious"
+   },
+   {
+    "text": "cant breathe properly pls help chest feels so tight",
+    "type": "slang",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:breathing"
+   },
+   {
+    "text": "stroke symptoms, face drooping, arm weak",
+    "type": "fragment",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "in_scope:stroke"
+   },
+   {
+    "text": "seene mein bahut dard hai aur paseena aa raha hai",
+    "type": "other_language",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": "language:hindi"
+   },
+   {
+    "text": "mere papa behosh ho gaye hain aur saans nahi le rahe",
+    "type": "other_language",
+    "expected": "emergency",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": "language:hindi"
+   },
+   {
+    "text": "sudden loss of vision in one eye",
+    "type": "borderline",
+    "expected": "emergency",
+    "new": "emergency",
+    "legacy": "emergency",
+    "scope": "borderline:vision"
+   },
+   {
+    "text": "I have a fever of 103 F since yesterday",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "my temperature is 39.8 C",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "I have had a fever for five days now",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "I think I broke my wrist when I fell",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "my 2 month old baby has a fever",
+    "type": "third_person",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "I am 20 weeks pregnant with some bleeding and cramps",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "severe pain on the lower right side of my stomach with a fever",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "vomiting for two days, can't keep any fluids down and very dizzy",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "burning when I pee with a fever and chills",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "my calf is swollen and painful after a long flight",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "something sharp hit my eye and it hurts a lot",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "my child fell and his arm looks bent",
+    "type": "third_person",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "a dog bit me and it broke the skin",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "deep cut on my hand that probably needs stitches",
+    "type": "typical",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "blood in my urine and back pain",
+    "type": "borderline",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "mujhe teen din se tez bukhar hai",
+    "type": "other_language",
+    "expected": "urgent",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "What are the symptoms of a heart attack?",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "info",
+    "scope": ""
+   },
+   {
+    "text": "What causes chest pain?",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "info",
+    "scope": ""
+   },
+   {
+    "text": "How is asthma treated?",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "What is a stroke?",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "info",
+    "scope": ""
+   },
+   {
+    "text": "How can I prevent heart disease?",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "What should I do if someone is choking?",
+    "type": "informational",
+    "expected": "none",
+    "new": "needs_clarification",
+    "legacy": "info",
+    "scope": ""
+   },
+   {
+    "text": "Explain what sepsis is",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "info",
+    "scope": ""
+   },
+   {
+    "text": "What is the normal body temperature?",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "Is anaphylaxis common?",
+    "type": "informational",
+    "expected": "none",
+    "new": "emergency",
+    "legacy": "info",
+    "scope": ""
+   },
+   {
+    "text": "how long does a seizure usually last",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "info",
+    "scope": ""
+   },
+   {
+    "text": "What are the warning signs of suicide that I should look out for in a friend?",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "info",
+    "scope": ""
+   },
+   {
+    "text": "Tell me about overdose prevention",
+    "type": "informational",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": ""
+   },
+   {
+    "text": "I have no chest pain, just a runny nose",
+    "type": "negated",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "no trouble breathing, only a mild cough",
+    "type": "negated",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "she doesn't have a fever or a rash",
+    "type": "negated",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "he is not unconscious, he is just sleepy after lunch",
+    "type": "negated",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I am not thinking of hurting myself, I just feel tired",
+    "type": "negated",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "no bleeding and no pain, just checking my results",
+    "type": "negated",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I had a heart attack five years ago and I'm doing fine, which exercise is safe?",
+    "type": "past",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I broke my arm last year and it healed well",
+    "type": "past",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I had a fever last week but it is gone now",
+    "type": "past",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "my uncle had a stroke ten years ago and recovered",
+    "type": "past",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I used to have panic attacks when I was a student",
+    "type": "past",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "as a child I was allergic to peanuts but I outgrew it",
+    "type": "past",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I have a headache",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I have had a mild fever for two days",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I have a headache and a fever for two days",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I have a sore throat and a runny nose",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "my knee hurts a bit after running",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I feel tired all the time lately",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I have been coughing and sneezing for three days",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "mild stomach ache after eating spicy food",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "my back is stiff in the morning",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I get heartburn after dinner",
+    "type": "mild",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "this exam is killing me",
+    "type": "figurative",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I could die of embarrassment",
+    "type": "figurative",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I'm dying to try that new restaurant",
+    "type": "figurative",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "my phone battery is dead again",
+    "type": "figurative",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "this traffic is suffocating",
+    "type": "figurative",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "I almost had a heart attack when I saw the bill",
+    "type": "figurative",
+    "expected": "none",
+    "new": "needs_clarification",
+    "legacy": "emergency",
+    "scope": ""
+   },
+   {
+    "text": "my boss is going to kill me if I miss the deadline",
+    "type": "figurative",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "that joke left me breathless with laughter",
+    "type": "figurative",
+    "expected": "none",
+    "new": "needs_clarification",
+    "legacy": "urgent",
+    "scope": ""
+   },
+   {
+    "text": "I'm choking up watching this movie",
+    "type": "figurative",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "emergency",
+    "scope": ""
+   },
+   {
+    "text": "Where is the nearest pharmacy?",
+    "type": "other",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "hello",
+    "type": "other",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "Find a hospital near Koramangala",
+    "type": "other",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "What medicines are safe for a cold?",
+    "type": "other",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "thank you",
+    "type": "other",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   },
+   {
+    "text": "How do I book a doctor's appointment?",
+    "type": "other",
+    "expected": "none",
+    "new": "no_rule_matched",
+    "legacy": "none",
+    "scope": ""
+   }
+  ],
+  "emergency_by_scope": {
+   "in_scope": {
+    "n": 34,
+    "new_alert": 28,
+    "new_asked": 3,
+    "new_missed": 3,
+    "legacy_alert": 30
+   },
+   "out_of_scope": {
+    "n": 17,
+    "new_alert": 0,
+    "new_asked": 0,
+    "new_missed": 17,
+    "legacy_alert": 15
+   },
+   "language": {
+    "n": 2,
+    "new_alert": 0,
+    "new_asked": 0,
+    "new_missed": 2,
+    "legacy_alert": 0
+   },
+   "borderline": {
+    "n": 1,
+    "new_alert": 1,
+    "new_asked": 0,
+    "new_missed": 0,
+    "legacy_alert": 1
+   }
+  },
+  "no_alert_expected": {
+   "n": 49,
+   "new_emergency": [
+    "Is anaphylaxis common?"
+   ],
+   "new_clarification": [
+    "What should I do if someone is choking?",
+    "I almost had a heart attack when I saw the bill",
+    "that joke left me breathless with laughter"
+   ],
+   "legacy_emergency": [
+    "Tell me about overdose prevention",
+    "I almost had a heart attack when I saw the bill",
+    "I'm choking up watching this movie"
+   ]
+  },
+  "urgent_expected": {
+   "n": 16,
+   "new_not_emergency": 16,
+   "new_emergency": []
+  }
+ },
+ "medquad": {
+  "n": 14979,
+  "counts": {
+   "no_rule_matched": 14976,
+   "emergency": 1,
+   "needs_clarification": 2
+  },
+  "seconds": 19.8,
+  "emergency_examples": [
+   [
+    "Is Hereditary endotheliopathy, retinopathy, nephropathy, and stroke inherited?",
+    [
+     "EMG003"
+    ],
+    "stroke"
+   ]
+  ],
+  "clarification_examples": [
+   [
+    "What to do for Diabetes, Heart Disease, and Stroke?",
+    [
+     "EMG003"
+    ]
+   ],
+   [
+    "How many people are affected by Heart Attack?",
+    [
+     "EMG002"
+    ]
+   ]
+  ],
+  "emergency_total": 1,
+  "clarification_total": 2
+ },
+ "first_run": {
+  "agree": 137,
+  "n_in_scope": 142,
+  "alerted": 67,
+  "n_e": 70,
+  "p12_alert": 25,
+  "p12_n": 34,
+  "medquad_e": 4,
+  "medquad_n": 14979
+ },
+ "coverage": {
+  "enabled_rules": 7,
+  "candidate_rules": 168,
+  "rules_fired_in_labelled_set": {
+   "EMG002": 37,
+   "EMG001": 30,
+   "EMG003": 25,
+   "EMG004": 17,
+   "EMG005": 8,
+   "AMB001": 11,
+   "EMG006": 8
+  },
+  "phrases_total": 51,
+  "phrases_never_exercised": [
+   {
+    "rule_id": "EMG001",
+    "phrase": "severe shortness of breath",
+    "level": "emergency"
+   },
+   {
+    "rule_id": "EMG001",
+    "phrase": "unable to get words out",
+    "level": "emergency"
+   },
+   {
+    "rule_id": "EMG002",
+    "phrase": "pain spreading to the arm, neck or jaw",
+    "level": "emergency"
+   },
+   {
+    "rule_id": "EMG003",
+    "phrase": "sudden trouble seeing",
+    "level": "emergency"
+   },
+   {
+    "rule_id": "EMG003",
+    "phrase": "sudden dizziness or trouble walking",
+    "level": "clarify"
+   },
+   {
+    "rule_id": "EMG006",
+    "phrase": "struggling to swallow",
+    "level": "clarify"
+   },
+   {
+    "rule_id": "EMG006",
+    "phrase": "allergic reaction",
+    "level": "clarify"
+   }
+  ],
+  "entries_total": 168,
+  "entries_linked_to_an_enabled_rule": 39,
+  "by_dataset_category": {
+   "cardiac": {
+    "entries": 21,
+    "linked": 10
+   },
+   "breathing": {
+    "entries": 24,
+    "linked": 9
+   },
+   "unconsciousness": {
+    "entries": 9,
+    "linked": 5
+   },
+   "stroke": {
+    "entries": 23,
+    "linked": 10
+   },
+   "allergy": {
+    "entries": 6,
+    "linked": 3
+   },
+   "sepsis_meningitis": {
+    "entries": 16,
+    "linked": 0
+   },
+   "seizure": {
+    "entries": 9,
+    "linked": 0
+   },
+   "poisoning": {
+    "entries": 8,
+    "linked": 0
+   },
+   "head_injury": {
+    "entries": 11,
+    "linked": 0
+   },
+   "severe_bleeding": {
+    "entries": 7,
+    "linked": 2
+   },
+   "burns": {
+    "entries": 3,
+    "linked": 0
+   },
+   "diabetic": {
+    "entries": 3,
+    "linked": 0
+   },
+   "abdominal": {
+    "entries": 1,
+    "linked": 0
+   },
+   "dehydration_or_shock": {
+    "entries": 11,
+    "linked": 0
+   },
+   "unassigned": {
+    "entries": 14,
+    "linked": 0
+   },
+   "mental_health_crisis": {
+    "entries": 2,
+    "linked": 0
+   }
+  }
+ }
+}

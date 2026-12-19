@@ -1,0 +1,195 @@
+{
+  "summary": {
+    "providers": [
+      "nominatim",
+      "osm"
+    ],
+    "answered_by": {
+      "nominatim": 5
+    },
+    "landmarks": 5,
+    "queries_ok": 5,
+    "expected_hospital_in_top5": 4,
+    "expected_hospital_rank1": 3,
+    "seconds_median": 1.1,
+    "seconds_max": 1.2,
+    "data_quality": {
+      "facilities_checked": 25,
+      "have_phone": 0.36,
+      "have_address": 1.0,
+      "have_opening_hours": 0.28,
+      "emergency_dept_known_yes": 0.24,
+      "emergency_dept_unknown": 0.76,
+      "open_24_7": 0.28
+    },
+    "geocoding_ok": "4/4"
+  },
+  "landmarks": [
+    {
+      "city": "Delhi",
+      "ok": true,
+      "provider": "nominatim",
+      "seconds": 1.1,
+      "n": 5,
+      "radius_m": 1000,
+      "hit_rank": 1,
+      "error": "",
+      "notes": [],
+      "top": [
+        [
+          "AIIMS Emergency",
+          0.16,
+          "SW"
+        ],
+        [
+          "Safdarjung Hospital",
+          0.58,
+          "W"
+        ],
+        [
+          "Doctor Rajendra Prasad Centre for Opthalmic Sciences",
+          0.26,
+          "SW"
+        ]
+      ]
+    },
+    {
+      "city": "Bengaluru",
+      "ok": true,
+      "provider": "nominatim",
+      "seconds": 1.1,
+      "n": 5,
+      "radius_m": 1000,
+      "hit_rank": 1,
+      "error": "",
+      "notes": [],
+      "top": [
+        [
+          "Victoria Hospital",
+          0.18,
+          "SW"
+        ],
+        [
+          "Vanivilas Women and Children Hospital",
+          0.34,
+          "S"
+        ],
+        [
+          "Minto Eye Hospital",
+          0.46,
+          "SW"
+        ]
+      ]
+    },
+    {
+      "city": "Mumbai",
+      "ok": true,
+      "provider": "nominatim",
+      "seconds": 1.2,
+      "n": 5,
+      "radius_m": 1000,
+      "hit_rank": null,
+      "error": "",
+      "notes": [],
+      "top": [
+        [
+          "Gleneagles Hospital Super Speciality and Transplant Center",
+          0.49,
+          "SW"
+        ],
+        [
+          "Tata Memorial Hospital",
+          0.19,
+          "N"
+        ],
+        [
+          "K B Haji Bachooali Charitable Ophthalmic and E N T H",
+          0.26,
+          "W"
+        ]
+      ]
+    },
+    {
+      "city": "Chennai",
+      "ok": true,
+      "provider": "nominatim",
+      "seconds": 0.9,
+      "n": 5,
+      "radius_m": 1000,
+      "hit_rank": 1,
+      "error": "",
+      "notes": [],
+      "top": [
+        [
+          "Rajiv Gandhi Government General Hospital",
+          0.27,
+          "S"
+        ],
+        [
+          "Apollo Hospital",
+          0.58,
+          "W"
+        ],
+        [
+          "Sugumar Hospital",
+          0.59,
+          "W"
+        ]
+      ]
+    },
+    {
+      "city": "Kolkata",
+      "ok": true,
+      "provider": "nominatim",
+      "seconds": 1.2,
+      "n": 5,
+      "radius_m": 1000,
+      "hit_rank": 3,
+      "error": "",
+      "notes": [],
+      "top": [
+        [
+          "Sambhunath Pandit Hospital",
+          0.56,
+          "SE"
+        ],
+        [
+          "Cardiology Emergency & ECG, Echocardiography Service",
+          0.08,
+          "W"
+        ],
+        [
+          "SSKM College and Hospital",
+          0.15,
+          "SW"
+        ]
+      ]
+    }
+  ],
+  "geocoding": [
+    {
+      "text": "Koramangala, Bengaluru",
+      "found": true,
+      "km_from_expected": 0.1,
+      "ok": true
+    },
+    {
+      "text": "560001",
+      "found": true,
+      "km_from_expected": 0.5,
+      "ok": true
+    },
+    {
+      "text": "Connaught Place, New Delhi",
+      "found": true,
+      "km_from_expected": 0.3,
+      "ok": true
+    },
+    {
+      "text": "Bandra West, Mumbai",
+      "found": true,
+      "km_from_expected": 0.2,
+      "ok": true
+    }
+  ]
+}

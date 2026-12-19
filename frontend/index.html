@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="General health information from trusted sources, symptom guidance and nearby hospitals. Not a substitute for a doctor."
+    />
+    <!-- Where the API lives. Empty = the same address as this page (the FastAPI server serves both). -->
+    <meta name="api-base" content="" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <!-- Sets the colour theme before the first paint (no flash). A plain script file, so the content-security-policy allows it. -->
+    <script src="js/theme-init.js"></script>
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>HealthAssist AI</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5">
+        This assistant needs JavaScript. <strong>If this is an emergency, call your local emergency number now:</strong> 112 (India,
+        EU), 911 (US, Canada), 999 (UK), 000 (Australia).
+      </p>
+    </noscript>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

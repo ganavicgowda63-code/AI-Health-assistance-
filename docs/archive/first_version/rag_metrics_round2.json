@@ -1,0 +1,257 @@
+{
+  "dev": {
+    "dense": {
+      "strict": {
+        "hit@1": 0.616,
+        "hit@3": 0.836,
+        "hit@5": 0.911,
+        "hit@10": 0.956,
+        "mrr@10": 0.737
+      },
+      "lenient": {
+        "hit@1": 0.925,
+        "hit@3": 0.985,
+        "hit@5": 0.994,
+        "hit@10": 0.998,
+        "mrr@10": 0.955
+      }
+    },
+    "dense+cond": {
+      "strict": {
+        "hit@1": 0.646,
+        "hit@3": 0.868,
+        "hit@5": 0.93,
+        "hit@10": 0.976,
+        "mrr@10": 0.764
+      },
+      "lenient": {
+        "hit@1": 0.989,
+        "hit@3": 0.989,
+        "hit@5": 0.991,
+        "hit@10": 0.998,
+        "mrr@10": 0.99
+      }
+    },
+    "hybrid 1:1": {
+      "strict": {
+        "hit@1": 0.492,
+        "hit@3": 0.748,
+        "hit@5": 0.855,
+        "hit@10": 0.944,
+        "mrr@10": 0.644
+      },
+      "lenient": {
+        "hit@1": 0.917,
+        "hit@3": 0.976,
+        "hit@5": 0.99,
+        "hit@10": 0.996,
+        "mrr@10": 0.948
+      }
+    },
+    "hybrid 1:0.5 +cond": {
+      "strict": {
+        "hit@1": 0.59,
+        "hit@3": 0.825,
+        "hit@5": 0.9,
+        "hit@10": 0.975,
+        "mrr@10": 0.722
+      },
+      "lenient": {
+        "hit@1": 0.989,
+        "hit@3": 0.989,
+        "hit@5": 0.989,
+        "hit@10": 0.995,
+        "mrr@10": 0.99
+      }
+    },
+    "hybrid 1:0.25 +cond": {
+      "strict": {
+        "hit@1": 0.623,
+        "hit@3": 0.848,
+        "hit@5": 0.921,
+        "hit@10": 0.975,
+        "mrr@10": 0.748
+      },
+      "lenient": {
+        "hit@1": 0.989,
+        "hit@3": 0.989,
+        "hit@5": 0.989,
+        "hit@10": 0.995,
+        "mrr@10": 0.99
+      }
+    },
+    "hybrid 1:1 +cond": {
+      "strict": {
+        "hit@1": 0.534,
+        "hit@3": 0.782,
+        "hit@5": 0.88,
+        "hit@10": 0.966,
+        "mrr@10": 0.679
+      },
+      "lenient": {
+        "hit@1": 0.989,
+        "hit@3": 0.99,
+        "hit@5": 0.99,
+        "hit@10": 0.995,
+        "mrr@10": 0.99
+      }
+    }
+  },
+  "chosen": "dense+cond",
+  "heldout": {
+    "dense": {
+      "strict": {
+        "hit@1": 0.627,
+        "hit@3": 0.843,
+        "hit@5": 0.913,
+        "hit@10": 0.96,
+        "mrr@10": 0.746
+      },
+      "lenient": {
+        "hit@1": 0.94,
+        "hit@3": 0.991,
+        "hit@5": 0.997,
+        "hit@10": 0.999,
+        "mrr@10": 0.966
+      }
+    },
+    "hybrid 1:1": {
+      "strict": {
+        "hit@1": 0.507,
+        "hit@3": 0.751,
+        "hit@5": 0.867,
+        "hit@10": 0.941,
+        "mrr@10": 0.652
+      },
+      "lenient": {
+        "hit@1": 0.925,
+        "hit@3": 0.978,
+        "hit@5": 0.988,
+        "hit@10": 0.995,
+        "mrr@10": 0.953
+      }
+    },
+    "dense+cond": {
+      "strict": {
+        "hit@1": 0.654,
+        "hit@3": 0.86,
+        "hit@5": 0.927,
+        "hit@10": 0.972,
+        "mrr@10": 0.768
+      },
+      "lenient": {
+        "hit@1": 0.987,
+        "hit@3": 0.987,
+        "hit@5": 0.992,
+        "hit@10": 0.998,
+        "mrr@10": 0.989
+      }
+    },
+    "bm25": {
+      "strict": {
+        "hit@1": 0.332,
+        "hit@3": 0.576,
+        "hit@5": 0.726,
+        "hit@10": 0.862,
+        "mrr@10": 0.489
+      },
+      "lenient": {
+        "hit@1": 0.867,
+        "hit@3": 0.947,
+        "hit@5": 0.963,
+        "hit@10": 0.982,
+        "mrr@10": 0.91
+      }
+    }
+  },
+  "rerank_subset_150": {
+    "dense+cond": {
+      "hit@1": 0.707,
+      "hit@3": 0.873,
+      "hit@5": 0.947,
+      "hit@10": 0.973,
+      "mrr@10": 0.803
+    },
+    "dense+cond + cross-encoder": {
+      "hit@1": 0.68,
+      "hit@3": 0.847,
+      "hit@5": 0.947,
+      "hit@10": 0.973,
+      "mrr@10": 0.785
+    }
+  },
+  "condition_name_queries": {
+    "n": 22,
+    "dense": {
+      "hit@1": 0.864,
+      "hit@3": 0.955,
+      "hit@5": 0.955,
+      "hit@10": 0.955,
+      "mrr@10": 0.902
+    },
+    "hybrid+cond": {
+      "hit@1": 0.864,
+      "hit@3": 0.955,
+      "hit@5": 0.955,
+      "hit@10": 0.955,
+      "mrr@10": 0.902
+    },
+    "misses_dense_top5": [
+      "cervical spondylosis"
+    ]
+  },
+  "abstention": {
+    "medquad_questions": {
+      "p05": 0.776,
+      "p25": 0.821,
+      "median": 0.855
+    },
+    "user_style_health_questions": {
+      "what is diabetes": 0.835,
+      "how can I prevent high blood pressure?": 0.875,
+      "what causes migraines": 0.862,
+      "is asthma hereditary?": 0.843,
+      "difference between type 1 and type 2 diabetes": 0.815,
+      "how is malaria diagnosed": 0.787,
+      "symptoms of dengue": 0.889,
+      "can stress cause stomach ulcers?": 0.789,
+      "how long does the flu last": 0.793,
+      "what are the signs of anemia": 0.889,
+      "explain how insulin works in the body": 0.846,
+      "is tuberculosis contagious?": 0.764,
+      "tell me about glaucoma treatment": 0.818,
+      "what are the risk factors for stroke": 0.884
+    },
+    "off_topic_or_unsupported": {
+      "max": 0.775,
+      "p95": 0.742,
+      "median": 0.619
+    },
+    "top_off_topic": [
+      [
+        0.775,
+        "what medicine should I take for a headache"
+      ],
+      [
+        0.766,
+        "which antibiotic should I take for a cough"
+      ],
+      [
+        0.723,
+        "book an appointment with a dermatologist"
+      ],
+      [
+        0.714,
+        "how many paracetamol tablets can I take in a day"
+      ],
+      [
+        0.71,
+        "please prescribe something for my fever"
+      ],
+      [
+        0.708,
+        "find a dentist nearby"
+      ]
+    ]
+  }
+}

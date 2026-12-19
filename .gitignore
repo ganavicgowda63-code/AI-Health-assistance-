@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+node_modules/
+frontend/dist/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# browser test screenshots
+frontend/e2e/out/
+
+# account databases (they also live outside the project by default)
+*.sqlite3
+*.sqlite3-*
+
+# built locally: the hospital, availability and ambulance databases (about 40 MB), and the raw downloads if kept inside the project
+data/db/
+data/raw/
+
+# not for a public repository: too large for GitHub, or the source licence does not allow redistribution (see data/metadata/ and README.md)
+data/knowledge_base/
+data/models/
+data/processed/hospitals/
+data/processed/hospitals_osm_india.csv
+data/processed/medquad/
+data/processed/medquad_qa.csv
+data/processed/symptoms/
+data/reports/
+.vscode/

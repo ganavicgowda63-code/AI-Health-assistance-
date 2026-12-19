@@ -1,0 +1,24 @@
+{
+  "protection": {
+    "name": "60 instant harmless checks",
+    "requests": 60,
+    "seconds": 0.45,
+    "per_second": 133.0,
+    "status": {
+      "200": 30,
+      "429": 30
+    },
+    "p50_ms": 320,
+    "p95_ms": 422,
+    "p99_ms": 425,
+    "max_ms": 426,
+    "errors": 0,
+    "retry_after_header": "60",
+    "emergency_during_flood": {
+      "check": 200,
+      "chat": 200,
+      "ok": true
+    },
+    "verdict": "limiter active"
+  }
+}

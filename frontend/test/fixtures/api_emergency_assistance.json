@@ -1,0 +1,110 @@
+{
+ "success": true,
+ "status": "emergency",
+ "emergency_detected": true,
+ "risk_level": "emergency",
+ "requires_urgent_attention": true,
+ "priority": "emergency_contacts_first",
+ "message": "This may be a medical emergency. Your message mentions a warning sign that health organisations list for urgent care: chest pain or pressure. Get emergency help now. Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state). If you are alone, ask someone nearby to help you call. Do not wait for this chat to continue. This tool cannot diagnose; it only matched wording.",
+ "clarification_question": null,
+ "emergency_contacts": {
+  "region": "India",
+  "last_checked": "2026-11-19",
+  "has_verified_contact": true,
+  "contacts": [
+   {
+    "number": "112",
+    "label": "National emergency number (police, fire, health and other helplines)",
+    "short_label": "national emergency number",
+    "scope": "national",
+    "tel_url": "tel:112",
+    "verification_status": "verified_official_source",
+    "verified_on": "2026-11-19",
+    "official_sources": [
+     {
+      "organisation": "Press Information Bureau, Ministry of Home Affairs, Government of India",
+      "title": "Pan-India Emergency Number '112' launched (19 Feb 2019)",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=188727&reg=3&lang=2"
+     },
+     {
+      "organisation": "Press Information Bureau, Ministry of Home Affairs, Government of India",
+      "title": "Emergency Response Support System (ERSS-Dial 112) is operational in 27 States/UTs (3 Dec 2019)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1594669&reg=3&lang=2"
+     }
+    ],
+    "caveat": "Coverage and the exact services behind 112 differ by state and have changed since these 2019 releases. Confirm current availability for your state before relying on it."
+   },
+   {
+    "number": "108",
+    "label": "Ambulance service (state-run in many states)",
+    "short_label": "ambulance, where the service runs in your state",
+    "scope": "state_dependent",
+    "tel_url": "tel:108",
+    "verification_status": "verified_official_source",
+    "verified_on": "2026-11-19",
+    "official_sources": [
+     {
+      "organisation": "Press Information Bureau, Ministry of Health and Family Welfare, Government of India",
+      "title": "Ambulance Under NRHM (parliamentary reply)",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176243&reg=48&lang=2"
+     },
+     {
+      "organisation": "Madhya Pradesh Police, Dial-112 portal (state government)",
+      "title": "About Dial 112",
+      "url": "https://dial112.mppolice.gov.in/about.php"
+     }
+    ],
+    "caveat": "108 is an ambulance number that exists in many states but not all, and the operator differs by state. If 108 does not connect where you are, use 112."
+   }
+  ],
+  "not_displayed_count": 0,
+  "fallback_text": "Call your local emergency number now.",
+  "warnings": [],
+  "numbers_work_everywhere": false,
+  "notes": [
+   "A number may not work in every location or from every phone, and which services answer it differs by state. Each number's own caveat is shown. If a number does not connect, try another listed number or your local emergency number.",
+   "Tapping a number only opens your phone's dialler. No call is placed until you press call yourself."
+  ]
+ },
+ "instructions": [
+  "Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state). Do this first. Do not wait for this page, a hospital search or a reply.",
+  "Tell the operator where you are, what has happened and how many people need help.",
+  "If someone is with you, ask them to help you make the call and to stay with the person.",
+  "Follow the operator's instructions. This website cannot give treatment instructions, diagnose, or call, send or track an ambulance.",
+  "Looking for a hospital (below) is optional and comes after you have called."
+ ],
+ "nearby_hospitals": {
+  "optional": true,
+  "after_calling": true,
+  "endpoint": "/api/emergency/nearby-hospitals",
+  "method": "POST",
+  "needs": "your location (only with your permission) or a PIN code",
+  "note": "Not searched now: nothing here waits for it."
+ },
+ "directions": {
+  "provided_with_each_hospital": true,
+  "kind": "a link to your maps app (destination only; your position is not put in the link)"
+ },
+ "ambulance": {
+  "ambulance_dispatch_available": false,
+  "live_integrations": [],
+  "booking_supported": false,
+  "tracking_supported": false,
+  "message": "Live ambulance dispatch is not connected.",
+  "details": "/api/ambulance/status"
+ },
+ "appointment_booking_offered": false,
+ "emergency_check": {
+  "performed_by": "phase3_rule_engine",
+  "applied_to": "original_message",
+  "matched_rule_ids": [
+   "EMG002"
+  ],
+  "verification_status": "prototype_rule",
+  "prototype_notice": "Educational prototype using simple word-matching rules. It is not clinically validated, cannot diagnose, and can miss emergencies. If you think someone may be in danger, do not wait for this tool: get emergency help."
+ },
+ "notes": [
+  "If this is an emergency, call now."
+ ],
+ "disclaimer": "HealthAssist AI is an educational prototype. It is not a medical device, cannot diagnose, can miss emergencies, and cannot call, send or track an ambulance. If anyone may be in danger, call the emergency number yourself."
+}

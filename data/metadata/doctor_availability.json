@@ -1,0 +1,14 @@
+{
+  "investigated_on": "2026-11-18",
+  "status": "NOT COLLECTED - no open source of doctor availability exists",
+  "records_created": 0,
+  "reason": "Live doctor names, timings and appointment slots are held by hospitals and booking platforms. The public registers found (NMC Indian Medical Register, ABDM HPR/HFR) give identity or facility information, not availability, and have no open bulk download or open API.",
+  "integration_routes": [
+    "facility-level data only (OpenStreetMap hospitals, optional Google Places for phone and hours)",
+    "NMC register lookups for verification, if NMC permits automated use",
+    "ABDM sandbox then production access, and joining the Unified Health Interface (UHI) as an end-user application",
+    "data-sharing agreement with a pilot hospital (FHIR Slot/Appointment or the hospital's own API)",
+    "manually entered list from a consenting hospital with written permission"
+  ],
+  "details": "docs/doctor_availability.md"
+}

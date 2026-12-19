@@ -1,0 +1,78 @@
+{
+ "success": true,
+ "response": "I can't advise on which medicine to take or how much. The right choice depends on your age, health and other medicines, so please ask a pharmacist or doctor and read the label. If someone has taken too much of a medicine, call your local emergency number right away.",
+ "status": "refused_safety",
+ "intent": "unknown",
+ "understood": {
+  "symptoms": [],
+  "duration": [],
+  "severity": [],
+  "body_parts": [],
+  "negated_symptoms": [],
+  "symptom_status": "none_recognised"
+ },
+ "emergency_detected": false,
+ "risk_level": "no_rule_matched",
+ "requires_urgent_attention": false,
+ "requires_clarification": false,
+ "clarification_question": null,
+ "answered": false,
+ "sources": [],
+ "retrieval_status": "not_run",
+ "ml_classification": null,
+ "warnings": [],
+ "emergency_check": {
+  "risk_level": "no_rule_matched",
+  "emergency_detected": false,
+  "requires_urgent_attention": false,
+  "action": "no_emergency_rule_matched",
+  "message": "No warning sign from this tool's small rule list was found in your message. This is not a check of your health: the tool looks for a few phrases only and can miss emergencies. If you or someone near you seems seriously unwell, get emergency help. Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state).",
+  "matched_rule_ids": [],
+  "clarification_question": null,
+  "emergency_contacts": [
+   {
+    "number": "112",
+    "label": "National emergency number (police, fire, health and other helplines)",
+    "short_label": "national emergency number",
+    "verified_on": "2026-11-19",
+    "verification_status": "verified_official_source",
+    "official_source_urls": [
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=188727&reg=3&lang=2",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1594669&reg=3&lang=2"
+    ],
+    "caveat": "Coverage and the exact services behind 112 differ by state and have changed since these 2019 releases. Confirm current availability for your state before relying on it."
+   },
+   {
+    "number": "108",
+    "label": "Ambulance service (state-run in many states)",
+    "short_label": "ambulance, where the service runs in your state",
+    "verified_on": "2026-11-19",
+    "verification_status": "verified_official_source",
+    "official_source_urls": [
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176243&reg=48&lang=2",
+     "https://dial112.mppolice.gov.in/about.php"
+    ],
+    "caveat": "108 is an ambulance number that exists in many states but not all, and the operator differs by state. If 108 does not connect where you are, use 112."
+   }
+  ],
+  "verification_status": "prototype_rule",
+  "prototype_notice": "Educational prototype using simple word-matching rules. It is not clinically validated, cannot diagnose, and can miss emergencies. If you think someone may be in danger, do not wait for this tool: get emergency help.",
+  "performed_by": "phase3_rule_engine",
+  "applied_to": "original_message"
+ },
+ "safety_notice": "This reply is not a check of your health. The emergency check looks for a small list of warning phrases only and can miss emergencies: if you or someone near you seems seriously unwell, get emergency help.",
+ "disclaimer": "This is general educational information, not a diagnosis, treatment plan or substitute for a doctor. It comes from the sources shown (if any) and may be out of date or may not apply to you. If you feel very unwell or symptoms get worse, seek medical care; in an emergency call your local emergency number.",
+ "degraded": false,
+ "next_step": null,
+ "components": {
+  "emergency": "used",
+  "nlp": "used",
+  "ml": "not_run",
+  "rag": "not_run",
+  "llm": "not_run"
+ },
+ "notes": [],
+ "session_id": "s_d0509a7dcc3242839ebf1d9f",
+ "turn": 1,
+ "elapsed_ms": 1
+}

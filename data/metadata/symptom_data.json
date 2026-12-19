@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-11-18",
+  "datasets": {
+    "symptom_to_diagnosis": {
+      "dataset": "gretelai/symptom_to_diagnosis",
+      "source_url": "https://huggingface.co/datasets/gretelai/symptom_to_diagnosis",
+      "license": "apache-2.0",
+      "license_verified_from": "Hugging Face API cardData.license",
+      "upstream_revision": "722cfb0e11f8ae37339c7f573b5e10429b94df49",
+      "status": "downloaded",
+      "collected_at": "2026-11-18"
+    },
+    "kaggle_disease_prediction": {
+      "dataset": "kaushil268/disease-prediction-using-machine-learning",
+      "source_url": "https://www.kaggle.com/datasets/kaushil268/disease-prediction-using-machine-learning",
+      "license": "Database: Open Database, Contents: Database Contents",
+      "license_verified_from": "Kaggle API listing (license_name)",
+      "status": "collected",
+      "how": "already present",
+      "collected_at": "2026-11-18"
+    },
+    "kaggle_disease_description": {
+      "dataset": "itachi9604/disease-symptom-description-dataset",
+      "source_url": "https://www.kaggle.com/datasets/itachi9604/disease-symptom-description-dataset",
+      "license": "CC BY-SA 4.0",
+      "license_verified_from": "Kaggle API listing (license_name)",
+      "status": "collected",
+      "how": "already present",
+      "collected_at": "2026-11-18"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "ready": true,
+  "warmup_error": null,
+  "components": {
+    "language_model": {
+      "provider": "ollama",
+      "model": "qwen2.5-3b-local",
+      "reachable": true,
+      "model_installed": true
+    },
+    "retrieval_index": {
+      "present": true
+    },
+    "sentence_checker": {
+      "mode": "auto",
+      "meaning_model_on_disk": true,
+      "in_use": "meaning-based"
+    },
+    "maps": {
+      "providers_in_order": [
+        "nominatim",
+        "overpass"
+      ],
+      "google_key_configured": false
+    }
+  },
+  "limits": {
+    "max_message_chars": 2000
+  },
+  "emergency_detection": "always available"
+}

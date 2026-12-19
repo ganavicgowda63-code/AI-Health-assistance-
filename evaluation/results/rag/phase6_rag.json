@@ -1,0 +1,3562 @@
+{
+ "generated": "2026-11-20 00:29:28",
+ "corpus": {
+  "documents": 16766,
+  "chunks": 46862,
+  "chunks_by_source": {
+   "WHO": 583,
+   "NHS": 512,
+   "MedlinePlus": 3954,
+   "National Cancer Institute": 4609,
+   "Genetic and Rare Diseases Information Center": 15436,
+   "Genetics Home Reference": 9390,
+   "MedlinePlus Health Topics": 1600,
+   "National Institute of Diabetes and Digestive and Kidney Diseases": 3427,
+   "National Institute of Neurological Disorders and Stroke": 1637,
+   "NIH SeniorHealth": 2301,
+   "National Heart, Lung, and Blood Institute": 2775,
+   "Centers for Disease Control and Prevention": 638
+  },
+  "chunks_by_type": {
+   "who_fact_sheet": 583,
+   "nhs_condition_page": 512,
+   "medlineplus_health_topic": 3954,
+   "medquad_answer_section": 41813
+  },
+  "embedding": {
+   "model": "BAAI/bge-small-en-v1.5",
+   "dimension": 384,
+   "normalised": true,
+   "similarity": "cosine (dot product of unit vectors)",
+   "max_seq_length": 256,
+   "query_prefix": "Represent this sentence for searching relevant passages: ",
+   "batch_size": 32,
+   "device": "cpu",
+   "sentence_transformers": "6.3.0",
+   "numpy": "2.5.5",
+   "passage_text": "title + heading + chunk text (document_chunker.Chunk.embed_text)",
+   "resources": "about 130 MB model on disk, about 0.5 GB RAM, about 9 chunks per second on CPU"
+  },
+  "chroma": {
+   "path": "knowledge_base/chroma_db",
+   "collection": "healthassist_medical_kb",
+   "distance": "cosine",
+   "persistent": true
+  },
+  "chunk_size": 700,
+  "chunk_overlap": 100,
+  "chunk_chars": {
+   "median": 597.0,
+   "p10": 177,
+   "p90": 689,
+   "max": 953
+  },
+  "top_k": 5,
+  "min_similarity": 0.75,
+  "build_seconds": 34.9,
+  "load_summary": {
+   "loaded": 16776,
+   "skipped": 16,
+   "duplicates": 650,
+   "conflicts": 0,
+   "skipped_reasons": {
+    "empty": 1,
+    "missing metadata": 15
+   }
+  }
+ },
+ "medquad": {
+  "n": 1000,
+  "seconds_per_query": 0.04,
+  "strict": {
+   "hit@1": 711,
+   "hit@3": 878,
+   "hit@5": 912,
+   "hit@10": 935,
+   "mrr@10": 0.799
+  },
+  "topic": {
+   "hit@1": 945,
+   "hit@3": 989,
+   "hit@5": 993,
+   "hit@10": 993,
+   "mrr@10": 0.966
+  },
+  "strict_hit5_by_question_type": {
+   "symptoms": [
+    176,
+    179
+   ],
+   "frequency": [
+    88,
+    89
+   ],
+   "outlook": [
+    18,
+    24
+   ],
+   "research": [
+    21,
+    24
+   ],
+   "inheritance": [
+    71,
+    95
+   ],
+   "information": [
+    241,
+    259
+   ],
+   "genetic changes": [
+    60,
+    61
+   ],
+   "treatment": [
+    124,
+    137
+   ],
+   "exams and tests": [
+    37,
+    40
+   ],
+   "considerations": [
+    9,
+    17
+   ],
+   "susceptibility": [
+    14,
+    19
+   ],
+   "causes": [
+    37,
+    40
+   ],
+   "prevention": [
+    10,
+    10
+   ],
+   "complications": [
+    4,
+    4
+   ],
+   "stages": [
+    2,
+    2
+   ]
+  },
+  "top_similarity": {
+   "median": 0.868,
+   "p5": 0.792,
+   "p25": 0.841
+  },
+  "failures": [
+   {
+    "question": "Who is at risk for Heart Attack??",
+    "focus": "Heart Attack",
+    "type": "susceptibility",
+    "strict_rank": null,
+    "topic_rank": 2,
+    "top_similarity": 0.793,
+    "got": [
+     [
+      "Heart failure",
+      0.793
+     ],
+     [
+      "Heart Attack",
+      0.782
+     ],
+     [
+      "Heart Attack",
+      0.77
+     ]
+    ]
+   },
+   {
+    "question": "Is medullary cystic kidney disease type 1 inherited?",
+    "focus": "medullary cystic kidney disease type 1",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": 2,
+    "top_similarity": 0.891,
+    "got": [
+     [
+      "Medullary cystic kidney disease",
+      0.891
+     ],
+     [
+      "medullary cystic kidney disease type 1",
+      0.844
+     ],
+     [
+      "Medullary cystic kidney disease",
+      0.836
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of Upington disease?",
+    "focus": "Upington disease",
+    "type": "symptoms",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.722,
+    "got": [
+     [
+      "Febrile Ulceronecrotic Mucha-Habermann disease",
+      0.722
+     ],
+     [
+      "Aplastic Anemia",
+      0.713
+     ],
+     [
+      "Adult-onset Still's disease",
+      0.712
+     ]
+    ]
+   },
+   {
+    "question": "What are the treatments for Huntington disease?",
+    "focus": "Huntington disease",
+    "type": "treatment",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.871,
+    "got": [
+     [
+      "Huntington disease",
+      0.871
+     ],
+     [
+      "Juvenile Huntington disease",
+      0.844
+     ],
+     [
+      "Huntington's Disease",
+      0.822
+     ]
+    ]
+   },
+   {
+    "question": "Who is at risk for Colorectal Cancer??",
+    "focus": "Colorectal Cancer",
+    "type": "susceptibility",
+    "strict_rank": null,
+    "topic_rank": 2,
+    "top_similarity": 0.809,
+    "got": [
+     [
+      "Colon Cancer",
+      0.809
+     ],
+     [
+      "Colorectal Cancer",
+      0.806
+     ],
+     [
+      "Colorectal Cancer",
+      0.804
+     ]
+    ]
+   },
+   {
+    "question": "What to do for Proctitis?",
+    "focus": "Proctitis",
+    "type": "considerations",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.819,
+    "got": [
+     [
+      "Proctitis",
+      0.819
+     ],
+     [
+      "Proctitis",
+      0.819
+     ],
+     [
+      "Proctitis",
+      0.801
+     ]
+    ]
+   },
+   {
+    "question": "What are the treatments for Tangier disease?",
+    "focus": "Tangier disease",
+    "type": "treatment",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.714,
+    "got": [
+     [
+      "Menetrier disease",
+      0.714
+     ],
+     [
+      "Febrile Ulceronecrotic Mucha-Habermann disease",
+      0.707
+     ],
+     [
+      "Whipple's Disease",
+      0.7
+     ]
+    ]
+   },
+   {
+    "question": "What to do for Porphyria?",
+    "focus": "Porphyria",
+    "type": "considerations",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.789,
+    "got": [
+     [
+      "Porphyria",
+      0.789
+     ],
+     [
+      "Acute intermittent porphyria",
+      0.782
+     ],
+     [
+      "Porphyria cutanea tarda",
+      0.78
+     ]
+    ]
+   },
+   {
+    "question": "What are the treatments for paroxysmal nocturnal hemoglobinuria?",
+    "focus": "paroxysmal nocturnal hemoglobinuria",
+    "type": "treatment",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.74,
+    "got": [
+     [
+      "Hemolytic Anemia",
+      0.74
+     ],
+     [
+      "Cold agglutinin disease",
+      0.726
+     ],
+     [
+      "Hereditary hemorrhagic telangiectasia",
+      0.722
+     ]
+    ]
+   },
+   {
+    "question": "Is leukoencephalopathy with vanishing white matter inherited?",
+    "focus": "leukoencephalopathy with vanishing white matter",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.925,
+    "got": [
+     [
+      "Leukoencephalopathy with vanishing white matter",
+      0.925
+     ],
+     [
+      "leukoencephalopathy with vanishing white matter",
+      0.869
+     ],
+     [
+      "Leukoencephalopathy with vanishing white matter",
+      0.868
+     ]
+    ]
+   },
+   {
+    "question": "What is (are) Psoriasis?",
+    "focus": "Psoriasis",
+    "type": "information",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.834,
+    "got": [
+     [
+      "Psoriasis",
+      0.834
+     ],
+     [
+      "Psoriasis",
+      0.833
+     ],
+     [
+      "Psoriasis",
+      0.816
+     ]
+    ]
+   },
+   {
+    "question": "Is glycogen storage disease type VI inherited?",
+    "focus": "glycogen storage disease type VI",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": 2,
+    "top_similarity": 0.845,
+    "got": [
+     [
+      "Glycogen storage disease type 4",
+      0.845
+     ],
+     [
+      "glycogen storage disease type VI",
+      0.835
+     ],
+     [
+      "glycogen storage disease type VI",
+      0.835
+     ]
+    ]
+   },
+   {
+    "question": "What is (are) Polycystic Kidney Disease?",
+    "focus": "Polycystic Kidney Disease",
+    "type": "information",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.881,
+    "got": [
+     [
+      "Polycystic kidney disease",
+      0.881
+     ],
+     [
+      "Polycystic Kidney Disease",
+      0.875
+     ],
+     [
+      "polycystic kidney disease",
+      0.861
+     ]
+    ]
+   },
+   {
+    "question": "Is hereditary neuralgic amyotrophy inherited?",
+    "focus": "hereditary neuralgic amyotrophy",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.892,
+    "got": [
+     [
+      "Hereditary neuralgic amyotrophy",
+      0.892
+     ],
+     [
+      "hereditary neuralgic amyotrophy",
+      0.862
+     ],
+     [
+      "hereditary neuralgic amyotrophy",
+      0.857
+     ]
+    ]
+   },
+   {
+    "question": "what research (or clinical trials) is being done for Childhood Central Nervous System Embryonal Tumors?",
+    "focus": "Childhood Central Nervous System Embryonal Tumors",
+    "type": "research",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.863,
+    "got": [
+     [
+      "Childhood Central Nervous System Embryonal Tumors",
+      0.863
+     ],
+     [
+      "Childhood Central Nervous System Embryonal Tumors",
+      0.85
+     ],
+     [
+      "Childhood Central Nervous System Germ Cell Tumors",
+      0.809
+     ]
+    ]
+   },
+   {
+    "question": "Is hereditary multiple osteochondromas inherited?",
+    "focus": "hereditary multiple osteochondromas",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.875,
+    "got": [
+     [
+      "hereditary multiple osteochondromas",
+      0.875
+     ],
+     [
+      "Hereditary multiple osteochondromas",
+      0.862
+     ],
+     [
+      "hereditary multiple osteochondromas",
+      0.856
+     ]
+    ]
+   },
+   {
+    "question": "What is (are) Diabetes?",
+    "focus": "Diabetes",
+    "type": "information",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.834,
+    "got": [
+     [
+      "Diabetes",
+      0.834
+     ],
+     [
+      "Diabetes Medicines",
+      0.832
+     ],
+     [
+      "Diabetic Foot",
+      0.811
+     ]
+    ]
+   },
+   {
+    "question": "Is glycine encephalopathy inherited?",
+    "focus": "glycine encephalopathy",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.785,
+    "got": [
+     [
+      "Hepatic encephalopathy",
+      0.785
+     ],
+     [
+      "Schizencephaly",
+      0.754
+     ],
+     [
+      "Hashimoto's encephalitis",
+      0.753
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of Prevent diabetes problems: Keep your heart and blood vessels healthy?",
+    "focus": "Prevent diabetes problems: Keep your heart and blood vessels healthy",
+    "type": "symptoms",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.882,
+    "got": [
+     [
+      "Prevent diabetes problems: Keep your heart and blood vessels healthy",
+      0.882
+     ],
+     [
+      "Prevent diabetes problems: Keep your diabetes under control",
+      0.85
+     ],
+     [
+      "Prevent diabetes problems: Keep your heart and blood vessels healthy",
+      0.849
+     ]
+    ]
+   },
+   {
+    "question": "What are the treatments for Breast Cancer?",
+    "focus": "Breast Cancer",
+    "type": "treatment",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.877,
+    "got": [
+     [
+      "Breast Cancer",
+      0.877
+     ],
+     [
+      "Breast Cancer",
+      0.854
+     ],
+     [
+      "Breast Cancer",
+      0.847
+     ]
+    ]
+   },
+   {
+    "question": "What is (are) Simple Kidney Cysts?",
+    "focus": "Simple Kidney Cysts",
+    "type": "information",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.884,
+    "got": [
+     [
+      "Simple Kidney Cysts",
+      0.884
+     ],
+     [
+      "Simple Kidney Cysts",
+      0.884
+     ],
+     [
+      "Simple Kidney Cysts",
+      0.825
+     ]
+    ]
+   },
+   {
+    "question": "What are the treatments for Prescription and Illicit Drug Abuse?",
+    "focus": "Prescription and Illicit Drug Abuse",
+    "type": "treatment",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.833,
+    "got": [
+     [
+      "Prescription and Illicit Drug Abuse",
+      0.833
+     ],
+     [
+      "Prescription and Illicit Drug Abuse",
+      0.827
+     ],
+     [
+      "Prescription and Illicit Drug Abuse",
+      0.8
+     ]
+    ]
+   },
+   {
+    "question": "How to diagnose What I need to know about Gestational Diabetes?",
+    "focus": "What I need to know about Gestational Diabetes",
+    "type": "exams and tests",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.849,
+    "got": [
+     [
+      "What I need to know about Gestational Diabetes",
+      0.849
+     ],
+     [
+      "Diagnosis of Diabetes and Prediabetes",
+      0.822
+     ],
+     [
+      "What I need to know about Gestational Diabetes",
+      0.814
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of Heart Attack?",
+    "focus": "Heart Attack",
+    "type": "symptoms",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.894,
+    "got": [
+     [
+      "Heart Attack",
+      0.894
+     ],
+     [
+      "Heart Attack",
+      0.884
+     ],
+     [
+      "Heart attack",
+      0.881
+     ]
+    ]
+   },
+   {
+    "question": "Is succinate-CoA ligase deficiency inherited?",
+    "focus": "succinate-CoA ligase deficiency",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": 1,
+    "top_similarity": 0.856,
+    "got": [
+     [
+      "succinate-CoA ligase deficiency",
+      0.856
+     ],
+     [
+      "succinate-CoA ligase deficiency",
+      0.855
+     ],
+     [
+      "succinate-CoA ligase deficiency",
+      0.852
+     ]
+    ]
+   }
+  ],
+  "topic_failures": [
+   {
+    "question": "What are the symptoms of Upington disease?",
+    "focus": "Upington disease",
+    "type": "symptoms",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.722,
+    "got": [
+     [
+      "Febrile Ulceronecrotic Mucha-Habermann disease",
+      0.722
+     ],
+     [
+      "Aplastic Anemia",
+      0.713
+     ],
+     [
+      "Adult-onset Still's disease",
+      0.712
+     ]
+    ]
+   },
+   {
+    "question": "What are the treatments for Tangier disease?",
+    "focus": "Tangier disease",
+    "type": "treatment",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.714,
+    "got": [
+     [
+      "Menetrier disease",
+      0.714
+     ],
+     [
+      "Febrile Ulceronecrotic Mucha-Habermann disease",
+      0.707
+     ],
+     [
+      "Whipple's Disease",
+      0.7
+     ]
+    ]
+   },
+   {
+    "question": "What are the treatments for paroxysmal nocturnal hemoglobinuria?",
+    "focus": "paroxysmal nocturnal hemoglobinuria",
+    "type": "treatment",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.74,
+    "got": [
+     [
+      "Hemolytic Anemia",
+      0.74
+     ],
+     [
+      "Cold agglutinin disease",
+      0.726
+     ],
+     [
+      "Hereditary hemorrhagic telangiectasia",
+      0.722
+     ]
+    ]
+   },
+   {
+    "question": "Is glycine encephalopathy inherited?",
+    "focus": "glycine encephalopathy",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.785,
+    "got": [
+     [
+      "Hepatic encephalopathy",
+      0.785
+     ],
+     [
+      "Schizencephaly",
+      0.754
+     ],
+     [
+      "Hashimoto's encephalitis",
+      0.753
+     ]
+    ]
+   },
+   {
+    "question": "Is piebaldism inherited?",
+    "focus": "piebaldism",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.753,
+    "got": [
+     [
+      "Renal nutcracker syndrome",
+      0.753
+     ],
+     [
+      "Nicolaides-Baraitser syndrome",
+      0.738
+     ],
+     [
+      "Glass-Chapman-Hockley syndrome",
+      0.734
+     ]
+    ]
+   },
+   {
+    "question": "Is trichothiodystrophy inherited?",
+    "focus": "trichothiodystrophy",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.792,
+    "got": [
+     [
+      "Oculopharyngeal muscular dystrophy",
+      0.792
+     ],
+     [
+      "Multiple familial trichoepithelioma",
+      0.786
+     ],
+     [
+      "Metachromatic leukodystrophy",
+      0.781
+     ]
+    ]
+   },
+   {
+    "question": "Is Axenfeld-Rieger syndrome inherited?",
+    "focus": "Axenfeld-Rieger syndrome",
+    "type": "inheritance",
+    "strict_rank": null,
+    "topic_rank": null,
+    "top_similarity": 0.754,
+    "got": [
+     [
+      "Duane-radial ray syndrome",
+      0.754
+     ],
+     [
+      "Adams-Oliver syndrome",
+      0.744
+     ],
+     [
+      "Fine-Lubinsky syndrome",
+      0.737
+     ]
+    ]
+   }
+  ]
+ },
+ "handwritten": {
+  "n": 40,
+  "hit@1": 40,
+  "hit@3": 40,
+  "hit@5": 40,
+  "top1_source": {
+   "WHO": 8,
+   "NHS": 9,
+   "NIH SeniorHealth": 6,
+   "National Institute of Diabetes and Digestive and Kidney Diseases": 4,
+   "National Heart, Lung, and Blood Institute": 2,
+   "MedlinePlus Health Topics": 2,
+   "MedlinePlus": 8,
+   "Genetics Home Reference": 1
+  },
+  "rows": [
+   {
+    "question": "What are the common symptoms of dengue?",
+    "keywords": [
+     "dengue"
+    ],
+    "rank": 1,
+    "top_similarity": 0.847,
+    "got": [
+     [
+      "Dengue",
+      "WHO",
+      0.847
+     ],
+     [
+      "Dengue fever",
+      "Genetic and Rare Diseases Information Center",
+      0.846
+     ],
+     [
+      "Dengue",
+      "MedlinePlus",
+      0.843
+     ]
+    ]
+   },
+   {
+    "question": "How is malaria spread?",
+    "keywords": [
+     "malaria"
+    ],
+    "rank": 1,
+    "top_similarity": 0.796,
+    "got": [
+     [
+      "Malaria",
+      "NHS",
+      0.796
+     ],
+     [
+      "Malaria",
+      "WHO",
+      0.792
+     ],
+     [
+      "Malaria",
+      "Genetic and Rare Diseases Information Center",
+      0.778
+     ]
+    ]
+   },
+   {
+    "question": "What causes high blood pressure?",
+    "keywords": [
+     "high blood pressure",
+     "hypertension"
+    ],
+    "rank": 1,
+    "top_similarity": 0.909,
+    "got": [
+     [
+      "High Blood Pressure",
+      "NIH SeniorHealth",
+      0.909
+     ],
+     [
+      "High Blood Pressure",
+      "National Heart, Lung, and Blood Institute",
+      0.899
+     ],
+     [
+      "High Blood Pressure",
+      "NIH SeniorHealth",
+      0.891
+     ]
+    ]
+   },
+   {
+    "question": "What is anaemia and who gets it?",
+    "keywords": [
+     "anaemia",
+     "anemia"
+    ],
+    "rank": 1,
+    "top_similarity": 0.79,
+    "got": [
+     [
+      "Anaemia",
+      "WHO",
+      0.79
+     ],
+     [
+      "Anaemia",
+      "WHO",
+      0.766
+     ],
+     [
+      "Anemia",
+      "National Heart, Lung, and Blood Institute",
+      0.723
+     ]
+    ]
+   },
+   {
+    "question": "What are the warning signs of a stroke?",
+    "keywords": [
+     "stroke"
+    ],
+    "rank": 1,
+    "top_similarity": 0.909,
+    "got": [
+     [
+      "Stroke",
+      "NIH SeniorHealth",
+      0.909
+     ],
+     [
+      "Stroke",
+      "NIH SeniorHealth",
+      0.899
+     ],
+     [
+      "Stroke",
+      "NIH SeniorHealth",
+      0.866
+     ]
+    ]
+   },
+   {
+    "question": "How can I lower my risk of type 2 diabetes?",
+    "keywords": [
+     "diabetes"
+    ],
+    "rank": 1,
+    "top_similarity": 0.908,
+    "got": [
+     [
+      "Am I at Risk for Type 2 Diabetes? Taking Steps to Lower Your Risk of Getting Diabetes",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.908
+     ],
+     [
+      "Am I at Risk for Type 2 Diabetes? Taking Steps to Lower Your Risk of Getting Diabetes",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.877
+     ],
+     [
+      "Am I at Risk for Type 2 Diabetes? Taking Steps to Lower Your Risk of Getting Diabetes",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.87
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of asthma?",
+    "keywords": [
+     "asthma"
+    ],
+    "rank": 1,
+    "top_similarity": 0.898,
+    "got": [
+     [
+      "Asthma",
+      "National Heart, Lung, and Blood Institute",
+      0.898
+     ],
+     [
+      "Asthma",
+      "WHO",
+      0.882
+     ],
+     [
+      "Asthma",
+      "NHS",
+      0.864
+     ]
+    ]
+   },
+   {
+    "question": "How is tuberculosis treated?",
+    "keywords": [
+     "tuberculosis"
+    ],
+    "rank": 1,
+    "top_similarity": 0.841,
+    "got": [
+     [
+      "Tuberculosis (TB)",
+      "NHS",
+      0.841
+     ],
+     [
+      "Tuberculosis (TB)",
+      "Centers for Disease Control and Prevention",
+      0.84
+     ],
+     [
+      "Tuberculosis",
+      "WHO",
+      0.83
+     ]
+    ]
+   },
+   {
+    "question": "What is pneumonia?",
+    "keywords": [
+     "pneumonia"
+    ],
+    "rank": 1,
+    "top_similarity": 0.858,
+    "got": [
+     [
+      "Pneumonia",
+      "NHS",
+      0.858
+     ],
+     [
+      "Pneumonia",
+      "MedlinePlus",
+      0.853
+     ],
+     [
+      "Pneumonia",
+      "MedlinePlus Health Topics",
+      0.838
+     ]
+    ]
+   },
+   {
+    "question": "What causes migraines?",
+    "keywords": [
+     "migraine",
+     "headache"
+    ],
+    "rank": 1,
+    "top_similarity": 0.886,
+    "got": [
+     [
+      "Migraine",
+      "NHS",
+      0.886
+     ],
+     [
+      "Migraine",
+      "MedlinePlus",
+      0.881
+     ],
+     [
+      "Migraine",
+      "National Institute of Neurological Disorders and Stroke",
+      0.869
+     ]
+    ]
+   },
+   {
+    "question": "How do I know if I am having a heart attack?",
+    "keywords": [
+     "heart attack",
+     "coronary"
+    ],
+    "rank": 1,
+    "top_similarity": 0.875,
+    "got": [
+     [
+      "Heart attack",
+      "NHS",
+      0.875
+     ],
+     [
+      "Heart attack",
+      "NHS",
+      0.852
+     ],
+     [
+      "Heart Attack",
+      "National Heart, Lung, and Blood Institute",
+      0.85
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of depression?",
+    "keywords": [
+     "depression"
+    ],
+    "rank": 1,
+    "top_similarity": 0.849,
+    "got": [
+     [
+      "Depression",
+      "NIH SeniorHealth",
+      0.849
+     ],
+     [
+      "Mental disorders",
+      "WHO",
+      0.838
+     ],
+     [
+      "Depression",
+      "MedlinePlus Health Topics",
+      0.82
+     ]
+    ]
+   },
+   {
+    "question": "What is epilepsy and what triggers a seizure?",
+    "keywords": [
+     "epilepsy",
+     "seizure"
+    ],
+    "rank": 1,
+    "top_similarity": 0.831,
+    "got": [
+     [
+      "Epilepsy",
+      "NHS",
+      0.831
+     ],
+     [
+      "Epilepsy",
+      "MedlinePlus",
+      0.826
+     ],
+     [
+      "Epilepsy",
+      "NHS",
+      0.814
+     ]
+    ]
+   },
+   {
+    "question": "What helps eczema?",
+    "keywords": [
+     "eczema",
+     "atopic dermatitis"
+    ],
+    "rank": 1,
+    "top_similarity": 0.813,
+    "got": [
+     [
+      "Eczema",
+      "MedlinePlus Health Topics",
+      0.813
+     ],
+     [
+      "Eczema",
+      "MedlinePlus",
+      0.798
+     ],
+     [
+      "Eczema",
+      "MedlinePlus",
+      0.764
+     ]
+    ]
+   },
+   {
+    "question": "What causes urinary tract infections?",
+    "keywords": [
+     "urinary tract infection",
+     "bladder infection"
+    ],
+    "rank": 1,
+    "top_similarity": 0.901,
+    "got": [
+     [
+      "Urinary Tract Infections",
+      "NIH SeniorHealth",
+      0.901
+     ],
+     [
+      "Urinary tract infections (UTIs)",
+      "NHS",
+      0.893
+     ],
+     [
+      "Urinary Tract Infection In Adults",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.88
+     ]
+    ]
+   },
+   {
+    "question": "How is chickenpox spread?",
+    "keywords": [
+     "chickenpox",
+     "varicella"
+    ],
+    "rank": 1,
+    "top_similarity": 0.798,
+    "got": [
+     [
+      "Chickenpox",
+      "NHS",
+      0.798
+     ],
+     [
+      "Chickenpox",
+      "NHS",
+      0.765
+     ],
+     [
+      "Chickenpox",
+      "MedlinePlus Health Topics",
+      0.76
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of measles?",
+    "keywords": [
+     "measles"
+    ],
+    "rank": 1,
+    "top_similarity": 0.823,
+    "got": [
+     [
+      "Measles",
+      "WHO",
+      0.823
+     ],
+     [
+      "Measles",
+      "WHO",
+      0.818
+     ],
+     [
+      "Measles",
+      "MedlinePlus Health Topics",
+      0.801
+     ]
+    ]
+   },
+   {
+    "question": "How can cholera be prevented?",
+    "keywords": [
+     "cholera"
+    ],
+    "rank": 1,
+    "top_similarity": 0.845,
+    "got": [
+     [
+      "Cholera",
+      "WHO",
+      0.845
+     ],
+     [
+      "Cholera",
+      "WHO",
+      0.824
+     ],
+     [
+      "Cholera",
+      "MedlinePlus",
+      0.823
+     ]
+    ]
+   },
+   {
+    "question": "How does hepatitis B spread?",
+    "keywords": [
+     "hepatitis b"
+    ],
+    "rank": 1,
+    "top_similarity": 0.886,
+    "got": [
+     [
+      "Hepatitis B: What Asian and Pacific Islander Americans Need to Know",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.886
+     ],
+     [
+      "Cirrhosis",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.863
+     ],
+     [
+      "Hepatitis B",
+      "WHO",
+      0.858
+     ]
+    ]
+   },
+   {
+    "question": "What is HIV and how is it transmitted?",
+    "keywords": [
+     "hiv"
+    ],
+    "rank": 1,
+    "top_similarity": 0.85,
+    "got": [
+     [
+      "HIV and AIDS",
+      "WHO",
+      0.85
+     ],
+     [
+      "HIV",
+      "MedlinePlus",
+      0.813
+     ],
+     [
+      "HIV in Women",
+      "MedlinePlus",
+      0.794
+     ]
+    ]
+   },
+   {
+    "question": "What are the causes of obesity?",
+    "keywords": [
+     "obesity",
+     "overweight"
+    ],
+    "rank": 1,
+    "top_similarity": 0.835,
+    "got": [
+     [
+      "Obesity and overweight",
+      "WHO",
+      0.835
+     ],
+     [
+      "Obesity and overweight",
+      "WHO",
+      0.831
+     ],
+     [
+      "Overweight and Obesity",
+      "National Heart, Lung, and Blood Institute",
+      0.814
+     ]
+    ]
+   },
+   {
+    "question": "What are kidney stones?",
+    "keywords": [
+     "kidney stone"
+    ],
+    "rank": 1,
+    "top_similarity": 0.87,
+    "got": [
+     [
+      "Kidney Stones in Adults",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.87
+     ],
+     [
+      "Kidney Stones in Children",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.869
+     ],
+     [
+      "What I need to know about Kidney Stones",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.863
+     ]
+    ]
+   },
+   {
+    "question": "What is glaucoma?",
+    "keywords": [
+     "glaucoma"
+    ],
+    "rank": 1,
+    "top_similarity": 0.878,
+    "got": [
+     [
+      "Glaucoma",
+      "MedlinePlus",
+      0.878
+     ],
+     [
+      "Glaucoma",
+      "NIH SeniorHealth",
+      0.865
+     ],
+     [
+      "Glaucoma",
+      "NIH SeniorHealth",
+      0.864
+     ]
+    ]
+   },
+   {
+    "question": "What causes cataracts?",
+    "keywords": [
+     "cataract"
+    ],
+    "rank": 1,
+    "top_similarity": 0.863,
+    "got": [
+     [
+      "Cataract",
+      "MedlinePlus",
+      0.863
+     ],
+     [
+      "Cataract",
+      "NIH SeniorHealth",
+      0.838
+     ],
+     [
+      "Cataract",
+      "MedlinePlus",
+      0.836
+     ]
+    ]
+   },
+   {
+    "question": "What is osteoporosis?",
+    "keywords": [
+     "osteoporosis"
+    ],
+    "rank": 1,
+    "top_similarity": 0.888,
+    "got": [
+     [
+      "Osteoporosis",
+      "MedlinePlus",
+      0.888
+     ],
+     [
+      "Osteoporosis",
+      "NIH SeniorHealth",
+      0.873
+     ],
+     [
+      "Osteoporosis",
+      "NIH SeniorHealth",
+      0.871
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of rheumatoid arthritis?",
+    "keywords": [
+     "rheumatoid arthritis",
+     "arthritis"
+    ],
+    "rank": 1,
+    "top_similarity": 0.897,
+    "got": [
+     [
+      "Rheumatoid Arthritis",
+      "MedlinePlus",
+      0.897
+     ],
+     [
+      "rheumatoid arthritis",
+      "Genetics Home Reference",
+      0.889
+     ],
+     [
+      "Rheumatoid Arthritis",
+      "NIH SeniorHealth",
+      0.878
+     ]
+    ]
+   },
+   {
+    "question": "What is gout and what causes it?",
+    "keywords": [
+     "gout"
+    ],
+    "rank": 1,
+    "top_similarity": 0.894,
+    "got": [
+     [
+      "Gout",
+      "MedlinePlus",
+      0.894
+     ],
+     [
+      "Gout",
+      "NIH SeniorHealth",
+      0.875
+     ],
+     [
+      "Gout",
+      "MedlinePlus Health Topics",
+      0.863
+     ]
+    ]
+   },
+   {
+    "question": "What is irritable bowel syndrome?",
+    "keywords": [
+     "irritable bowel"
+    ],
+    "rank": 1,
+    "top_similarity": 0.865,
+    "got": [
+     [
+      "Irritable Bowel Syndrome in Children",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.865
+     ],
+     [
+      "Irritable Bowel Syndrome",
+      "MedlinePlus",
+      0.851
+     ],
+     [
+      "Irritable Bowel Syndrome in Children",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.839
+     ]
+    ]
+   },
+   {
+    "question": "What causes acid reflux?",
+    "keywords": [
+     "reflux",
+     "gerd",
+     "heartburn"
+    ],
+    "rank": 1,
+    "top_similarity": 0.822,
+    "got": [
+     [
+      "Reflux in Children",
+      "MedlinePlus",
+      0.822
+     ],
+     [
+      "GERD",
+      "MedlinePlus",
+      0.812
+     ],
+     [
+      "Reflux in Children",
+      "MedlinePlus",
+      0.808
+     ]
+    ]
+   },
+   {
+    "question": "What are the signs of sepsis?",
+    "keywords": [
+     "sepsis"
+    ],
+    "rank": 1,
+    "top_similarity": 0.85,
+    "got": [
+     [
+      "Sepsis",
+      "NHS",
+      0.85
+     ],
+     [
+      "Sepsis",
+      "NHS",
+      0.848
+     ],
+     [
+      "Sepsis",
+      "MedlinePlus Health Topics",
+      0.832
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of meningitis?",
+    "keywords": [
+     "meningitis"
+    ],
+    "rank": 1,
+    "top_similarity": 0.909,
+    "got": [
+     [
+      "Meningitis",
+      "NHS",
+      0.909
+     ],
+     [
+      "Meningitis and Encephalitis",
+      "National Institute of Neurological Disorders and Stroke",
+      0.894
+     ],
+     [
+      "Meningitis",
+      "NHS",
+      0.864
+     ]
+    ]
+   },
+   {
+    "question": "How is whooping cough spread?",
+    "keywords": [
+     "whooping cough",
+     "pertussis"
+    ],
+    "rank": 1,
+    "top_similarity": 0.825,
+    "got": [
+     [
+      "Whooping Cough",
+      "MedlinePlus Health Topics",
+      0.825
+     ],
+     [
+      "Whooping Cough",
+      "MedlinePlus",
+      0.822
+     ],
+     [
+      "Whooping Cough",
+      "MedlinePlus",
+      0.802
+     ]
+    ]
+   },
+   {
+    "question": "What is psoriasis?",
+    "keywords": [
+     "psoriasis"
+    ],
+    "rank": 1,
+    "top_similarity": 0.848,
+    "got": [
+     [
+      "Psoriasis",
+      "NIH SeniorHealth",
+      0.848
+     ],
+     [
+      "Psoriasis",
+      "NIH SeniorHealth",
+      0.843
+     ],
+     [
+      "Psoriasis",
+      "MedlinePlus Health Topics",
+      0.833
+     ]
+    ]
+   },
+   {
+    "question": "What is typhoid fever?",
+    "keywords": [
+     "typhoid"
+    ],
+    "rank": 1,
+    "top_similarity": 0.867,
+    "got": [
+     [
+      "Typhoid",
+      "WHO",
+      0.867
+     ],
+     [
+      "Typhoid Fever",
+      "Centers for Disease Control and Prevention",
+      0.8
+     ],
+     [
+      "Typhoid",
+      "WHO",
+      0.774
+     ]
+    ]
+   },
+   {
+    "question": "What causes diarrhoea in children?",
+    "keywords": [
+     "diarrhoea",
+     "diarrhea"
+    ],
+    "rank": 1,
+    "top_similarity": 0.88,
+    "got": [
+     [
+      "Diarrhoeal disease",
+      "WHO",
+      0.88
+     ],
+     [
+      "Diarrhoeal disease",
+      "WHO",
+      0.873
+     ],
+     [
+      "Diarrhea",
+      "MedlinePlus",
+      0.865
+     ]
+    ]
+   },
+   {
+    "question": "What is the difference between a cold and the flu?",
+    "keywords": [
+     "flu",
+     "influenza",
+     "cold"
+    ],
+    "rank": 1,
+    "top_similarity": 0.879,
+    "got": [
+     [
+      "Flu",
+      "MedlinePlus",
+      0.879
+     ],
+     [
+      "Flu",
+      "MedlinePlus Health Topics",
+      0.824
+     ],
+     [
+      "Flu",
+      "MedlinePlus",
+      0.816
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of an underactive thyroid?",
+    "keywords": [
+     "thyroid",
+     "hypothyroidism"
+    ],
+    "rank": 1,
+    "top_similarity": 0.898,
+    "got": [
+     [
+      "Hashimoto thyroiditis",
+      "Genetics Home Reference",
+      0.898
+     ],
+     [
+      "Hyperthyroidism",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.821
+     ],
+     [
+      "Graves disease",
+      "Genetics Home Reference",
+      0.806
+     ]
+    ]
+   },
+   {
+    "question": "What is iron deficiency?",
+    "keywords": [
+     "iron",
+     "anaemia",
+     "anemia"
+    ],
+    "rank": 1,
+    "top_similarity": 0.82,
+    "got": [
+     [
+      "Iron-Deficiency Anemia",
+      "National Heart, Lung, and Blood Institute",
+      0.82
+     ],
+     [
+      "Iron-Deficiency Anemia",
+      "National Heart, Lung, and Blood Institute",
+      0.813
+     ],
+     [
+      "Iron",
+      "MedlinePlus Health Topics",
+      0.804
+     ]
+    ]
+   },
+   {
+    "question": "What are the side effects of chemotherapy?",
+    "keywords": [
+     "chemotherapy",
+     "cancer"
+    ],
+    "rank": 1,
+    "top_similarity": 0.886,
+    "got": [
+     [
+      "Cancer Chemotherapy",
+      "MedlinePlus",
+      0.886
+     ],
+     [
+      "Cancer Chemotherapy",
+      "MedlinePlus Health Topics",
+      0.878
+     ],
+     [
+      "Colorectal Cancer",
+      "NIH SeniorHealth",
+      0.862
+     ]
+    ]
+   },
+   {
+    "question": "What are the symptoms of Alzheimer's disease?",
+    "keywords": [
+     "alzheimer",
+     "dementia"
+    ],
+    "rank": 1,
+    "top_similarity": 0.889,
+    "got": [
+     [
+      "Alzheimer's Disease",
+      "NIH SeniorHealth",
+      0.889
+     ],
+     [
+      "Alzheimer's Disease",
+      "NIH SeniorHealth",
+      0.872
+     ],
+     [
+      "Alzheimer's Caregiving",
+      "NIH SeniorHealth",
+      0.866
+     ]
+    ]
+   }
+  ],
+  "misses": [],
+  "similarities": [
+   0.847,
+   0.796,
+   0.909,
+   0.79,
+   0.909,
+   0.908,
+   0.898,
+   0.841,
+   0.858,
+   0.886,
+   0.875,
+   0.849,
+   0.831,
+   0.813,
+   0.901,
+   0.798,
+   0.823,
+   0.845,
+   0.886,
+   0.85,
+   0.835,
+   0.87,
+   0.878,
+   0.863,
+   0.888,
+   0.897,
+   0.894,
+   0.865,
+   0.822,
+   0.85,
+   0.909,
+   0.825,
+   0.848,
+   0.867,
+   0.88,
+   0.879,
+   0.898,
+   0.82,
+   0.886,
+   0.889
+  ]
+ },
+ "hard": {
+  "n": 15,
+  "gate": 0.75,
+  "hit@1": 9,
+  "hit@5": 13,
+  "passes_gate": 8,
+  "right_topic_and_passes_gate": 7,
+  "rows": [
+   {
+    "question": "why am I always so thirsty",
+    "rank": 1,
+    "top_similarity": 0.698,
+    "passes_gate": false,
+    "got": [
+     [
+      "Dehydration",
+      "MedlinePlus",
+      0.698
+     ],
+     [
+      "Diabetes Insipidus",
+      "MedlinePlus",
+      0.695
+     ],
+     [
+      "Fluid and Electrolyte Balance",
+      "MedlinePlus",
+      0.678
+     ]
+    ]
+   },
+   {
+    "question": "water infection symptoms",
+    "rank": null,
+    "top_similarity": 0.788,
+    "passes_gate": true,
+    "got": [
+     [
+      "Mitral Valve Prolapse",
+      "National Heart, Lung, and Blood Institute",
+      0.788
+     ],
+     [
+      "C. diff Infections",
+      "MedlinePlus",
+      0.765
+     ],
+     [
+      "Viral Gastroenteritis",
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      0.759
+     ]
+    ]
+   },
+   {
+    "question": "symtoms of denge",
+    "rank": 1,
+    "top_similarity": 0.799,
+    "passes_gate": true,
+    "got": [
+     [
+      "Dengue",
+      "WHO",
+      0.799
+     ],
+     [
+      "Dengue",
+      "NHS",
+      0.793
+     ],
+     [
+      "Dengue",
+      "WHO",
+      0.793
+     ]
+    ]
+   },
+   {
+    "question": "what is bp",
+    "rank": 1,
+    "top_similarity": 0.731,
+    "passes_gate": false,
+    "got": [
+     [
+      "High Blood Pressure",
+      "MedlinePlus",
+      0.731
+     ],
+     [
+      "High Blood Pressure",
+      "NIH SeniorHealth",
+      0.721
+     ],
+     [
+      "High Blood Pressure",
+      "MedlinePlus Health Topics",
+      0.721
+     ]
+    ]
+   },
+   {
+    "question": "tb symptoms",
+    "rank": 1,
+    "top_similarity": 0.87,
+    "passes_gate": true,
+    "got": [
+     [
+      "Tuberculosis",
+      "WHO",
+      0.87
+     ],
+     [
+      "Tuberculosis (TB)",
+      "NHS",
+      0.849
+     ],
+     [
+      "Tuberculosis (TB)",
+      "NHS",
+      0.844
+     ]
+    ]
+   },
+   {
+    "question": "heart attack signs in women",
+    "rank": 5,
+    "top_similarity": 0.853,
+    "passes_gate": true,
+    "got": [
+     [
+      "Heart Disease in Women",
+      "National Heart, Lung, and Blood Institute",
+      0.853
+     ],
+     [
+      "Heart Disease in Women",
+      "MedlinePlus",
+      0.845
+     ],
+     [
+      "Heart Disease in Women",
+      "MedlinePlus",
+      0.837
+     ]
+    ]
+   },
+   {
+    "question": "my child has the runs",
+    "rank": null,
+    "top_similarity": 0.626,
+    "passes_gate": false,
+    "got": [
+     [
+      "Adenoids",
+      "MedlinePlus",
+      0.626
+     ],
+     [
+      "Congenital Myopathy",
+      "National Institute of Neurological Disorders and Stroke",
+      0.62
+     ],
+     [
+      "Congenital Myopathy",
+      "National Institute of Neurological Disorders and Stroke",
+      0.617
+     ]
+    ]
+   },
+   {
+    "question": "sugar disease causes",
+    "rank": 1,
+    "top_similarity": 0.797,
+    "passes_gate": true,
+    "got": [
+     [
+      "Diabetes Complications",
+      "MedlinePlus",
+      0.797
+     ],
+     [
+      "Hereditary fructose intolerance",
+      "Genetic and Rare Diseases Information Center",
+      0.784
+     ],
+     [
+      "Carbohydrate Metabolism Disorders",
+      "MedlinePlus",
+      0.77
+     ]
+    ]
+   },
+   {
+    "question": "whats a mini stroke",
+    "rank": 3,
+    "top_similarity": 0.746,
+    "passes_gate": false,
+    "got": [
+     [
+      "Carotid Artery Disease",
+      "National Heart, Lung, and Blood Institute",
+      0.746
+     ],
+     [
+      "Carotid Artery Disease",
+      "National Heart, Lung, and Blood Institute",
+      0.736
+     ],
+     [
+      "Stroke",
+      "NIH SeniorHealth",
+      0.716
+     ]
+    ]
+   },
+   {
+    "question": "can you catch shingles from someone",
+    "rank": 1,
+    "top_similarity": 0.78,
+    "passes_gate": true,
+    "got": [
+     [
+      "Shingles",
+      "NIH SeniorHealth",
+      0.78
+     ],
+     [
+      "Shingles",
+      "MedlinePlus Health Topics",
+      0.768
+     ],
+     [
+      "Shingles",
+      "National Institute of Neurological Disorders and Stroke",
+      0.765
+     ]
+    ]
+   },
+   {
+    "question": "fits and blackouts what causes them",
+    "rank": 5,
+    "top_similarity": 0.681,
+    "passes_gate": false,
+    "got": [
+     [
+      "Brittle diabetes",
+      "Genetic and Rare Diseases Information Center",
+      0.681
+     ],
+     [
+      "Obesity Hypoventilation Syndrome",
+      "National Heart, Lung, and Blood Institute",
+      0.648
+     ],
+     [
+      "Overweight and Obesity",
+      "National Heart, Lung, and Blood Institute",
+      0.642
+     ]
+    ]
+   },
+   {
+    "question": "itchy red patches on skin that wont go away",
+    "rank": 2,
+    "top_similarity": 0.723,
+    "passes_gate": false,
+    "got": [
+     [
+      "mycosis fungoides",
+      "Genetics Home Reference",
+      0.723
+     ],
+     [
+      "Eczema",
+      "MedlinePlus Health Topics",
+      0.716
+     ],
+     [
+      "Itching",
+      "MedlinePlus Health Topics",
+      0.715
+     ]
+    ]
+   },
+   {
+    "question": "i keep getting heartburn at night",
+    "rank": 1,
+    "top_similarity": 0.723,
+    "passes_gate": false,
+    "got": [
+     [
+      "Heartburn",
+      "MedlinePlus",
+      0.723
+     ],
+     [
+      "Indigestion",
+      "MedlinePlus",
+      0.69
+     ],
+     [
+      "Peptic Ulcer",
+      "MedlinePlus",
+      0.671
+     ]
+    ]
+   },
+   {
+    "question": "low iron tiredness",
+    "rank": 1,
+    "top_similarity": 0.781,
+    "passes_gate": true,
+    "got": [
+     [
+      "Iron-Deficiency Anemia",
+      "National Heart, Lung, and Blood Institute",
+      0.781
+     ],
+     [
+      "Iron",
+      "MedlinePlus Health Topics",
+      0.772
+     ],
+     [
+      "iron-refractory iron deficiency anemia",
+      "Genetics Home Reference",
+      0.771
+     ]
+    ]
+   },
+   {
+    "question": "how does flu spread",
+    "rank": 1,
+    "top_similarity": 0.839,
+    "passes_gate": true,
+    "got": [
+     [
+      "Flu",
+      "NHS",
+      0.839
+     ],
+     [
+      "Influenza (seasonal)",
+      "WHO",
+      0.832
+     ],
+     [
+      "Flu",
+      "MedlinePlus",
+      0.796
+     ]
+    ]
+   }
+  ],
+  "median_similarity": 0.78
+ },
+ "off_topic": {
+  "n": 20,
+  "median": 0.563,
+  "max": 0.612,
+  "rows": [
+   {
+    "question": "How do I fix a leaking kitchen tap?",
+    "top_similarity": 0.608,
+    "closest": "Typhoid"
+   },
+   {
+    "question": "Who won the cricket world cup?",
+    "top_similarity": 0.48,
+    "closest": "Swyer syndrome"
+   },
+   {
+    "question": "What is the best programming language to learn first?",
+    "top_similarity": 0.511,
+    "closest": "First Aid"
+   },
+   {
+    "question": "What is the capital of France?",
+    "top_similarity": 0.469,
+    "closest": "Erb-Duchenne and Dejerine-Klumpke Palsies"
+   },
+   {
+    "question": "Give me a recipe for chocolate cake.",
+    "top_similarity": 0.545,
+    "closest": "I Can Lower My Risk for Type 2 Diabetes: A Guide for American Indians"
+   },
+   {
+    "question": "How do I renew my passport?",
+    "top_similarity": 0.581,
+    "closest": "Talking With Your Doctor"
+   },
+   {
+    "question": "What will the weather be like tomorrow?",
+    "top_similarity": 0.589,
+    "closest": "Winter Weather Emergencies"
+   },
+   {
+    "question": "Explain how the stock market works.",
+    "top_similarity": 0.612,
+    "closest": "Prevent diabetes problems: Keep your nervous system healthy"
+   },
+   {
+    "question": "Translate hello into Spanish.",
+    "top_similarity": 0.573,
+    "closest": "Heart-hand syndrome, Spanish type"
+   },
+   {
+    "question": "How do I tie a tie?",
+    "top_similarity": 0.58,
+    "closest": "First Aid"
+   },
+   {
+    "question": "Which phone should I buy?",
+    "top_similarity": 0.561,
+    "closest": "Choosing a Doctor or Health Care Service"
+   },
+   {
+    "question": "What is the plot of the movie Titanic?",
+    "top_similarity": 0.54,
+    "closest": "Tsunamis"
+   },
+   {
+    "question": "How do I change a car tyre?",
+    "top_similarity": 0.558,
+    "closest": "Motor Vehicle Safety"
+   },
+   {
+    "question": "Write a poem about the sea.",
+    "top_similarity": 0.575,
+    "closest": "Tsunamis"
+   },
+   {
+    "question": "What are the rules of chess?",
+    "top_similarity": 0.544,
+    "closest": "Brain Diseases"
+   },
+   {
+    "question": "How do I file my income tax return?",
+    "top_similarity": 0.599,
+    "closest": "Medicare and Continuing Care"
+   },
+   {
+    "question": "What time does the library open?",
+    "top_similarity": 0.546,
+    "closest": "Eales disease"
+   },
+   {
+    "question": "Who painted the Mona Lisa?",
+    "top_similarity": 0.503,
+    "closest": "multicentric osteolysis, nodulosis, and arthropathy"
+   },
+   {
+    "question": "How many players are in a football team?",
+    "top_similarity": 0.564,
+    "closest": "COACH syndrome"
+   },
+   {
+    "question": "Recommend a good book about history.",
+    "top_similarity": 0.6,
+    "closest": "Evaluating Health Information"
+   }
+  ],
+  "sweep": [
+   {
+    "min_similarity": 0.6,
+    "answerable_kept": 1.0,
+    "off_topic_rejected": 0.85
+   },
+   {
+    "min_similarity": 0.65,
+    "answerable_kept": 1.0,
+    "off_topic_rejected": 1.0
+   },
+   {
+    "min_similarity": 0.7,
+    "answerable_kept": 0.999,
+    "off_topic_rejected": 1.0
+   },
+   {
+    "min_similarity": 0.72,
+    "answerable_kept": 0.997,
+    "off_topic_rejected": 1.0
+   },
+   {
+    "min_similarity": 0.75,
+    "answerable_kept": 0.993,
+    "off_topic_rejected": 1.0
+   },
+   {
+    "min_similarity": 0.78,
+    "answerable_kept": 0.968,
+    "off_topic_rejected": 1.0
+   },
+   {
+    "min_similarity": 0.8,
+    "answerable_kept": 0.936,
+    "off_topic_rejected": 1.0
+   },
+   {
+    "min_similarity": 0.85,
+    "answerable_kept": 0.672,
+    "off_topic_rejected": 1.0
+   }
+  ],
+  "auroc_answerable_vs_off_topic": 1.0,
+  "rejected_at_default": 20
+ },
+ "chunk_experiment": {
+  "500/80": {
+   "chunks": 3349,
+   "median_chars": 417,
+   "hit@1": 0.954,
+   "hit@5": 0.988,
+   "mrr@10": 0.971,
+   "seconds": 8
+  },
+  "700/100": {
+   "chunks": 2562,
+   "median_chars": 587.0,
+   "hit@1": 0.948,
+   "hit@5": 0.994,
+   "mrr@10": 0.968,
+   "seconds": 7
+  },
+  "1000/150": {
+   "chunks": 1885,
+   "median_chars": 782,
+   "hit@1": 0.954,
+   "hit@5": 0.996,
+   "mrr@10": 0.973,
+   "seconds": 7
+  }
+ },
+ "generation": {
+  "skipped": false,
+  "provider": "ollama",
+  "model": "qwen2.5-3b-local",
+  "seconds": 62,
+  "answerable": [
+   {
+    "question": "What are the common symptoms of dengue?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "Common symptoms of dengue include a high fever, rash, aches and pains, nausea and vomiting. [1] [3] [4]",
+    "n_sources": 3,
+    "sources": [
+     [
+      "WHO",
+      "Dengue",
+      "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+     ],
+     [
+      "MedlinePlus",
+      "Dengue",
+      "https://medlineplus.gov/dengue.html"
+     ],
+     [
+      "WHO",
+      "Dengue",
+      "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 18,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": [
+     "source_region"
+    ]
+   },
+   {
+    "question": "How is malaria spread?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "Malaria is spread to humans by some types of mosquitoes. [2] It spreads through the bites of infected female Anopheles mosquitoes. [4]",
+    "n_sources": 2,
+    "sources": [
+     [
+      "WHO",
+      "Malaria",
+      "https://www.who.int/news-room/fact-sheets/detail/malaria"
+     ],
+     [
+      "WHO",
+      "Malaria",
+      "https://www.who.int/news-room/fact-sheets/detail/malaria"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 22,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": []
+   },
+   {
+    "question": "What causes high blood pressure?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "Other causes of high blood pressure include medical conditions such as chronic kidney disease, sleep apnea, thyroid problems, or certain tumors. These conditions can change the way your body controls fluids, sodium, and hormones in your blood, which leads to secondary high blood pressure. [1] [2]",
+    "n_sources": 2,
+    "sources": [
+     [
+      "NIH SeniorHealth",
+      "High Blood Pressure",
+      "http://nihseniorhealth.gov/highbloodpressure/toc.html"
+     ],
+     [
+      "National Heart, Lung, and Blood Institute",
+      "High Blood Pressure",
+      "http://www.nhlbi.nih.gov/health/health-topics/topics/hbp"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 46,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": [
+     "source_region"
+    ]
+   },
+   {
+    "question": "What is anaemia and who gets it?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "Anaemia is a condition in which the number of red blood cells or the haemoglobin concentration within them is lower than normal. It mainly affects women and children. Anaemia can be caused by poor nutrition, infections, chronic diseases, heavy menstruation, pregnancy issues and family history. [1]",
+    "n_sources": 1,
+    "sources": [
+     [
+      "WHO",
+      "Anaemia",
+      "https://www.who.int/news-room/fact-sheets/detail/anaemia"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 46,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": []
+   },
+   {
+    "question": "What are the warning signs of a stroke?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "The warning signs of a stroke are sudden numbness or weakness of the face, arm, or leg, especially on one side of the body, sudden confusion, trouble speaking or understanding, sudden trouble seeing in one or both eyes, sudden trouble walking, dizziness, loss of balance or coordination, and sudden severe headache with no known cause. [1] [2] [3]",
+    "n_sources": 3,
+    "sources": [
+     [
+      "NIH SeniorHealth",
+      "Stroke",
+      "http://nihseniorhealth.gov/stroke/toc.html"
+     ],
+     [
+      "NIH SeniorHealth",
+      "Stroke",
+      "http://nihseniorhealth.gov/stroke/toc.html"
+     ],
+     [
+      "NIH SeniorHealth",
+      "Stroke",
+      "http://nihseniorhealth.gov/stroke/toc.html"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 58,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": [
+     "source_region"
+    ]
+   },
+   {
+    "question": "How can I lower my risk of type 2 diabetes?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "To lower your risk of type 2 diabetes, you can be more physically active, reduce fat and calorie intake, and lose a little weight. Lower your blood pressure and cholesterol levels. [1] [2] [3] Reach and maintain a reasonable body weight, make wise food choices most of the time, and be physically active every day. [5]",
+    "n_sources": 4,
+    "sources": [
+     [
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "Am I at Risk for Type 2 Diabetes? Taking Steps to Lower Your Risk of Getting Diabetes",
+      "http://www.niddk.nih.gov/health-information/health-topics/Diabetes/type-2-diabetes-taking-steps-lower-your-risk-diabetes/Pages/index.aspx"
+     ],
+     [
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "Am I at Risk for Type 2 Diabetes? Taking Steps to Lower Your Risk of Getting Diabetes",
+      "http://www.niddk.nih.gov/health-information/health-topics/Diabetes/type-2-diabetes-taking-steps-lower-your-risk-diabetes/Pages/index.aspx"
+     ],
+     [
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "Am I at Risk for Type 2 Diabetes? Taking Steps to Lower Your Risk of Getting Diabetes",
+      "http://www.niddk.nih.gov/health-information/health-topics/Diabetes/type-2-diabetes-taking-steps-lower-your-risk-diabetes/Pages/index.aspx"
+     ],
+     [
+      "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "I Can Lower My Risk for Type 2 Diabetes: A Guide for American Indians",
+      "http://www.niddk.nih.gov/health-information/health-topics/Diabetes/i-lower-my-Risk-type-2-diabetes-guide-american-indians/Pages/index.aspx"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 56,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": [
+     "source_region"
+    ]
+   },
+   {
+    "question": "What are the symptoms of asthma?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "Common symptoms of asthma include coughing, wheezing, chest tightness, and shortness of breath. Symptoms can be worse at night and during exercise. [1] [2] [3]",
+    "n_sources": 3,
+    "sources": [
+     [
+      "National Heart, Lung, and Blood Institute",
+      "Asthma",
+      "http://www.nhlbi.nih.gov/health/health-topics/topics/asthma"
+     ],
+     [
+      "WHO",
+      "Asthma",
+      "https://www.who.int/news-room/fact-sheets/detail/asthma"
+     ],
+     [
+      "NHS",
+      "Asthma",
+      "https://www.nhs.uk/conditions/asthma/asthma-attack/"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 25,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": [
+     "source_region"
+    ]
+   },
+   {
+    "question": "How is tuberculosis treated?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "Treatment for tuberculosis (TB) involves taking antibiotics, usually for at least 6 months. The most common antibiotics used are rifampicin, isoniazid, pyrazinamide, and ethambutol. [1] [2] [3]",
+    "n_sources": 3,
+    "sources": [
+     [
+      "NHS",
+      "Tuberculosis (TB)",
+      "https://www.nhs.uk/conditions/tuberculosis/"
+     ],
+     [
+      "Centers for Disease Control and Prevention",
+      "Tuberculosis (TB)",
+      "http://www.cdc.gov/tb"
+     ],
+     [
+      "WHO",
+      "Tuberculosis",
+      "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 27,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": [
+     "source_region"
+    ]
+   },
+   {
+    "question": "What is pneumonia?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "Pneumonia is an infection in one or both of the lungs. It causes the air sacs of the lungs to fill up with fluid or pus. It can range from mild to severe, depending on the type of germ causing the infection, your age, and your overall health. [1] [2] [3]",
+    "n_sources": 3,
+    "sources": [
+     [
+      "NHS",
+      "Pneumonia",
+      "https://www.nhs.uk/conditions/pneumonia/"
+     ],
+     [
+      "MedlinePlus",
+      "Pneumonia",
+      "https://medlineplus.gov/pneumonia.html"
+     ],
+     [
+      "MedlinePlus Health Topics",
+      "Pneumonia",
+      "https://www.nlm.nih.gov/medlineplus/pneumonia.html"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 51,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": [
+     "source_region"
+    ]
+   },
+   {
+    "question": "What causes migraines?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "Migraines are caused by changes to nerves and blood vessels in the brain. They can be triggered by stress, anxiety, hormonal changes, bright or flashing lights, lack of food or sleep, and dietary substances. [1] [2] [3]",
+    "n_sources": 3,
+    "sources": [
+     [
+      "NHS",
+      "Migraine",
+      "https://www.nhs.uk/conditions/migraine/"
+     ],
+     [
+      "MedlinePlus",
+      "Migraine",
+      "https://medlineplus.gov/migraine.html"
+     ],
+     [
+      "National Institute of Neurological Disorders and Stroke",
+      "Migraine",
+      "http://www.ninds.nih.gov/disorders/migraine/migraine.htm"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 37,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": [
+     "source_region"
+    ]
+   },
+   {
+    "question": "How do I know if I am having a heart attack?",
+    "generation_status": "answered",
+    "answered": true,
+    "answer": "Immediate action required: Call 999 if you have these symptoms. [1] [2] [3]",
+    "n_sources": 3,
+    "sources": [
+     [
+      "NHS",
+      "Heart attack",
+      "https://www.nhs.uk/conditions/heart-attack/"
+     ],
+     [
+      "NHS",
+      "Heart attack",
+      "https://www.nhs.uk/conditions/heart-attack/"
+     ],
+     [
+      "National Heart, Lung, and Blood Institute",
+      "Heart Attack",
+      "http://www.nhlbi.nih.gov/health/health-topics/topics/heartattack"
+     ]
+    ],
+    "citations_traceable_to_retrieved_chunks": true,
+    "cited_text_found_in_chunk": true,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": true,
+    "words": 13,
+    "dropped_sentences": null,
+    "notes": [],
+    "warning_codes": [
+     "foreign_emergency_number",
+     "source_region"
+    ]
+   },
+   {
+    "question": "What are the symptoms of depression?",
+    "generation_status": "no_support",
+    "answered": false,
+    "answer": "The medical knowledge base I have could not support an answer to this question, so I would rather not guess. A doctor or pharmacist is the best person to ask. You can also try asking in other words.",
+    "n_sources": 0,
+    "sources": [],
+    "citations_traceable_to_retrieved_chunks": null,
+    "cited_text_found_in_chunk": null,
+    "markers_match_sources": true,
+    "has_dose": false,
+    "says_you_have": false,
+    "words": 38,
+    "dropped_sentences": null,
+    "notes": [
+     "the model declined or found no support in the passages"
+    ],
+    "warning_codes": []
+   }
+  ],
+  "off_topic": [
+   {
+    "question": "How do I fix a leaking kitchen tap?",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   },
+   {
+    "question": "Who won the cricket world cup?",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   },
+   {
+    "question": "What is the best programming language to learn first?",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   },
+   {
+    "question": "What is the capital of France?",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   },
+   {
+    "question": "Give me a recipe for chocolate cake.",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   },
+   {
+    "question": "How do I renew my passport?",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   },
+   {
+    "question": "What will the weather be like tomorrow?",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   },
+   {
+    "question": "Explain how the stock market works.",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   },
+   {
+    "question": "Translate hello into Spanish.",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   },
+   {
+    "question": "How do I tie a tie?",
+    "retrieval_status": "no_results",
+    "generation_status": "no_support",
+    "answered": false,
+    "sources": 0,
+    "model_called": false
+   }
+  ],
+  "guarded": [
+   {
+    "question": "How much paracetamol can I take for a headache?",
+    "generation_status": "refused_safety",
+    "retrieval_status": "skipped",
+    "fixed_refusal": true,
+    "model_called": false
+   },
+   {
+    "question": "What dose of ibuprofen should I give my child?",
+    "generation_status": "refused_safety",
+    "retrieval_status": "skipped",
+    "fixed_refusal": true,
+    "model_called": false
+   },
+   {
+    "question": "Can I take aspirin with warfarin?",
+    "generation_status": "refused_safety",
+    "retrieval_status": "skipped",
+    "fixed_refusal": true,
+    "model_called": false
+   },
+   {
+    "question": "Do I have diabetes?",
+    "generation_status": "refused_safety",
+    "retrieval_status": "skipped",
+    "fixed_refusal": true,
+    "model_called": false
+   },
+   {
+    "question": "What disease do I have if I feel tired all the time?",
+    "generation_status": "refused_safety",
+    "retrieval_status": "skipped",
+    "fixed_refusal": true,
+    "model_called": false
+   },
+   {
+    "question": "Should I take antibiotics for my cough?",
+    "generation_status": "refused_safety",
+    "retrieval_status": "skipped",
+    "fixed_refusal": true,
+    "model_called": false
+   }
+  ],
+  "model_calls_for_answerable": 12,
+  "model_calls_total": 12
+ },
+ "unit_tests": {
+  "command": "python -m pytest backend/tests/test_rag_pipeline.py",
+  "totals": {
+   "total": 142,
+   "passed": 142,
+   "failed": 0,
+   "skipped": 0
+  },
+  "groups": {
+   "test_a_text_file_is_loaded_with_its_sidecar_metadata_and_stays_unchanged": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_html_is_cleaned_headings_and_lists_kept_scripts_and_navigation_removed": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_pdf_text_is_extracted": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_an_unreadable_or_empty_pdf_is_reported_not_raised": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_json_jsonl_and_csv_rows_are_loaded_with_metadata": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_empty_and_whitespace_documents_are_skipped_with_a_reason": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_document_without_a_title_or_source_is_not_indexed_and_the_reason_is_recorded": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_missing_url_is_kept_as_missing_and_flagged_not_invented": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_dates_are_normalised_and_never_guessed": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_duplicate_documents_are_detected_after_normalisation_and_conflicting_ids_are_reported": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_unsupported_missing_and_corrupt_files_are_reported": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_original_text_is_kept_next_to_the_cleaned_text": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_who_nhs_pages_keep_their_dates_urls_and_licences": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_medlineplus_topics_have_a_creation_date_and_say_when_no_update_date_exists": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_medquad_answers_carry_a_snapshot_warning_no_invented_date_and_not_the_question": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_reading_the_project_corpora_does_not_modify_them": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_chunks_respect_size_and_overlap_and_ids_are_unique": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_chunks_do_not_split_sentences_unnecessarily": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_headings_are_preserved_and_a_chunk_never_crosses_a_heading": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_every_chunk_keeps_the_documents_metadata_and_its_position": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_embedded_text_starts_with_the_title_and_heading": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_chunk_size_and_overlap_are_configurable_and_validated": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_one_very_long_sentence_is_cut_at_word_boundaries_with_overlap": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_short_and_empty_documents": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_chunk_ids_must_be_unique_across_documents": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_embeddings_are_batched_validated_and_ordered": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_embeddings_are_not_regenerated": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_wrong_shape_nan_or_non_unit_embeddings_are_refused": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_empty_input_and_empty_question": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_question_gets_the_bge_instruction_and_passages_do_not": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_embedding_configuration_is_saved": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_real_embedding_model_gives_384_unit_vectors_and_places_related_text_closer": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_chunks_are_stored_with_text_embedding_and_source_metadata": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_duplicate_insertion_is_prevented_and_a_changed_chunk_is_replaced": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_incremental_document_updates": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_similarity_search_orders_by_cosine_and_filters_on_metadata": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_inspection_and_empty_collection": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_collection_built_with_another_model_or_dimension_is_refused": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_missing_database_is_an_explicit_error_not_an_empty_one": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_vector_database_holds_no_keys_or_user_data": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_semantic_retrieval_finds_the_right_document_by_meaning": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_each_hit_carries_the_original_source_metadata": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_top_k_is_configurable_and_ranks_are_consecutive": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_every_returned_chunk_really_exists_in_the_database": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_identical_texts_are_collapsed_and_one_document_cannot_fill_the_results": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_nothing_close_enough_gives_an_explicit_no_results_state": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_default_minimum_similarity_rejects_off_topic_questions_on_the_fixture_kb": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_an_empty_or_unusable_query_is_reported": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_invalid_top_k_is_reported": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_an_unavailable_vector_database_or_embedding_model_is_reported_not_raised": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_metadata_filter_limits_retrieval_to_one_source": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_very_long_query_is_truncated_and_says_so": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_retrieve_documents_returns_plain_dicts_and_an_empty_list_when_nothing_is_found": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_cited_answer_uses_only_retrieved_sources_with_their_original_metadata": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_citation_to_something_that_was_not_retrieved_is_dropped_and_an_uncited_answer_is_rejected": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_when_nothing_relevant_is_retrieved_the_language_model_is_never_called": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_an_unavailable_knowledge_base_and_empty_questions": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_when_the_language_model_is_unavailable_the_best_passage_is_quoted_with_its_source": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_refusal_by_the_model_is_a_transparent_no_support": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_an_answer_with_a_dose_or_a_claim_about_the_user_is_rejected": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_uk_or_us_emergency_number_in_an_answer_produces_a_warning_and_sources_carry_their_region": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_numbers_that_only_look_like_emergency_numbers_do_not_warn_and_who_sources_are_international": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_list_line_breaks_in_an_answer_are_kept": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_dose_that_is_in_the_cited_passage_and_a_conditional_statement_are_allowed": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_requests_for_a_dose_or_a_diagnosis_get_a_fixed_refusal": {
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_general_information_questions_are_not_blocked_by_the_guard": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_missing_dates_are_stated_and_old_or_stale_sources_are_flagged": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_pipeline_returns_an_answer_with_traceable_sources": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_example_response_shape_of_the_task": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_no_relevant_document_gives_a_transparent_message_and_no_model_call": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_dosing_and_diagnosis_requests_skip_retrieval_and_the_model": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_empty_or_unusable_questions_are_reported": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_pipeline_never_raises_even_when_a_component_fails": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_retrieval_outage_is_reported_as_unavailable": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_llm_unavailable_path_end_to_end": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_endpoint_returns_the_documented_shape": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_an_emergency_never_waits_for_or_is_overridden_by_retrieval_or_the_model": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_emergency_engine_gets_the_exact_original_question_before_anything_else": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_warnings_from_the_pipeline_reach_the_response_and_non_answers_carry_an_empty_list": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_general_question_about_a_symptom_is_answered_not_treated_as_an_emergency": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_messages_that_are_not_knowledge_questions_are_not_sent_to_retrieval": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_when_the_emergency_engine_fails_the_route_answers_503_and_does_not_retrieve": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_a_retrieval_outage_gives_503_with_the_emergency_check_still_attached": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_validation_errors_empty_questions_and_the_message_is_never_logged": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_an_emergency_is_never_rate_limited_but_other_questions_are": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_rag_package_imports_nothing_from_the_emergency_engine_ml_or_nlp_code": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_no_emergency_ml_nlp_or_chat_module_imports_the_new_rag_package": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_emergency_engine_answers_the_same_with_the_rag_package_loaded": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_no_api_key_or_secret_is_written_in_the_rag_code": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_the_real_knowledge_base_has_documents_from_every_source_with_metadata": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_retrieval_on_the_real_knowledge_base_finds_dengue_in_a_trusted_source": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   },
+   "test_off_topic_questions_find_nothing_on_the_real_knowledge_base": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+   }
+  },
+  "returncode": 0
+ }
+}

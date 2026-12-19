@@ -1,0 +1,20 @@
+{
+ "success": true,
+ "search_radius_km": 5,
+ "total_results": 0,
+ "returned": 0,
+ "limit": 3,
+ "truncated": false,
+ "location_source": "coordinates",
+ "location_approximate": false,
+ "filters_applied": {},
+ "distance_type": "straight_line",
+ "hospitals": [],
+ "notes": [
+  "Distances are straight-line (as the crow flies), not distances by road. The route and travel time can be much longer and depend on roads and traffic; use the directions link for the real route.",
+  "In an emergency call your local emergency number first (112 in India) and do not wait for this list. A hospital being near you does not mean it can treat your problem or has room: no listed hospital has confirmed to this service that it has emergency capacity, beds, doctors or an ambulance, and no ambulance is called from here.",
+  "Hospital records come from OpenStreetMap and Kaggle facility lists collected in November 2026 and are UNVERIFIED: names, locations, phone numbers and services may be wrong or out of date. Phone numbers, specialties and emergency services are shown only where the source recorded them; 'unknown' or null means not recorded, not 'no'. Opening hours and whether a hospital is accepting patients are not verified.",
+  "This position is outside the area the hospital data covers (India), so results are unlikely.",
+  "No hospital in this data is within the search radius. Try a larger radius, for example 10 km."
+ ]
+}

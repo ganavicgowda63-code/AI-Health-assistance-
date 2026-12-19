@@ -1,0 +1,11 @@
+{
+  "collected_at": "2026-11-18",
+  "medlineplus": {
+    "downloaded_from": "https://medlineplus.gov/xml/mplus_topics_compressed_2026-11-18.zip",
+    "xml_generated": "11/18/2026 02:30:06",
+    "english_topics_saved": 1017,
+    "skipped_spanish_or_empty": 1016,
+    "output": "dataset/medical_documents/medlineplus_topics.jsonl",
+    "date_note": "MedlinePlus states only the date a topic was created, not when it was last updated; date_updated is therefore empty"
+  }
+}

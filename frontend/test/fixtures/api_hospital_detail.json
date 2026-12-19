@@ -1,0 +1,51 @@
+{
+ "success": true,
+ "hospital": {
+  "hospital_id": "osm-way-38750705",
+  "name": "Vydehi Superspeciality Hospital",
+  "hospital_type": "Private",
+  "address": "No.2 Vittal Mallya Road",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "district": "Bengaluru Urban",
+  "pincode": "560001",
+  "phone": "+918022277979",
+  "call_url": "tel:+918022277979",
+  "specialties": [
+   "multi_speciality"
+  ],
+  "specialties_status": "listed_in_source",
+  "emergency_services": "unknown",
+  "emergency_services_verified": false,
+  "verification_status": "unverified",
+  "source": "OpenStreetMap",
+  "source_url": "https://www.openstreetmap.org/way/38750705",
+  "latitude": 12.9681553,
+  "longitude": 77.5950421,
+  "directions_url": "https://www.google.com/maps/dir/?api=1&destination=12.968155,77.595042",
+  "quality_flags": [],
+  "needs_manual_review": false,
+  "hospital_type_basis": "operator:type",
+  "facility_class": "hospital",
+  "facility_level": null,
+  "locality_type": null,
+  "phones_all": [
+   "+918022277979"
+  ],
+  "website": "http://www.vsshospital.com/",
+  "opening_hours": null,
+  "map_url": "https://www.openstreetmap.org/?mlat=12.968155&mlon=77.595042#map=17/12.968155/77.595042",
+  "source_license": "ODbL 1.0 (c) OpenStreetMap contributors",
+  "source_last_edit": "2024-08-18T16:47:25Z",
+  "source_check_date": "2024-08-18",
+  "also_found_in": null,
+  "possible_duplicate_group": null,
+  "location_status": "valid",
+  "opening_hours_note": null,
+  "possible_duplicates": [],
+  "notes": [
+   "Hospital records come from OpenStreetMap and Kaggle facility lists collected in November 2026 and are UNVERIFIED: names, locations, phone numbers and services may be wrong or out of date. Phone numbers, specialties and emergency services are shown only where the source recorded them; 'unknown' or null means not recorded, not 'no'. Opening hours and whether a hospital is accepting patients are not verified.",
+   "In an emergency call your local emergency number first (112 in India) and do not wait for this list. A hospital being near you does not mean it can treat your problem or has room: no listed hospital has confirmed to this service that it has emergency capacity, beds, doctors or an ambulance, and no ambulance is called from here."
+  ]
+ }
+}

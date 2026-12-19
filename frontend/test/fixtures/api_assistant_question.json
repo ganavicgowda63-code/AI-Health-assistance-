@@ -1,0 +1,160 @@
+{
+ "success": true,
+ "response": "Common symptoms of dengue include a high fever, rash, aches and pains, nausea and vomiting. [1] [3] [4]\n\nSources:\n[1] Dengue, WHO (updated 2025-08-21): https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue\n[3] Dengue, MedlinePlus (published 2003-01-21): https://medlineplus.gov/dengue.html\n[4] Dengue, WHO (updated 2025-08-21): https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+ "status": "answered",
+ "intent": "medical_question",
+ "understood": {
+  "symptoms": [],
+  "duration": [],
+  "severity": [],
+  "body_parts": [],
+  "negated_symptoms": [],
+  "symptom_status": "none_recognised"
+ },
+ "emergency_detected": false,
+ "risk_level": "no_rule_matched",
+ "requires_urgent_attention": false,
+ "requires_clarification": false,
+ "clarification_question": null,
+ "answered": true,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Dengue",
+   "organization": "WHO",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+   "publication_date": "2025-08-21",
+   "last_updated": "2025-08-21",
+   "collected_date": "2026-11-18",
+   "date_note": null,
+   "currency_note": "last updated 2025-08-21; published 2025-08-21; collected 2026-11-18",
+   "license": "CC BY-NC-SA 3.0 IGO (non-commercial, share-alike); https://www.who.int/about/policies/publishing/copyright",
+   "document_id": "who-200067cf01",
+   "chunk_ids": [
+    "who-200067cf01::004"
+   ],
+   "heading": "Symptoms",
+   "doc_type": "who_fact_sheet",
+   "cited_text": "blood in vomit or stool",
+   "similarity": 0.8474,
+   "region": "international"
+  },
+  {
+   "n": 3,
+   "title": "Dengue",
+   "organization": "MedlinePlus",
+   "url": "https://medlineplus.gov/dengue.html",
+   "publication_date": "2003-01-21",
+   "last_updated": null,
+   "collected_date": "2026-11-18",
+   "date_note": null,
+   "currency_note": "published 2003-01-21; collected 2026-11-18; over 5 years old: check whether guidance has changed",
+   "license": "Public domain (US federal government work); see https://medlineplus.gov/about/using/usingcontent/",
+   "document_id": "medlineplus-3104",
+   "chunk_ids": [
+    "medlineplus-3104::001"
+   ],
+   "heading": null,
+   "doc_type": "medlineplus_health_topic",
+   "cited_text": "The symptoms of dengue include:",
+   "similarity": 0.8434,
+   "region": "United States"
+  },
+  {
+   "n": 4,
+   "title": "Dengue",
+   "organization": "WHO",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+   "publication_date": "2025-08-21",
+   "last_updated": "2025-08-21",
+   "collected_date": "2026-11-18",
+   "date_note": null,
+   "currency_note": "last updated 2025-08-21; published 2025-08-21; collected 2026-11-18",
+   "license": "CC BY-NC-SA 3.0 IGO (non-commercial, share-alike); https://www.who.int/about/policies/publishing/copyright",
+   "document_id": "who-200067cf01",
+   "chunk_ids": [
+    "who-200067cf01::002"
+   ],
+   "heading": "Overview",
+   "doc_type": "who_fact_sheet",
+   "cited_text": "For those who do, the most common symptoms are high fever, headache, body aches, nausea and rash.",
+   "similarity": 0.841,
+   "region": "international"
+  }
+ ],
+ "retrieval_status": "success",
+ "ml_classification": null,
+ "warnings": [
+  {
+   "code": "source_region",
+   "message": "Guidance from United States sources may describe services, medicines and practices that differ where you live."
+  }
+ ],
+ "emergency_check": {
+  "risk_level": "no_rule_matched",
+  "emergency_detected": false,
+  "requires_urgent_attention": false,
+  "action": "no_emergency_rule_matched",
+  "message": "No warning sign from this tool's small rule list was found in your message. This is not a check of your health: the tool looks for a few phrases only and can miss emergencies. If you or someone near you seems seriously unwell, get emergency help. Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state).",
+  "matched_rule_ids": [],
+  "clarification_question": null,
+  "emergency_contacts": [
+   {
+    "number": "112",
+    "label": "National emergency number (police, fire, health and other helplines)",
+    "short_label": "national emergency number",
+    "verified_on": "2026-11-19",
+    "verification_status": "verified_official_source",
+    "official_source_urls": [
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=188727&reg=3&lang=2",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1594669&reg=3&lang=2"
+    ],
+    "caveat": "Coverage and the exact services behind 112 differ by state and have changed since these 2019 releases. Confirm current availability for your state before relying on it."
+   },
+   {
+    "number": "108",
+    "label": "Ambulance service (state-run in many states)",
+    "short_label": "ambulance, where the service runs in your state",
+    "verified_on": "2026-11-19",
+    "verification_status": "verified_official_source",
+    "official_source_urls": [
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176243&reg=48&lang=2",
+     "https://dial112.mppolice.gov.in/about.php"
+    ],
+    "caveat": "108 is an ambulance number that exists in many states but not all, and the operator differs by state. If 108 does not connect where you are, use 112."
+   }
+  ],
+  "verification_status": "prototype_rule",
+  "prototype_notice": "Educational prototype using simple word-matching rules. It is not clinically validated, cannot diagnose, and can miss emergencies. If you think someone may be in danger, do not wait for this tool: get emergency help.",
+  "performed_by": "phase3_rule_engine",
+  "applied_to": "original_message"
+ },
+ "safety_notice": "This reply is not a check of your health. The emergency check looks for a small list of warning phrases only and can miss emergencies: if you or someone near you seems seriously unwell, get emergency help.",
+ "disclaimer": "This is general educational information, not a diagnosis, treatment plan or substitute for a doctor. It comes from the sources shown (if any) and may be out of date or may not apply to you. If you feel very unwell or symptoms get worse, seek medical care; in an emergency call your local emergency number.",
+ "degraded": false,
+ "next_step": null,
+ "components": {
+  "emergency": "used",
+  "nlp": "used",
+  "ml": "skipped",
+  "rag": "answered",
+  "llm": "used"
+ },
+ "notes": [],
+ "session_id": "s_6ea997ae94874977aa8e4527",
+ "turn": 1,
+ "retrieval": {
+  "top_similarity": 0.8474,
+  "min_similarity": 0.75,
+  "returned": 5,
+  "reason": null,
+  "chunk_ids": [
+   "who-200067cf01::004",
+   "medquad-033040::002",
+   "medlineplus-3104::001",
+   "who-200067cf01::002",
+   "nhs-c7cd1a8859::005"
+  ]
+ },
+ "elapsed_ms": 5695
+}

@@ -1,0 +1,33 @@
+{
+ "audited": 202,
+ "vulnerable": [
+  {
+   "name": "chromadb",
+   "version": "1.5.9",
+   "advisories": [
+    "PYSEC-2026-311",
+    "PYSEC-2026-3813",
+    "PYSEC-2026-3814",
+    "PYSEC-2026-3815"
+   ],
+   "fix_versions": []
+  },
+  {
+   "name": "starlette",
+   "version": "0.52.1",
+   "advisories": [
+    "PYSEC-2026-161",
+    "PYSEC-2026-2280",
+    "PYSEC-2026-2281",
+    "PYSEC-2026-248",
+    "PYSEC-2026-249"
+   ],
+   "fix_versions": [
+    "1.0.1",
+    "1.1.0",
+    "1.3.0",
+    "1.3.1"
+   ]
+  }
+ ]
+}

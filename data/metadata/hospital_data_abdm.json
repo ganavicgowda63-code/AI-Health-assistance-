@@ -1,0 +1,8 @@
+{
+  "collected_at": "2026-11-18",
+  "abdm_hfr": {
+    "status": "NOT COLLECTED",
+    "reason": "the ABDM Health Facility Registry (https://facility.abdm.gov.in) offers registration and search for facilities, not a public bulk download or open API",
+    "how_to_get_access": "apply for ABDM sandbox access as a software partner (https://sandbox.abdm.gov.in), then production credentials after the ABDM compliance review; the registry's facility search APIs are available to approved partners. Do not scrape the website."
+  }
+}

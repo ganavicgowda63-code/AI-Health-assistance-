@@ -1,0 +1,17 @@
+model,alpha,oof_accuracy,oof_macro_f1,seconds,C
+multinomial_nb,0.01,0.2789,0.2949,4.0,
+multinomial_nb,0.03,0.2772,0.2978,2.0,
+multinomial_nb,0.1,0.256,0.2892,2.0,
+multinomial_nb,0.3,0.2039,0.2527,1.8,
+multinomial_nb,1.0,0.1435,0.1969,1.8,
+logistic_regression,,0.4029,0.4129,31.0,0.3
+logistic_regression,,0.4064,0.4207,52.2,1.0
+logistic_regression,,0.4072,0.4229,50.0,3.0
+logistic_regression,,0.4129,0.4266,50.1,10.0
+logistic_regression,,0.4119,0.4228,51.3,30.0
+logistic_regression,,0.4103,0.4155,78.0,100.0
+linear_svm,,0.4174,0.4201,62.6,0.03
+linear_svm,,0.4222,0.4319,117.5,0.1
+linear_svm,,0.4191,0.4295,115.7,0.3
+linear_svm,,0.4166,0.4251,117.8,1.0
+linear_svm,,0.4169,0.4225,115.4,3.0

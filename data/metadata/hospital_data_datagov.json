@@ -1,0 +1,8 @@
+{
+  "collected_at": "2026-11-18",
+  "data_gov_in": {
+    "status": "NOT COLLECTED",
+    "reason": "data.gov.in needs a free personal API key; none is set in DATA_GOV_IN_API_KEY",
+    "manual_instructions": "1) Register at https://www.data.gov.in and create an API key. 2) Search the catalogue for 'hospital' (for example the hospital directory published by the Ministry of Health) and note the dataset's resource id. 3) set DATA_GOV_IN_API_KEY, then run: python scripts/collect_hospital_data.py --source datagov --resource <id>. Alternatively download the CSV from the dataset page into dataset/raw/hospitals/datagov/ by hand and note its licence (most are under the Government Open Data License - India)."
+  }
+}

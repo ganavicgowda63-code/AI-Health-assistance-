@@ -1,0 +1,207 @@
+{
+ "success": true,
+ "response": "I understood that you mentioned: headache, fever (since yesterday). I cannot tell what is causing symptoms, but here is general information from trusted sources about them.\n\nHeadaches can be signals of serious disorders, like sudden, severe headaches or headaches after a blow to the head. [1] [2] Fever is a body temperature higher than normal, often due to infections, and can be caused by medicines, heat illness, cancers, or autoimmune diseases. [4] [5]\n\nSources:\n[1] Headache, National Institute of Neurological Disorders and Stroke (no date recorded): http://www.ninds.nih.gov/disorders/headache/headache.htm\n[2] Headache, MedlinePlus (published 1999-01-27): https://medlineplus.gov/headache.html\n[4] Fever, MedlinePlus Health Topics (no date recorded): https://www.nlm.nih.gov/medlineplus/fever.html\n[5] Fever, MedlinePlus (published 2000-01-05): https://medlineplus.gov/fever.html\n\nPlease see a doctor or pharmacist if symptoms are severe, getting worse, last longer than expected, or worry you. If you develop trouble breathing, chest pain or pressure, sudden weakness, confusion, loss of consciousness or severe bleeding, get emergency help immediately.",
+ "status": "answered",
+ "intent": "symptom_report",
+ "understood": {
+  "symptoms": [
+   {
+    "name": "headache",
+    "status": "affirmed",
+    "negated": false,
+    "uncertain": false,
+    "subject": "self"
+   },
+   {
+    "name": "fever",
+    "status": "affirmed",
+    "negated": false,
+    "uncertain": false,
+    "subject": "self"
+   }
+  ],
+  "duration": [
+   "since yesterday"
+  ],
+  "severity": [],
+  "body_parts": [
+   "head"
+  ],
+  "negated_symptoms": [],
+  "symptom_status": "affirmed"
+ },
+ "emergency_detected": false,
+ "risk_level": "no_rule_matched",
+ "requires_urgent_attention": false,
+ "requires_clarification": false,
+ "clarification_question": null,
+ "answered": true,
+ "sources": [
+  {
+   "n": 1,
+   "title": "Headache",
+   "organization": "National Institute of Neurological Disorders and Stroke",
+   "url": "http://www.ninds.nih.gov/disorders/headache/headache.htm",
+   "publication_date": null,
+   "last_updated": null,
+   "collected_date": "2026-11-18",
+   "date_note": "MedQuAD is a snapshot of NIH web pages (the MedQuAD paper is dated 2019). No date is recorded for this answer, and the page may have changed since. Do not read it as current guidance.",
+   "currency_note": "no publication or update date recorded; collected 2026-11-18; MedQuAD is a snapshot of NIH web pages (the MedQuAD paper is dated 2019). No date is recorded for this answer, and the page may have changed since. Do not read it as current guidance.",
+   "license": "CC BY 4.0 (MedQuAD); text written by the NIH source named in source_institution",
+   "document_id": "medquad-045313",
+   "chunk_ids": [
+    "medquad-045313::000"
+   ],
+   "heading": "Outlook",
+   "doc_type": "medquad_answer_section",
+   "cited_text": "These include: sudden, severe headache or sudden headache associated with a stiff neck; headaches associated with fever, convulsions, or accompanied by confusion or loss of consciousness; headaches following a blow to the head, or associated with pain in the eye or ear; persistent headache in a person who was previously headache free; and recurring headache in children.",
+   "similarity": 0.7785,
+   "region": "United States"
+  },
+  {
+   "n": 2,
+   "title": "Headache",
+   "organization": "MedlinePlus",
+   "url": "https://medlineplus.gov/headache.html",
+   "publication_date": "1999-01-27",
+   "last_updated": null,
+   "collected_date": "2026-11-18",
+   "date_note": null,
+   "currency_note": "published 1999-01-27; collected 2026-11-18; over 5 years old: check whether guidance has changed",
+   "license": "Public domain (US federal government work); see https://medlineplus.gov/about/using/usingcontent/",
+   "document_id": "medlineplus-273",
+   "chunk_ids": [
+    "medlineplus-273::001"
+   ],
+   "heading": null,
+   "doc_type": "medlineplus_health_topic",
+   "cited_text": "Let your health care provider know if you have sudden, severe headaches.",
+   "similarity": 0.778,
+   "region": "United States"
+  },
+  {
+   "n": 4,
+   "title": "Fever",
+   "organization": "MedlinePlus Health Topics",
+   "url": "https://www.nlm.nih.gov/medlineplus/fever.html",
+   "publication_date": null,
+   "last_updated": null,
+   "collected_date": "2026-11-18",
+   "date_note": "MedQuAD is a snapshot of NIH web pages (the MedQuAD paper is dated 2019). No date is recorded for this answer, and the page may have changed since. Do not read it as current guidance.",
+   "currency_note": "no publication or update date recorded; collected 2026-11-18; MedQuAD is a snapshot of NIH web pages (the MedQuAD paper is dated 2019). No date is recorded for this answer, and the page may have changed since. Do not read it as current guidance.",
+   "license": "CC BY 4.0 (MedQuAD); text written by the NIH source named in source_institution",
+   "document_id": "medquad-042940",
+   "chunk_ids": [
+    "medquad-042940::000"
+   ],
+   "heading": "Information",
+   "doc_type": "medquad_answer_section",
+   "cited_text": "There can be many other causes, including - Medicines - Heat exhaustion - Cancers - Autoimmune diseases Treatment depends on the cause of your fever.",
+   "similarity": 0.7549,
+   "region": "United States"
+  },
+  {
+   "n": 5,
+   "title": "Fever",
+   "organization": "MedlinePlus",
+   "url": "https://medlineplus.gov/fever.html",
+   "publication_date": "2000-01-05",
+   "last_updated": null,
+   "collected_date": "2026-11-18",
+   "date_note": null,
+   "currency_note": "published 2000-01-05; collected 2026-11-18; over 5 years old: check whether guidance has changed",
+   "license": "Public domain (US federal government work); see https://medlineplus.gov/about/using/usingcontent/",
+   "document_id": "medlineplus-511",
+   "chunk_ids": [
+    "medlineplus-511::001"
+   ],
+   "heading": null,
+   "doc_type": "medlineplus_health_topic",
+   "cited_text": "Fever also activates your body's immune system.",
+   "similarity": 0.7537,
+   "region": "United States"
+  }
+ ],
+ "retrieval_status": "success",
+ "ml_classification": {
+  "status": "abstained",
+  "used": true,
+  "category": null,
+  "abstained": true,
+  "reason": "low_confidence",
+  "experimental": true
+ },
+ "warnings": [
+  {
+   "code": "source_region",
+   "message": "Guidance from United States sources may describe services, medicines and practices that differ where you live."
+  }
+ ],
+ "emergency_check": {
+  "risk_level": "no_rule_matched",
+  "emergency_detected": false,
+  "requires_urgent_attention": false,
+  "action": "no_emergency_rule_matched",
+  "message": "No warning sign from this tool's small rule list was found in your message. This is not a check of your health: the tool looks for a few phrases only and can miss emergencies. If you or someone near you seems seriously unwell, get emergency help. Call 112 (national emergency number) or 108 (ambulance, where the service runs in your state).",
+  "matched_rule_ids": [],
+  "clarification_question": null,
+  "emergency_contacts": [
+   {
+    "number": "112",
+    "label": "National emergency number (police, fire, health and other helplines)",
+    "short_label": "national emergency number",
+    "verified_on": "2026-11-19",
+    "verification_status": "verified_official_source",
+    "official_source_urls": [
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=188727&reg=3&lang=2",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1594669&reg=3&lang=2"
+    ],
+    "caveat": "Coverage and the exact services behind 112 differ by state and have changed since these 2019 releases. Confirm current availability for your state before relying on it."
+   },
+   {
+    "number": "108",
+    "label": "Ambulance service (state-run in many states)",
+    "short_label": "ambulance, where the service runs in your state",
+    "verified_on": "2026-11-19",
+    "verification_status": "verified_official_source",
+    "official_source_urls": [
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=176243&reg=48&lang=2",
+     "https://dial112.mppolice.gov.in/about.php"
+    ],
+    "caveat": "108 is an ambulance number that exists in many states but not all, and the operator differs by state. If 108 does not connect where you are, use 112."
+   }
+  ],
+  "verification_status": "prototype_rule",
+  "prototype_notice": "Educational prototype using simple word-matching rules. It is not clinically validated, cannot diagnose, and can miss emergencies. If you think someone may be in danger, do not wait for this tool: get emergency help.",
+  "performed_by": "phase3_rule_engine",
+  "applied_to": "original_message"
+ },
+ "safety_notice": "This reply is not a check of your health. The emergency check looks for a small list of warning phrases only and can miss emergencies: if you or someone near you seems seriously unwell, get emergency help.",
+ "disclaimer": "This is general educational information, not a diagnosis, treatment plan or substitute for a doctor. It comes from the sources shown (if any) and may be out of date or may not apply to you. If you feel very unwell or symptoms get worse, seek medical care; in an emergency call your local emergency number.",
+ "degraded": false,
+ "next_step": null,
+ "components": {
+  "emergency": "used",
+  "nlp": "used",
+  "ml": "abstained",
+  "rag": "answered",
+  "llm": "used"
+ },
+ "notes": [],
+ "session_id": "s_5b36bfcb365d46548e6c939e",
+ "turn": 1,
+ "retrieval": {
+  "top_similarity": 0.7785,
+  "min_similarity": 0.75,
+  "returned": 5,
+  "reason": null,
+  "chunk_ids": [
+   "medquad-045313::000",
+   "medlineplus-273::001",
+   "medquad-045311::001",
+   "medquad-042940::000",
+   "medlineplus-511::001"
+  ]
+ },
+ "elapsed_ms": 38360
+}

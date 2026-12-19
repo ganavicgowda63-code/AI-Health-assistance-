@@ -1,0 +1,37 @@
+{
+ "success": false,
+ "response": "Please type a message.",
+ "status": "rejected",
+ "intent": null,
+ "understood": null,
+ "emergency_detected": false,
+ "risk_level": "unchecked",
+ "requires_urgent_attention": false,
+ "requires_clarification": false,
+ "clarification_question": null,
+ "answered": false,
+ "sources": [],
+ "retrieval_status": "not_run",
+ "ml_classification": null,
+ "warnings": [],
+ "emergency_check": null,
+ "safety_notice": null,
+ "disclaimer": "This is general educational information, not a diagnosis, treatment plan or substitute for a doctor. It comes from the sources shown (if any) and may be out of date or may not apply to you. If you feel very unwell or symptoms get worse, seek medical care; in an emergency call your local emergency number.",
+ "degraded": false,
+ "next_step": null,
+ "components": {
+  "emergency": "skipped",
+  "nlp": "not_run",
+  "ml": "not_run",
+  "rag": "not_run",
+  "llm": "not_run"
+ },
+ "notes": [],
+ "session_id": "s_2ae0b51ab3794f0fae1a7bdf",
+ "turn": 0,
+ "error": {
+  "code": "empty_message",
+  "message": "Please type a message."
+ },
+ "elapsed_ms": 0
+}

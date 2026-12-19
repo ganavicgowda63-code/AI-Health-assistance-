@@ -1,0 +1,1301 @@
+{
+  "about": "Emergency warning-sign information copied word for word from NHS, MedlinePlus and CDC pages, for the later rule-based emergency detector.",
+  "disclaimer": "NOT clinically validated. No warning sign or rule here was invented by this project; topic_tags are keyword labels on the copied text. Emergency numbers inside the text belong to the source's country (NHS: UK 999/111; MedlinePlus and CDC: US 911). Use only with a medical disclaimer.",
+  "date_accessed": "2026-11-18",
+  "record_count": 39,
+  "coverage_by_topic": {
+    "cardiac": {
+      "records": 9,
+      "with_action_text": 9,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "stroke": {
+      "records": 12,
+      "with_action_text": 12,
+      "sources": [
+        "CDC",
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "breathing": {
+      "records": 15,
+      "with_action_text": 15,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "unconsciousness": {
+      "records": 9,
+      "with_action_text": 9,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "severe_bleeding": {
+      "records": 3,
+      "with_action_text": 3,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "seizure": {
+      "records": 6,
+      "with_action_text": 6,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "allergy": {
+      "records": 2,
+      "with_action_text": 2,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "poisoning": {
+      "records": 5,
+      "with_action_text": 5,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "burns": {
+      "records": 2,
+      "with_action_text": 2,
+      "sources": [
+        "NHS"
+      ]
+    },
+    "head_injury": {
+      "records": 1,
+      "with_action_text": 1,
+      "sources": [
+        "NHS"
+      ]
+    },
+    "sepsis_meningitis": {
+      "records": 5,
+      "with_action_text": 5,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "diabetic": {
+      "records": 1,
+      "with_action_text": 1,
+      "sources": [
+        "NHS"
+      ]
+    },
+    "heat": {
+      "records": 1,
+      "with_action_text": 1,
+      "sources": [
+        "NHS"
+      ]
+    },
+    "mental_health_crisis": {
+      "records": 1,
+      "with_action_text": 1,
+      "sources": [
+        "MedlinePlus"
+      ]
+    },
+    "pregnancy": {
+      "records": 0,
+      "with_action_text": 0,
+      "sources": []
+    }
+  },
+  "records": [
+    {
+      "id": "nhs-conditions-heart-attack-1",
+      "source": "NHS",
+      "source_title": "Heart attack",
+      "source_url": "https://www.nhs.uk/conditions/heart-attack/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2026-03-31T13:16:00+00:00",
+        "next_review_due": "2029-03-31T13:16:00+00:00",
+        "date_updated": "2026-11-18T11:35:42+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 if:",
+      "warning_signs": [
+        "you have chest pain that feels tight or like squeezing on your chest",
+        "you have chest pain that's spreading to your arms, neck or jaw",
+        "you're having severe difficulty breathing – you're gasping, choking or not able to get words out",
+        "your lips or skin are pale, blue or grey – on brown or black skin this may be easier to see on the palms of the hands",
+        "someone has passed out and is not responding normally"
+      ],
+      "safety_guidance": [
+        "Do not drive yourself to A&E.",
+        "The person you speak to at 999 will give you advice about what to do."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "cardiac",
+        "breathing",
+        "unconsciousness"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-heart-attack.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-symptoms-chest-pain-1",
+      "source": "NHS",
+      "source_title": "Chest pain",
+      "source_url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2023-08-08T00:00:00+00:00",
+        "next_review_due": "2026-08-08T00:00:00+00:00",
+        "date_updated": "2026-06-25T15:06:02+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 if:",
+      "warning_signs": [
+        "you get sudden pain or discomfort in your chest that does not go away – the pain can feel like squeezing or pressure inside your chest, burning or indigestion",
+        "you get pain that spreads to your left or right arm, or your neck, jaw, stomach or back",
+        "you have chest pain and you feel sweaty, sick, light headed or short of breath"
+      ],
+      "safety_guidance": [],
+      "emergency_statements": [],
+      "topic_tags": [
+        "cardiac",
+        "breathing",
+        "burns"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-symptoms-chest-pain.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-symptoms-shortness-of-breath-1",
+      "source": "NHS",
+      "source_title": "Shortness of breath",
+      "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2024-01-30T01:00:00+00:00",
+        "next_review_due": "2027-01-30T01:00:00+00:00",
+        "date_updated": "2026-11-09T08:35:33+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E immediately if:",
+      "warning_signs": [
+        "you have severe difficulty breathing – you’re gasping, choking or not able to get words out",
+        "your chest feels tight or heavy",
+        "you have pain that spreads to your arms, back, neck and jaw",
+        "your lips or skin are turning very pale, blue or grey – on brown or black skin, this may be easier to see on the palms of the hands",
+        "you feel suddenly confused"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.",
+        "Bring any medicines you take with you."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "cardiac",
+        "breathing"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-symptoms-shortness-of-breath.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-symptoms-shortness-of-breath-2",
+      "source": "NHS",
+      "source_title": "Shortness of breath",
+      "source_url": "https://www.nhs.uk/symptoms/shortness-of-breath/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2024-01-30T01:00:00+00:00",
+        "next_review_due": "2027-01-30T01:00:00+00:00",
+        "date_updated": "2026-11-09T08:35:33+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E immediately if your child:",
+      "warning_signs": [
+        "has difficulty breathing – they may make grunting noises or suck their stomach in under their ribcage",
+        "has lips or skin that are turning very pale, blue or grey – on brown or black skin, this may be easier to see on the palms of the hands",
+        "is suddenly confused (agitated, behaving oddly or crying constantly)",
+        "is limp, floppy or not responding like they normally do - their head may fall to the side, backwards or forwards, or they may find it difficult to lift their head or focus on your face"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.",
+        "Bring any medicines you take with you."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "breathing",
+        "unconsciousness"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-symptoms-shortness-of-breath.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-stroke-symptoms-1",
+      "source": "NHS",
+      "source_title": "Symptoms of a stroke",
+      "source_url": "https://www.nhs.uk/conditions/stroke/symptoms/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2024-09-12T10:14:00+00:00",
+        "next_review_due": "2027-09-12T10:14:00+00:00",
+        "date_updated": "2024-11-21T09:12:04+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 now if:",
+      "warning_signs": [
+        "you think you're having, or have had a stroke",
+        "you've had signs of a stroke within the last 24 hours even if they've now stopped"
+      ],
+      "safety_guidance": [
+        "Do not drive yourself to A&E.",
+        "The person you speak to at 999 will give you advice about what to do."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "stroke"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-stroke-symptoms.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-anaphylaxis-1",
+      "source": "NHS",
+      "source_title": "Anaphylaxis",
+      "source_url": "https://www.nhs.uk/conditions/anaphylaxis/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2023-06-21T02:00:00+00:00",
+        "next_review_due": "2026-06-21T02:00:00+00:00",
+        "date_updated": "2026-05-06T20:52:16+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 if:",
+      "warning_signs": [
+        "your lips, mouth, throat or tongue suddenly become swollen",
+        "you're breathing very fast or struggling to breathe (you may become very wheezy or feel like you're choking or gasping for air)",
+        "your throat feels tight or you're struggling to swallow",
+        "your skin, tongue or lips turn blue, grey or pale (if you have black or brown skin, this may be easier to see on the palms of your hands or soles of your feet)",
+        "you suddenly become very confused, drowsy or dizzy",
+        "someone faints and cannot be woken up",
+        "a child is limp, floppy or not responding like they normally do (their head may fall to the side, backwards or forwards, or they may find it difficult to lift their head or focus on your face)"
+      ],
+      "safety_guidance": [],
+      "emergency_statements": [],
+      "topic_tags": [
+        "stroke",
+        "breathing",
+        "unconsciousness",
+        "allergy"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-anaphylaxis.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-sepsis-1",
+      "source": "NHS",
+      "source_title": "Sepsis",
+      "source_url": "https://www.nhs.uk/conditions/sepsis/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2026-05-14T00:00:00+00:00",
+        "next_review_due": "2029-05-14T00:00:00+00:00",
+        "date_updated": "2026-07-06T15:27:11+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E if:",
+      "warning_signs": [
+        "is breathing very fast or having difficulty breathing – they may make grunting noises or their tummy may be sucking under their ribcage when they breathe",
+        "has blue, grey, pale or blotchy skin, lips or tongue – on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet",
+        "has a rash that does not fade when you press it",
+        "has a very high temperature – 38C or more in babies under 3 months old, or 39C or more in babies 3 to 6 months old",
+        "has a very low temperature – less than 36C, or feels cold to the touch or is shivery",
+        "has a weak, high-pitched or continuous cry",
+        "is not responding like they normally do, is not feeding, is difficult to wake or is more sleepy than usual",
+        "has not had a pee for the last 12 hours",
+        "has symptoms you're worried might be sepsis",
+        "is breathing very fast",
+        "is confused, has slurred speech, or is not making sense",
+        "has blue, pale or blotchy skin – on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet",
+        "has a very high or very low temperature, feels hot or cold to the touch, or is shivery",
+        "has a rash that does not fade when you press it",
+        "has symptoms you're worried might be sepsis"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.",
+        "Bring any medicines you take with you."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "stroke",
+        "breathing",
+        "unconsciousness",
+        "sepsis_meningitis"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-sepsis.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-meningitis-1",
+      "source": "NHS",
+      "source_title": "Meningitis",
+      "source_url": "https://www.nhs.uk/conditions/meningitis/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2026-06-12T10:00:00+00:00",
+        "next_review_due": "2029-06-12T10:00:00+00:00",
+        "date_updated": "2026-08-27T08:02:00+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E if:",
+      "warning_signs": [
+        "has a very high or very low temperature, feels hot or cold to the touch, or is shivery",
+        "has a very painful headache",
+        "is confused, has slurred speech, or is not making sense",
+        "has a stiff neck and cannot look at bright lights",
+        "has a rash that does not fade when you press it",
+        "has a seizure (fit) for the first time",
+        "has symptoms you're worried might be meningitis",
+        "has a very high temperature – 38C or more in babies under 3 months old, or 39C or more in babies 3 to 6 months old",
+        "has a very low temperature – less than 36C, or feels cold to the touch or is shivery",
+        "has a weak, high-pitched or continuous cry",
+        "has a rash that does not fade when you press it",
+        "is not responding like they normally do, is not feeding, or is floppy, difficult to wake or more sleepy than usual",
+        "has symptoms you're worried might be meningitis"
+      ],
+      "safety_guidance": [
+        "Do not drive yourself to A&E.",
+        "The person you speak to at 999 will give you advice about what to do."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "stroke",
+        "unconsciousness",
+        "seizure",
+        "sepsis_meningitis"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-meningitis.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-poisoning-1",
+      "source": "NHS",
+      "source_title": "Poisoning",
+      "source_url": "https://www.nhs.uk/conditions/poisoning/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2025-06-12T00:00:00+00:00",
+        "next_review_due": "2028-06-12T00:00:00+00:00",
+        "date_updated": "2026-08-07T12:42:05+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E if:",
+      "warning_signs": [
+        "you think you, a child, or someone else may have swallowed, touched or breathed in something harmful",
+        "someone has lost consciousness",
+        "someone has stopped breathing",
+        "you or someone else has severe difficulty breathing - you're unable to get words out, or you're choking or gasping",
+        "you or someone else has a seizure (fit)"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.",
+        "Bring any medicines you take with you."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "breathing",
+        "seizure",
+        "poisoning"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-poisoning.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-head-injury-and-concussion-1",
+      "source": "NHS",
+      "source_title": "Head injury and concussion",
+      "source_url": "https://www.nhs.uk/conditions/head-injury-and-concussion/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2025-05-29T00:00:00+00:00",
+        "next_review_due": "2028-05-29T01:00:00+00:00",
+        "date_updated": "2026-06-01T11:52:26+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 if:",
+      "warning_signs": [
+        "has been knocked out and has not woken up",
+        "cannot stay awake or keep their eyes open",
+        "has a fit (seizure)",
+        "has fallen from a height of more than 1 metre or 5 stairs",
+        "has problems with their vision or hearing",
+        "has a black eye, but did not hit their eye",
+        "has clear fluid coming from their ears or nose",
+        "is bleeding from their ears or has bruising behind their ears",
+        "has new numbness or weakness in any part of their body",
+        "has problems with walking, balance, understanding, speaking or writing",
+        "hit their head at high speed, such as in a road accident",
+        "has a head wound with something inside it or has a dent in their head",
+        "has a bruise, swelling or large cut on their head and they are under 1 year old",
+        "their behaviour has changed, like being more irritable or distracted, or losing interest in things around them"
+      ],
+      "safety_guidance": [
+        "If you’re told to go to A&E, do not drive yourself there if you have hit your head.",
+        "The person you speak to will give you advice about what to do."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "stroke",
+        "severe_bleeding",
+        "seizure",
+        "head_injury"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-head-injury-and-concussion.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-burns-and-scalds-1",
+      "source": "NHS",
+      "source_title": "Burns and scalds",
+      "source_url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2026-03-31T00:00:00+00:00",
+        "next_review_due": "2029-03-31T00:00:00+00:00",
+        "date_updated": "2026-08-27T15:31:09+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E if:",
+      "warning_signs": [
+        "is very large or deep",
+        "is on your face, genitals or bottom",
+        "has been caused by an acid or chemical, or by electricity"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.",
+        "Bring any medicines you take with you."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "burns"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-burns-and-scalds.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-epilepsy-1",
+      "source": "NHS",
+      "source_title": "Epilepsy",
+      "source_url": "https://www.nhs.uk/conditions/epilepsy/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2025-03-06T01:00:00+00:00",
+        "next_review_due": "2028-03-06T01:00:00+00:00",
+        "date_updated": "2026-07-03T08:03:24+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 if:",
+      "warning_signs": [
+        "it's the first time it's happened",
+        "it lasts longer than is usual for them, or longer than 5 minutes if you do not know how long their seizures usually last",
+        "they do not recover as usual afterwards, or they have another seizure without recovering between seizures",
+        "they've now had 3 or more seizures in 24 hours"
+      ],
+      "safety_guidance": [
+        "People with epilepsy do not always need to go to hospital when they have a seizure.",
+        "They usually have a care plan that says what to do, such as giving emergency medicine and when to call 999. If you know what to do and have been trained then you can follow their care plan."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "seizure"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-epilepsy.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-low-blood-sugar-hypoglycaemia-1",
+      "source": "NHS",
+      "source_title": "Low blood sugar (hypoglycaemia)",
+      "source_url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2023-08-03T00:00:00+00:00",
+        "next_review_due": "2026-08-03T00:00:00+00:00",
+        "date_updated": "2026-08-12T16:02:13+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 if:",
+      "warning_signs": [
+        "a glucagon injection is not available or you do not know how to use it",
+        "you've given a glucagon injection and they have not recovered within 10 minutes",
+        "they've been drinking alcohol"
+      ],
+      "safety_guidance": [],
+      "emergency_statements": [],
+      "topic_tags": [
+        "diabetic"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-low-blood-sugar-hypoglycaemia.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-asthma-1",
+      "source": "NHS",
+      "source_title": "Asthma",
+      "source_url": "https://www.nhs.uk/conditions/asthma/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2025-04-06T23:00:00+00:00",
+        "next_review_due": "2028-04-06T23:00:00+00:00",
+        "date_updated": "2025-04-10T16:00:15+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 if:",
+      "warning_signs": [
+        "start to feel worse at any time",
+        "do not feel better after taking the maximum dose using an asthma reliever inhaler",
+        "do not have an asthma inhaler"
+      ],
+      "safety_guidance": [
+        "Do not drive yourself to A&E.",
+        "The person you speak to at 999 will give you advice about what to do."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-asthma.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-carbon-monoxide-poisoning-1",
+      "source": "NHS",
+      "source_title": "Carbon monoxide poisoning",
+      "source_url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2025-12-16T15:00:00+00:00",
+        "next_review_due": "2028-12-16T15:00:00+00:00",
+        "date_updated": "2025-12-22T15:53:37+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E if:",
+      "warning_signs": [
+        "are finding it hard to breathe",
+        "have suddenly become confused",
+        "have lost consciousness",
+        "are feeling weak",
+        "have chest or muscle pain"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "cardiac",
+        "breathing",
+        "poisoning"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-carbon-monoxide-poisoning.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-heat-exhaustion-heatstroke-1",
+      "source": "NHS",
+      "source_title": "Heat exhaustion and heatstroke",
+      "source_url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2026-05-27T23:00:00+00:00",
+        "next_review_due": "2029-05-27T23:00:00+00:00",
+        "date_updated": "2026-08-07T12:37:10+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 now if:",
+      "warning_signs": [
+        "still being unwell after 30 minutes of resting in a cool place, being cooled and drinking fluids",
+        "a very high temperature",
+        "hot skin that's not sweating and might look red (this can be harder to see on brown or black skin)",
+        "a fast heartbeat",
+        "fast breathing or shortness of breath",
+        "confusion and lack of coordination",
+        "a seizure or fit",
+        "loss of consciousness"
+      ],
+      "safety_guidance": [
+        "Do not drive yourself to A&E.",
+        "The person you speak to at 999 will give you advice about what to do."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "cardiac",
+        "stroke",
+        "breathing",
+        "unconsciousness",
+        "seizure",
+        "heat"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-heat-exhaustion-heatstroke.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-nosebleed-1",
+      "source": "NHS",
+      "source_title": "Nosebleed",
+      "source_url": "https://www.nhs.uk/conditions/nosebleed/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2023-12-05T00:00:00+00:00",
+        "next_review_due": "2026-12-05T00:00:00+00:00",
+        "date_updated": "2026-03-05T17:13:43+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Go to A&E if:",
+      "warning_signs": [
+        "your nosebleed lasts longer than 10 to 15 minutes",
+        "the bleeding seems excessive",
+        "you're swallowing a large amount of blood that makes you vomit",
+        "the bleeding started after a blow to your head",
+        "you're feeling weak or dizzy",
+        "you're having difficulty breathing"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.",
+        "Bring any medicines you take with you."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "breathing",
+        "severe_bleeding"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-nosebleed.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-pulmonary-embolism-1",
+      "source": "NHS",
+      "source_title": "Pulmonary embolism",
+      "source_url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2026-10-15T00:00:00+00:00",
+        "next_review_due": "2029-10-15T00:00:00+00:00",
+        "date_updated": "2026-10-20T15:29:52+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E if:",
+      "warning_signs": [
+        "you have difficulty breathing which comes on suddenly",
+        "you feel pain in your chest or upper back",
+        "your heart is beating very fast",
+        "someone has passed out"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.",
+        "Bring any medicines you take with you."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "cardiac",
+        "stroke",
+        "breathing",
+        "unconsciousness"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-pulmonary-embolism.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-appendicitis-1",
+      "source": "NHS",
+      "source_title": "Appendicitis",
+      "source_url": "https://www.nhs.uk/conditions/appendicitis/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2024-08-08T23:00:00+00:00",
+        "next_review_due": "2027-08-08T23:00:00+00:00",
+        "date_updated": "2026-09-29T13:20:27+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E if:",
+      "warning_signs": [
+        "severe pain in your abdomen (tummy)",
+        "confusion, blotchy or paler than usual skin (on brown or black skin this may be easier to see on the palms of the hands or soles of the feet) or difficulty breathing – these could be signs of sepsis"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.",
+        "Bring any medicines you take with you."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "breathing",
+        "sepsis_meningitis"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-appendicitis.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "nhs-conditions-dehydration-1",
+      "source": "NHS",
+      "source_title": "Dehydration",
+      "source_url": "https://www.nhs.uk/conditions/dehydration/",
+      "license": "Open Government Licence v3.0 (NHS website content); https://www.nhs.uk/our-policies/terms-and-conditions/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_reviewed": "2026-05-01T00:00:00+00:00",
+        "next_review_due": "2029-05-01T00:00:00+00:00",
+        "date_updated": "2026-05-27T09:02:00+00:00"
+      },
+      "extraction": "html emergency card (nhsuk-card--care--emergency), verbatim",
+      "action_heading": "Call 999 or go to A&E if:",
+      "warning_signs": [
+        "blue, grey, pale or blotchy skin, lips or tongue – on brown or black skin, this may be easier to see on the palms of the hands or soles of the feet",
+        "skin that feels cold",
+        "difficulty breathing, or is taking lots of quick breaths",
+        "are confused",
+        "are sleepier than normal or difficult to wake"
+      ],
+      "safety_guidance": [
+        "Do not drive to A&E. Ask someone to drive you or call 999 and ask for an ambulance.",
+        "Bring any medicines you take with you."
+      ],
+      "emergency_statements": [],
+      "topic_tags": [
+        "breathing"
+      ],
+      "raw_text_file": "dataset/raw/emergency/nhs-conditions-dehydration.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-heart-attack",
+      "source": "MedlinePlus",
+      "source_title": "Heart Attack",
+      "source_url": "https://medlineplus.gov/heartattack.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "10/22/1998",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "That's why it's important to know the symptoms of a heart attack and call 911 if you or someone else is having them.",
+        "If you are having symptoms of a heart attack, you should call 911, even if you are not sure it is a heart attack.",
+        "Emergency medical services can start treatment as soon as they arrive, and calling 911 gets you care faster."
+      ],
+      "topic_tags": [
+        "cardiac",
+        "stroke"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-heart-attack.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-sudden-cardiac-arrest",
+      "source": "MedlinePlus",
+      "source_title": "Sudden Cardiac Arrest",
+      "source_url": "https://medlineplus.gov/suddencardiacarrest.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "12/08/2005",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "SCA happens without warning and requires emergency treatment.",
+        "SCA is an emergency.",
+        "A person having SCA needs to be treated with a defibrillator right away.",
+        "CPR should be started right away and continued until a defibrillator is ready to use.",
+        "Most police officers, emergency medical technicians, and other first responders are trained and equipped to use a defibrillator.",
+        "Call 9-1-1 right away if someone has signs or symptoms of SCA.",
+        "The sooner you call for help, the sooner lifesaving treatment can begin."
+      ],
+      "topic_tags": [
+        "cardiac"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-sudden-cardiac-arrest.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-stroke",
+      "source": "MedlinePlus",
+      "source_title": "Stroke",
+      "source_url": "https://medlineplus.gov/stroke.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "10/22/1998",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "If you think that you or someone else is having a stroke, call 911 right away.",
+        "- Time to call 911.",
+        "If you think that you or someone else is having a stroke, call 911 right away."
+      ],
+      "topic_tags": [
+        "stroke"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-stroke.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-ischemic-stroke",
+      "source": "MedlinePlus",
+      "source_title": "Ischemic Stroke",
+      "source_url": "https://medlineplus.gov/ischemicstroke.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "08/19/2015",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [
+        "Sudden numbness or weakness of the face, arm or leg (especially on one side of the body)",
+        "Sudden confusion, trouble speaking or understanding speech",
+        "Sudden trouble seeing in one or both eyes",
+        "Sudden trouble walking, dizziness, loss of balance or coordination",
+        "Sudden severe headache with no known cause"
+      ],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "- Time to call 911."
+      ],
+      "topic_tags": [
+        "stroke"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-ischemic-stroke.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-hemorrhagic-stroke",
+      "source": "MedlinePlus",
+      "source_title": "Hemorrhagic Stroke",
+      "source_url": "https://medlineplus.gov/hemorrhagicstroke.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "08/19/2015",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "- Time to call 911."
+      ],
+      "topic_tags": [
+        "stroke"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-hemorrhagic-stroke.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-bleeding",
+      "source": "MedlinePlus",
+      "source_title": "Bleeding",
+      "source_url": "https://medlineplus.gov/bleeding.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "07/17/2012",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "Severe bleeding may require first aid or a trip to the emergency room."
+      ],
+      "topic_tags": [
+        "severe_bleeding"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-bleeding.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-seizures",
+      "source": "MedlinePlus",
+      "source_title": "Seizures",
+      "source_url": "https://medlineplus.gov/seizures.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "08/26/1999",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "it is a medical emergency if seizures last longer than 5 minutes or if a person has many"
+      ],
+      "topic_tags": [
+        "seizure"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-seizures.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-shock",
+      "source": "MedlinePlus",
+      "source_title": "Shock",
+      "source_url": "https://medlineplus.gov/shock.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "11/23/2010",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [
+        "Confusion or lack of alertness",
+        "Loss of consciousness",
+        "Sudden and ongoing rapid heartbeat",
+        "Sweating",
+        "Pale skin",
+        "A weak pulse",
+        "Rapid breathing",
+        "Decreased or no urine output",
+        "Cool hands and feet"
+      ],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "Shock is a life-threatening medical emergency and it is important to get help right away."
+      ],
+      "topic_tags": [
+        "cardiac",
+        "breathing",
+        "unconsciousness"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-shock.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-poisoning",
+      "source": "MedlinePlus",
+      "source_title": "Poisoning",
+      "source_url": "https://medlineplus.gov/poisoning.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "01/10/2000",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "If you suspect someone has been poisoned, call your local poison control center at 1-800-222-1222 right away."
+      ],
+      "topic_tags": [
+        "poisoning"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-poisoning.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-anaphylaxis",
+      "source": "MedlinePlus",
+      "source_title": "Anaphylaxis",
+      "source_url": "https://medlineplus.gov/anaphylaxis.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "07/06/2015",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "If someone is having a serious allergic reaction, call 911.",
+        "If an auto-injector is available, give the person the injection right away."
+      ],
+      "topic_tags": [
+        "allergy"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-anaphylaxis.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-head-injuries",
+      "source": "MedlinePlus",
+      "source_title": "Head Injuries",
+      "source_url": "https://medlineplus.gov/headinjuries.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "08/01/2011",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "Get help immediately if the injured person has:"
+      ],
+      "topic_tags": [],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-head-injuries.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-heat-illness",
+      "source": "MedlinePlus",
+      "source_title": "Heat Illness",
+      "source_url": "https://medlineplus.gov/heatillness.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "06/15/1999",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "If you see any of these signs, get medical help right away."
+      ],
+      "topic_tags": [],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-heat-illness.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-meningitis",
+      "source": "MedlinePlus",
+      "source_title": "Meningitis",
+      "source_url": "https://medlineplus.gov/meningitis.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "07/01/1999",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "You should get medical care right away if you have:"
+      ],
+      "topic_tags": [
+        "sepsis_meningitis"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-meningitis.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-sepsis",
+      "source": "MedlinePlus",
+      "source_title": "Sepsis",
+      "source_url": "https://medlineplus.gov/sepsis.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "06/03/2003",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "Sepsis is a life-threatening medical emergency.",
+        "It's important to get medical care right away if you think you might have sepsis or if your infection is not getting better or is getting worse.",
+        "It is very important to get treatment right away."
+      ],
+      "topic_tags": [
+        "sepsis_meningitis"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-sepsis.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-suicide",
+      "source": "MedlinePlus",
+      "source_title": "Suicide",
+      "source_url": "https://medlineplus.gov/suicide.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "06/10/1999",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "If you or someone you know has the warning signs for suicide, get help right away, especially if there is a change in behavior.",
+        "If it is an emergency, dial 911."
+      ],
+      "topic_tags": [
+        "mental_health_crisis"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-suicide.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-opioid-overdose",
+      "source": "MedlinePlus",
+      "source_title": "Opioid Overdose",
+      "source_url": "https://medlineplus.gov/opioidoverdose.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "08/27/2018",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "- Call 911 immediately.",
+        "- Stay with the person until emergency workers arrive."
+      ],
+      "topic_tags": [
+        "poisoning"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-opioid-overdose.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-first-aid",
+      "source": "MedlinePlus",
+      "source_title": "First Aid",
+      "source_url": "https://medlineplus.gov/firstaid.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "06/28/1999",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "First aid is the care you give right away for an injury or sudden illness before medical help arrives.",
+        "Knowing basic first aid, and when to call 911, can help you stay calm and act quickly.",
+        "When is 911 needed?",
+        "Call 911 right away for life-threatening emergencies, such as when someone collapses, can't breathe, or is unresponsive.",
+        "Consider taking a CPR or first aid class to build hands-on skills you can use in an emergency.",
+        "If someone swallows something dangerous, call Poison Control at 1-800-222-1222.",
+        "They can often help you figure out what to do, including whether you need to call 911 or go to the emergency room.",
+        "You can create your own first aid kit that includes personal items such as emergency phone numbers or medicines."
+      ],
+      "topic_tags": [
+        "breathing",
+        "unconsciousness",
+        "poisoning"
+      ],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-first-aid.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "medlineplus-emergency-medical-services",
+      "source": "MedlinePlus",
+      "source_title": "Emergency Medical Services",
+      "source_url": "https://medlineplus.gov/emergencymedicalservices.html",
+      "license": "Public domain (US federal government work); https://medlineplus.gov/about/using/usingcontent/",
+      "date_accessed": "2026-11-18",
+      "page_dates": {
+        "date_created": "06/30/2004",
+        "dataset_version": "MedlinePlus XML generated 11/18/2026 02:30:06"
+      },
+      "extraction": "sentences with an emergency cue and the symptom list, verbatim from the topic summary",
+      "action_heading": null,
+      "warning_signs": [],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "If you get very sick or badly hurt and need help right away, you should use emergency medical services.",
+        "You may need care in the hospital emergency room (ER).",
+        "Emergency medical technicians, or EMTs, do specific rescue jobs.",
+        "They answer emergency calls and give basic medical care.",
+        "If you or someone you know needs emergency care, go to your hospital's emergency room.",
+        "If you think the problem is life-threatening, call 911."
+      ],
+      "topic_tags": [],
+      "raw_text_file": "dataset/raw/emergency/medlineplus-emergency-medical-services.txt",
+      "verbatim_verified": true
+    },
+    {
+      "id": "cdc-stroke-signs",
+      "source": "CDC",
+      "source_title": "Stroke Signs and Symptoms",
+      "source_url": "https://www.cdc.gov/stroke/signs-symptoms/index.html",
+      "license": "Public domain (US federal government work); https://www.cdc.gov/other/policies/index.html",
+      "date_accessed": "2026-11-18",
+      "page_dates": {},
+      "extraction": "F.A.S.T. lines and call-9-1-1 sentences, verbatim",
+      "action_heading": null,
+      "warning_signs": [
+        "F—Face: Ask the person to smile. Does one side of the face droop?",
+        "A—Arms: Ask the person to raise both arms. Does one arm drift downward?",
+        "S—Speech: Ask the person to repeat a simple phrase. Is the speech slurred or strange?",
+        "T—Time: If you see any of these signs, call 9-1-1 right away."
+      ],
+      "safety_guidance": [],
+      "emergency_statements": [
+        "Call 9-1-1 right away if you or someone else has any of these symptoms.",
+        "T—Time: If you see any of these signs, call 9-1-1 right away.",
+        "Call 9-1-1 for an ambulance so that medical personnel can begin life-saving treatment on the way to the emergency room."
+      ],
+      "topic_tags": [
+        "stroke"
+      ],
+      "raw_text_file": "dataset/raw/emergency/cdc-stroke-signs.txt",
+      "verbatim_verified": true
+    }
+  ]
+}

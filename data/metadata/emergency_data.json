@@ -1,0 +1,169 @@
+{
+  "collected_at": "2026-11-18",
+  "records": 39,
+  "by_source": {
+    "NHS": 20,
+    "MedlinePlus": 18,
+    "CDC": 1
+  },
+  "failed_verbatim_check": [],
+  "not_collected_or_empty": [
+    {
+      "source": "NHS",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/",
+      "result": "page fetched, no 'Immediate action required' box on it"
+    },
+    {
+      "source": "MedlinePlus",
+      "topic": "Breathing Problems",
+      "url": "https://medlineplus.gov/breathingproblems.html",
+      "result": "no emergency instruction and no symptom list in the topic summary (nothing recorded)"
+    },
+    {
+      "source": "MedlinePlus",
+      "topic": "Coma",
+      "url": "https://medlineplus.gov/coma.html",
+      "result": "no emergency instruction and no symptom list in the topic summary (nothing recorded)"
+    },
+    {
+      "source": "MedlinePlus",
+      "topic": "Fainting",
+      "url": "https://medlineplus.gov/fainting.html",
+      "result": "no emergency instruction and no symptom list in the topic summary (nothing recorded)"
+    },
+    {
+      "source": "MedlinePlus",
+      "topic": "Choking",
+      "url": "https://medlineplus.gov/choking.html",
+      "result": "no emergency instruction and no symptom list in the topic summary (nothing recorded)"
+    },
+    {
+      "source": "MedlinePlus",
+      "topic": "Burns",
+      "url": "https://medlineplus.gov/burns.html",
+      "result": "no emergency instruction and no symptom list in the topic summary (nothing recorded)"
+    },
+    {
+      "source": "MedlinePlus",
+      "topic": "Drowning",
+      "url": "https://medlineplus.gov/drowning.html",
+      "result": "no emergency instruction and no symptom list in the topic summary (nothing recorded)"
+    }
+  ],
+  "coverage_by_topic": {
+    "cardiac": {
+      "records": 9,
+      "with_action_text": 9,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "stroke": {
+      "records": 12,
+      "with_action_text": 12,
+      "sources": [
+        "CDC",
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "breathing": {
+      "records": 15,
+      "with_action_text": 15,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "unconsciousness": {
+      "records": 9,
+      "with_action_text": 9,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "severe_bleeding": {
+      "records": 3,
+      "with_action_text": 3,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "seizure": {
+      "records": 6,
+      "with_action_text": 6,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "allergy": {
+      "records": 2,
+      "with_action_text": 2,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "poisoning": {
+      "records": 5,
+      "with_action_text": 5,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "burns": {
+      "records": 2,
+      "with_action_text": 2,
+      "sources": [
+        "NHS"
+      ]
+    },
+    "head_injury": {
+      "records": 1,
+      "with_action_text": 1,
+      "sources": [
+        "NHS"
+      ]
+    },
+    "sepsis_meningitis": {
+      "records": 5,
+      "with_action_text": 5,
+      "sources": [
+        "MedlinePlus",
+        "NHS"
+      ]
+    },
+    "diabetic": {
+      "records": 1,
+      "with_action_text": 1,
+      "sources": [
+        "NHS"
+      ]
+    },
+    "heat": {
+      "records": 1,
+      "with_action_text": 1,
+      "sources": [
+        "NHS"
+      ]
+    },
+    "mental_health_crisis": {
+      "records": 1,
+      "with_action_text": 1,
+      "sources": [
+        "MedlinePlus"
+      ]
+    },
+    "pregnancy": {
+      "records": 0,
+      "with_action_text": 0,
+      "sources": []
+    }
+  },
+  "gaps": "no source with an explicit call-for-help instruction for a person who is unconscious or has severe uncontrolled bleeding other than the 'passed out' and 'bleeding' items inside NHS emergency boxes; NHS first-aid pages moved to St John Ambulance (copyrighted); see coverage_by_topic"
+}

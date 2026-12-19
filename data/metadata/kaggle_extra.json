@@ -1,0 +1,188 @@
+{
+  "collected_at": "2026-11-19",
+  "datasets": {
+    "niyarrbarman/symptom2disease": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\symptoms\\kaggle_symptom2disease"
+    },
+    "uom190346a/disease-symptoms-and-patient-profile-dataset": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\symptoms\\kaggle_disease_symptoms_and_patient_profile_dataset"
+    },
+    "choongqianzheng/disease-and-symptoms-dataset": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\symptoms\\kaggle_disease_and_symptoms_dataset"
+    },
+    "sibamsamanta07/disease-symptom-prediction-and-treatment-dataset": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\symptoms\\kaggle_disease_symptom_prediction_and_treatment_dataset"
+    },
+    "mdtalhask/ai-powered-symptom-checker-dataset-2025": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\symptoms\\kaggle_ai_powered_symptom_checker_dataset_2025"
+    },
+    "artemminiailo/medicalconversations2disease": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\symptoms\\kaggle_medicalconversations2disease"
+    },
+    "ebrahimelgazar/doctor-specialist-recommendation-system": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\symptoms\\kaggle_doctor_specialist_recommendation_system"
+    },
+    "abdelrahmangamal236/medical-conditions50000": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\medical_qa\\kaggle_medical_conditions50000"
+    },
+    "muhammadareebkhan/skin-disease-medical-text-data-for-fine-tuning": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\medical_qa\\kaggle_skin_disease_medical_text_data_for_fine_tuning"
+    },
+    "narendrageek/mental-health-faq-for-chatbot": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\medical_qa\\kaggle_mental_health_faq_for_chatbot"
+    },
+    "rykh466/synthetic-healthcare-triage-dataset": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\emergency\\triage\\kaggle_synthetic_healthcare_triage_dataset"
+    },
+    "ilkeryildiz/emergency-service-triage-application": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\emergency\\triage\\kaggle_emergency_service_triage_application"
+    },
+    "jacopoferretti/emergency-triage-venomous-bites-dataset": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\emergency\\triage\\kaggle_emergency_triage_venomous_bites_dataset"
+    },
+    "chekoduadarsh/indian-medical-facility-dataset": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\hospitals\\kaggle_indian_medical_facility_dataset"
+    },
+    "dheerajmpai/hospitals-and-beds-in-india": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\hospitals\\kaggle_hospitals_and_beds_in_india"
+    },
+    "gokulprakash22/hospitals-count-in-india-statewise": {
+      "status": "already on disk",
+      "folder": "dataset\\raw\\hospitals\\kaggle_hospitals_count_in_india_statewise"
+    },
+    "kundanbedmutha/healthcare-symptomsdisease-classification-dataset": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\symptoms\\kaggle_healthcare_symptomsdisease_classification_dataset",
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "files": [
+        "Healthcare.csv"
+      ]
+    },
+    "abhishekgodara/symptoms-to-diseases": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\symptoms\\kaggle_symptoms_to_diseases",
+      "license": "Database: Open Database, Contents: Database Contents",
+      "files": [
+        "final_symptoms_to_disease.csv"
+      ]
+    },
+    "sarimahsan/daugmented-model": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\symptoms\\kaggle_daugmented_model",
+      "license": "Unknown",
+      "files": [
+        "medical_llm_dataset.csv"
+      ]
+    },
+    "sureshbeekhani/patient-doctor-conversation-dataset-50k-samples": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\symptoms\\kaggle_patient_doctor_conversation_dataset_50k_samples",
+      "license": "MIT",
+      "files": [
+        "Healthcare Patient-Doctor Conversation Dataset (50K Samples).csv"
+      ]
+    },
+    "mahatiratusher/stroke-risk-prediction-dataset-v2": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\symptoms\\kaggle_stroke_risk_prediction_dataset_v2",
+      "license": "MIT",
+      "files": [
+        "stroke_risk_dataset_v2.csv"
+      ]
+    },
+    "arunsworkspace/indian-healthcare-patient-records": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\symptoms\\kaggle_indian_healthcare_patient_records",
+      "license": "MIT",
+      "files": [
+        "Indian_healthcare.csv"
+      ]
+    },
+    "imnikhilanand/heart-attack-prediction": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\symptoms\\kaggle_heart_attack_prediction",
+      "license": "CC0: Public Domain",
+      "files": [
+        "data.csv"
+      ]
+    },
+    "zohaibkhandeveloper/medical-chatbot-safety-guardrail-classification": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\chatbot\\kaggle_medical_chatbot_safety_guardrail_classification",
+      "license": "MIT",
+      "files": [
+        "GoodBadQuestionClassificationDataset.csv"
+      ]
+    },
+    "mahmoudahmed6/first-aid-intents-dataset": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\chatbot\\kaggle_first_aid_intents_dataset",
+      "license": "Unknown",
+      "files": [
+        "intents.json"
+      ]
+    },
+    "sometimessubodh/bliss-corpus": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\mental_health\\kaggle_bliss_corpus",
+      "license": "CC BY-NC-SA 4.0",
+      "files": [
+        "bliss_corpus.json"
+      ]
+    },
+    "priyangshumukherjee/mental-health-text-classification-dataset": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\mental_health\\kaggle_mental_health_text_classification_dataset",
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "files": [
+        "mental_health_combined_test.csv",
+        "mental_heath_unbanlanced.csv"
+      ]
+    },
+    "harshitstark/healthcare-documentation-database": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\clinical_text\\kaggle_healthcare_documentation_database",
+      "license": "MIT",
+      "files": [
+        "Healthcare Documentation Database.csv"
+      ]
+    },
+    "fringewidth/hospitals-in-india": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\hospitals\\kaggle_hospitals_in_india",
+      "license": "Attribution 4.0 International (CC BY 4.0)",
+      "files": [
+        "Hospitals In India (Anonymized).csv"
+      ]
+    },
+    "swayamchaurasia/district-level-disease-and-weather-dataset-ap": {
+      "status": "downloaded",
+      "folder": "dataset\\raw\\india_health\\kaggle_district_level_disease_and_weather_dataset_ap",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        "ML_training_dataset_comprehensive.csv"
+      ]
+    },
+    "kaushil268/disease-prediction-using-machine-learning (licence refreshed)": {
+      "license": "Database: Open Database, Contents: Database Contents"
+    },
+    "itachi9604/disease-symptom-description-dataset (licence refreshed)": {
+      "license": "CC BY-SA 4.0"
+    }
+  }
+}

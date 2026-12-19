@@ -1,0 +1,371 @@
+{
+ "generated": "2026-11-19 11:46:25",
+ "inventory": {
+  "gretelai_symptom_to_diagnosis": {
+   "rows": 1060,
+   "distinct_raw_texts": 1060,
+   "distinct_normalised": 1060,
+   "label_kind": "disease",
+   "classes": 22,
+   "per_class_min": 37,
+   "per_class_median": 49.0,
+   "per_class_max": 50,
+   "max_over_min": 1.35,
+   "words_median": 28.0,
+   "texts_under_several_labels": 0,
+   "rows_in_conflict": 0,
+   "source": "Hugging Face gretelai/symptom_to_diagnosis (Apache-2.0)",
+   "has_own_split_column": true
+  },
+  "symptom2disease": {
+   "rows": 1153,
+   "distinct_raw_texts": 1153,
+   "distinct_normalised": 1153,
+   "label_kind": "disease",
+   "classes": 24,
+   "per_class_min": 38,
+   "per_class_median": 49.5,
+   "per_class_max": 50,
+   "max_over_min": 1.32,
+   "words_median": 30.0,
+   "texts_under_several_labels": 0,
+   "rows_in_conflict": 0,
+   "source": "Kaggle niyarrbarman/symptom2disease (CC0)",
+   "has_own_split_column": false
+  },
+  "medical_conversations": {
+   "rows": 960,
+   "distinct_raw_texts": 960,
+   "distinct_normalised": 960,
+   "label_kind": "disease",
+   "classes": 24,
+   "per_class_min": 40,
+   "per_class_median": 40.0,
+   "per_class_max": 40,
+   "max_over_min": 1.0,
+   "words_median": 94.0,
+   "texts_under_several_labels": 0,
+   "rows_in_conflict": 0,
+   "source": "Kaggle artemminiailo/medicalconversations2disease (Apache-2.0)",
+   "has_own_split_column": false
+  },
+  "symptoms_to_diseases_large": {
+   "rows": 163727,
+   "distinct_raw_texts": 149241,
+   "distinct_normalised": 149241,
+   "label_kind": "disease",
+   "classes": 254,
+   "per_class_min": 265,
+   "per_class_median": 529.0,
+   "per_class_max": 1219,
+   "max_over_min": 4.6,
+   "words_median": 12.0,
+   "texts_under_several_labels": 10179,
+   "rows_in_conflict": 24665,
+   "source": "Kaggle abhishekgodara/symptoms-to-diseases (ODbL)",
+   "has_own_split_column": false
+  },
+  "symptom_labels_augmented": {
+   "rows": 74649,
+   "distinct_raw_texts": 74611,
+   "distinct_normalised": 74611,
+   "label_kind": "symptom",
+   "classes": 105,
+   "per_class_min": 702,
+   "per_class_median": 711.0,
+   "per_class_max": 726,
+   "max_over_min": 1.03,
+   "words_median": 15.0,
+   "texts_under_several_labels": 38,
+   "rows_in_conflict": 76,
+   "source": "Kaggle sarimahsan/daugmented-model (licence unstated: private study only)",
+   "has_own_split_column": false
+  }
+ },
+ "matrix": {
+  "distinct_rows": 305,
+  "diseases": 41,
+  "per_disease_min": 5,
+  "per_disease_median": 7.0,
+  "per_disease_max": 10,
+  "removed_duplicates": 4657,
+  "removed_from_test_split": 41,
+  "fluid_overload_columns_in_clean_file": 1,
+  "raw_test_rows": 42,
+  "fluid_overload_columns_in_raw_training_header": 2
+ },
+ "small_disease_sets": {
+  "within_dataset_random_5fold": {
+   "gretelai_symptom_to_diagnosis": {
+    "accuracy": 0.9358,
+    "macro_f1": 0.9359,
+    "rows": 1060,
+    "classes": 22
+   },
+   "symptom2disease": {
+    "accuracy": 0.9809,
+    "macro_f1": 0.9814,
+    "rows": 1153,
+    "classes": 24
+   },
+   "medical_conversations": {
+    "accuracy": 0.9719,
+    "macro_f1": 0.9715,
+    "rows": 960,
+    "classes": 24
+   }
+  },
+  "cross_dataset": [
+   {
+    "train": "gretelai_symptom_to_diagnosis",
+    "test": "symptom2disease",
+    "shared_diseases": 22,
+    "test_rows": 1066,
+    "accuracy": 0.9812
+   },
+   {
+    "train": "gretelai_symptom_to_diagnosis",
+    "test": "medical_conversations",
+    "shared_diseases": 22,
+    "test_rows": 880,
+    "accuracy": 0.4636
+   },
+   {
+    "train": "symptom2disease",
+    "test": "gretelai_symptom_to_diagnosis",
+    "shared_diseases": 22,
+    "test_rows": 1060,
+    "accuracy": 0.9377
+   },
+   {
+    "train": "symptom2disease",
+    "test": "medical_conversations",
+    "shared_diseases": 24,
+    "test_rows": 960,
+    "accuracy": 0.3677
+   },
+   {
+    "train": "medical_conversations",
+    "test": "gretelai_symptom_to_diagnosis",
+    "shared_diseases": 22,
+    "test_rows": 1060,
+    "accuracy": 0.4094
+   },
+   {
+    "train": "medical_conversations",
+    "test": "symptom2disease",
+    "shared_diseases": 24,
+    "test_rows": 1153,
+    "accuracy": 0.3617
+   }
+  ],
+  "overlap_gretelai_vs_symptom2disease": {
+   "symptom2disease_rows_with_a_gretelai_near_copy_cos_ge_0.9": 0.0312,
+   "cos_ge_0.7": 0.124
+  }
+ },
+ "large_table": {
+  "rows": 163727,
+  "diseases": 254,
+  "distinct_symptom_sets": 149241,
+  "sets_under_several_diseases": 10179,
+  "rows_in_conflicting_sets": 24665,
+  "share_rows_in_conflicting_sets": 0.1506,
+  "best_possible_accuracy_given_conflicts": 0.9115,
+  "symptoms_per_set_median": 6.0,
+  "per_disease_min": 265,
+  "per_disease_max": 1219
+ },
+ "augmented": {
+  "raw_rows": 74649,
+  "grouping_sensitivity_by_label_df_cutoff": {
+   "5": {
+    "groups": 479,
+    "labels_with_one_group": 21,
+    "median_groups_per_label": 5.0,
+    "groups_share_of_rows": 0.0064
+   },
+   "10": {
+    "groups": 512,
+    "labels_with_one_group": 20,
+    "median_groups_per_label": 5.0,
+    "groups_share_of_rows": 0.0069
+   },
+   "20": {
+    "groups": 531,
+    "labels_with_one_group": 20,
+    "median_groups_per_label": 5.0,
+    "groups_share_of_rows": 0.0071
+   }
+  },
+  "kept_rows": 74573,
+  "dropped": {
+   "same_text_under_several_labels": 76,
+   "exact_duplicate_after_normalisation": 0
+  },
+  "labels": 105,
+  "groups_primary_rule": 512,
+  "groups_per_label_histogram": {
+   "1": 20,
+   "3": 3,
+   "4": 7,
+   "5": 41,
+   "6": 16,
+   "7": 12,
+   "8": 1,
+   "11": 2,
+   "12": 2,
+   "16": 1
+  },
+  "groups_per_label_median": 5.0,
+  "groups_per_label_min_max": [
+   1,
+   16
+  ],
+  "labels_with_one_group": [
+   "ear ache",
+   "emotional pain",
+   "feeling cold",
+   "feeling dizzy",
+   "foot ache",
+   "hair falling out",
+   "hard to breath",
+   "head ache",
+   "heart hurts",
+   "infected wound",
+   "injury from sports",
+   "internal pain",
+   "joint pain",
+   "knee pain",
+   "muscle pain",
+   "neck pain",
+   "open wound",
+   "shoulder pain",
+   "skin issue",
+   "stomach ache"
+  ],
+  "largest_groups": [
+   {
+    "label": "head ache",
+    "core": "head ache",
+    "rows": 709
+   },
+   {
+    "label": "feeling cold",
+    "core": "feeling cold",
+    "rows": 708
+   },
+   {
+    "label": "neck pain",
+    "core": "neck",
+    "rows": 707
+   },
+   {
+    "label": "internal pain",
+    "core": "internal",
+    "rows": 706
+   },
+   {
+    "label": "muscle pain",
+    "core": "muscle",
+    "rows": 706
+   }
+  ],
+  "example_groups": {
+   "cold symptoms": [
+    "rhinovirus",
+    "head cold",
+    "respiratory infection",
+    "cold virus",
+    "common cold",
+    "cold"
+   ],
+   "fainting": [
+    "consciousness",
+    "blackout",
+    "fainting",
+    "fainting spell",
+    "syncope",
+    "passing out"
+   ],
+   "chest tightness": [
+    "chest tightness",
+    "feeling chest compression",
+    "chest constriction",
+    "chest pressure",
+    "tight chest"
+   ],
+   "bleeding": [
+    "excessive bleeding",
+    "uncontrolled bleeding",
+    "active bleeding",
+    "hemorrhage",
+    "bleeding",
+    "blood flow",
+    "blood"
+   ]
+  },
+  "words_in_60_or_more_labels": 258,
+  "example_wrapper_words": [
+   "a",
+   "accompanied",
+   "and",
+   "been",
+   "by",
+   "days",
+   "experiencing",
+   "for",
+   "has",
+   "have",
+   "having",
+   "i",
+   "in",
+   "is",
+   "it",
+   "my",
+   "of",
+   "on",
+   "patient",
+   "since",
+   "started",
+   "symptoms",
+   "the",
+   "with"
+  ],
+  "vocabulary_words": 708,
+  "rows_with_a_negation_word": 9319,
+  "rows_where_a_negation_governs_a_category_specific_word": 0,
+  "negation_phrases_top": [
+   [
+    "not improved",
+    2272
+   ],
+   [
+    "not sure what",
+    2225
+   ],
+   [
+    "nothing seems to help",
+    2134
+   ],
+   [
+    "not go away with",
+    584
+   ],
+   [
+    "not go away accompanied",
+    289
+   ],
+   [
+    "no relief accompanied by",
+    282
+   ]
+  ],
+  "texts_ending_in_question_mark": 2281,
+  "rows_with_multiple_sentences": 11025,
+  "text_words": {
+   "median": 15.0,
+   "max": 29
+  }
+ }
+}
